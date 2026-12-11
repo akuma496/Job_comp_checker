@@ -44,7 +44,11 @@ def clear_all_matches(conn) -> None:
 
 # --- Job status (where you are with each job) ---------------------------------------
 
-JOB_STATUSES = ("new", "shortlisted", "applied", "skipped", "rejected")
+JOB_STATUSES = ("new", "shortlisted", "applied", "skipped", "rejected", "archived")
+
+# SQL condition for "not archived", for queries that select from jobs. Archived jobs
+# are kept only as reference text, so they skip extraction and the applying views.
+NOT_ARCHIVED_SQL = "jobs.id NOT IN (SELECT job_id FROM job_status WHERE status = 'archived')"
 
 
 def job_statuses() -> dict[int, dict]:
@@ -69,6 +73,44 @@ def set_job_status(job_id: int, status: str, resume_version_id: int | None = Non
             """,
             (job_id, status, resume_version_id, note),
         )
+
+
+_ARCHIVABLE_SQL = """
+    SELECT jobs.id FROM jobs
+    LEFT JOIN job_status ON job_status.job_id = jobs.id
+    WHERE date(jobs.first_seen_at) < date(?)
+      AND (job_status.status IS NULL OR job_status.status = 'new')
+"""
+
+
+def count_archivable(first_seen_before: str) -> int:
+    """How many jobs archive_jobs_first_seen_before would change."""
+    with get_conn() as conn:
+        return conn.execute(f"SELECT COUNT(*) FROM ({_ARCHIVABLE_SQL})", (first_seen_before,)).fetchone()[0]
+
+
+def archive_jobs_first_seen_before(first_seen_before: str) -> int:
+    """Archive every job first seen before the date (YYYY-MM-DD) that you haven't
+    triaged yet. Jobs marked shortlisted, applied, skipped or rejected keep their
+    status. Returns the number archived."""
+    with get_conn() as conn:
+        ids = [row[0] for row in conn.execute(_ARCHIVABLE_SQL, (first_seen_before,))]
+        conn.executemany(
+            """
+            INSERT INTO job_status (job_id, status, updated_at) VALUES (?, 'archived', datetime('now'))
+            ON CONFLICT (job_id) DO UPDATE SET status = 'archived', updated_at = datetime('now')
+            """,
+            [(job_id,) for job_id in ids],
+        )
+    return len(ids)
+
+
+def unarchive_all() -> int:
+    """Put every archived job back to 'new'. Returns the number changed."""
+    with get_conn() as conn:
+        return conn.execute(
+            "UPDATE job_status SET status = 'new', updated_at = datetime('now') WHERE status = 'archived'"
+        ).rowcount
 
 
 # --- Profile facts (eligibility) ----------------------------------------------------

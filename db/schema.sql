@@ -117,10 +117,11 @@ CREATE TABLE IF NOT EXISTS embedding_cache (
     created_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 
--- Where you are with each job. No row means 'new'.
+-- Where you are with each job. No row means 'new'. 'archived' jobs are ones you
+-- won't apply to but keep as reference text for the keyword scanner.
 CREATE TABLE IF NOT EXISTS job_status (
     job_id INTEGER PRIMARY KEY REFERENCES jobs (id),
-    status TEXT NOT NULL CHECK (status IN ('new', 'shortlisted', 'applied', 'skipped', 'rejected')),
+    status TEXT NOT NULL CHECK (status IN ('new', 'shortlisted', 'applied', 'skipped', 'rejected', 'archived')),
     resume_version_id INTEGER REFERENCES resume_versions (id),
     note TEXT,
     updated_at TEXT NOT NULL DEFAULT (datetime('now'))

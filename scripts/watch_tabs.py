@@ -26,6 +26,7 @@ from db.connection import get_conn, get_or_create, init_db  # noqa: E402
 from ingestion.firefox_tabs import JobTab, classify, find_session_file, read_open_tabs  # noqa: E402
 from ingestion.pipeline import upsert_job  # noqa: E402
 from ingestion.registry import ATS_REGISTRY  # noqa: E402
+from matching.experience import years_asked  # noqa: E402
 from matching.engine import resume_phrases  # noqa: E402
 from resume.credibility import check_internal_consistency  # noqa: E402
 from resume.parser import parsed_resume_from_json  # noqa: E402
@@ -53,7 +54,6 @@ SEEN_PATH = BASE_DIR / "data" / "tab_watch_seen.json"
 MATCHES_PATH = BASE_DIR / "data" / "tab_watch_matches.log"
 BOARD_CACHE_SECONDS = 600
 MAX_TOASTS_PER_PASS = 3
-_YEARS_RE = re.compile(r"\b(\d{1,2})\s*(?:\+|(?:-|–|to)\s*\d{1,2})?\s*\+?\s*years?\b[^.\n]{0,60}?\bexperience", re.IGNORECASE)
 
 _board_cache: dict[tuple[str, str], tuple[float, bool, dict]] = {}
 NOTIFY_TIMEOUT_SECONDS = 30
@@ -65,13 +65,6 @@ def title_wanted(title: str) -> bool:
     # "Member of Technical Staff" is an IC title at AI labs, not a Staff-level role.
     return not TITLE_UNWANTED.search(re.sub(r"member of technical staff", "", title, flags=re.IGNORECASE))
 
-
-def years_asked(text: str) -> int | None:
-    """The smallest years-of-experience figure in the posting. Postings often add
-    larger numbers that aren't the bar ("3+ years ... or 8 years without a degree",
-    "a company with 15 years of experience"), so the largest is the wrong pick."""
-    values = [int(n) for n in _YEARS_RE.findall(text) if 0 < int(n) <= 20]
-    return min(values) if values else None
 
 _TOAST_SCRIPT = r"""
 $ErrorActionPreference = 'Stop'

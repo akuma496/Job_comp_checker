@@ -1,7 +1,7 @@
 import logging
 
 from db.connection import get_conn
-from db.queries import clear_all_matches, clear_job_matches
+from db.queries import NOT_ARCHIVED_SQL, clear_all_matches, clear_job_matches
 from requirements_extraction.combined import extract_requirements
 from requirements_extraction.cooccurrence import generate_cooccurring_requirements, recompute_cooccurrence_matrix
 from requirements_extraction.models import RequirementDraft
@@ -111,12 +111,12 @@ def finalize_cooccurrence_for_batch(job_ids: list[int]) -> None:
 
 
 def incomplete_job_ids() -> list[int]:
-    """Active jobs with no explicit requirements: never extracted, cleared because
-    the posting changed, or a failed extraction."""
+    """Active, non-archived jobs with no explicit requirements: never extracted,
+    cleared because the posting changed, or a failed extraction."""
     with get_conn() as conn:
         rows = conn.execute(
-            """
-            SELECT id FROM jobs WHERE status = 'active'
+            f"""
+            SELECT id FROM jobs WHERE status = 'active' AND {NOT_ARCHIVED_SQL}
             AND id NOT IN (SELECT DISTINCT job_id FROM requirements WHERE req_type = 'explicit')
             """
         ).fetchall()
@@ -124,14 +124,16 @@ def incomplete_job_ids() -> list[int]:
 
 
 def process_all_jobs(only_unprocessed: bool = True) -> dict:
-    """Extract every incomplete active job (or every active job). A job that fails
+    """Extract every incomplete active job (or every active job), skipping archived ones. A job that fails
     is logged and skipped; the rest still run, and co-occurrence is finalized for
     the ones that succeeded."""
     if only_unprocessed:
         job_ids = incomplete_job_ids()
     else:
         with get_conn() as conn:
-            job_ids = [row["id"] for row in conn.execute("SELECT id FROM jobs WHERE status = 'active'")]
+            job_ids = [
+                row["id"] for row in conn.execute(f"SELECT id FROM jobs WHERE status = 'active' AND {NOT_ARCHIVED_SQL}")
+            ]
 
     succeeded, failed = [], {}
     for job_id in job_ids:

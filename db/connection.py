@@ -73,7 +73,31 @@ def _m3_matches_matched_json(conn: sqlite3.Connection) -> None:
         conn.execute("ALTER TABLE matches ADD COLUMN matched_json TEXT")
 
 
-MIGRATIONS = [_m1_companies_ats_check, _m2_jobs_raw_text_hash, _m3_matches_matched_json]
+def _m4_job_status_archived(conn: sqlite3.Connection) -> None:
+    """Adds 'archived' to the job_status CHECK (rebuilt the same way as companies)."""
+    row = conn.execute("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'job_status'").fetchone()
+    if row is None or "'archived'" in row["sql"]:
+        return
+    conn.execute(
+        """
+        CREATE TABLE job_status_new (
+            job_id INTEGER PRIMARY KEY REFERENCES jobs (id),
+            status TEXT NOT NULL CHECK (status IN ('new', 'shortlisted', 'applied', 'skipped', 'rejected', 'archived')),
+            resume_version_id INTEGER REFERENCES resume_versions (id),
+            note TEXT,
+            updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+        )
+        """
+    )
+    conn.execute(
+        "INSERT INTO job_status_new (job_id, status, resume_version_id, note, updated_at) "
+        "SELECT job_id, status, resume_version_id, note, updated_at FROM job_status"
+    )
+    conn.execute("DROP TABLE job_status")
+    conn.execute("ALTER TABLE job_status_new RENAME TO job_status")
+
+
+MIGRATIONS = [_m1_companies_ats_check, _m2_jobs_raw_text_hash, _m3_matches_matched_json, _m4_job_status_archived]
 
 
 def _run_migrations(conn: sqlite3.Connection) -> None:

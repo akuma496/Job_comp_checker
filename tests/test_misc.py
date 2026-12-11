@@ -4,7 +4,8 @@ from config import settings
 from db.connection import MIGRATIONS, init_db
 from ingestion.firefox_tabs import _lz4_block_decompress, classify
 from resume.parser import latex_to_text, parsed_resume_from_json, resume_evidence_phrases
-from scripts.watch_tabs import title_wanted, years_asked
+from matching.experience import years_asked
+from scripts.watch_tabs import title_wanted
 
 
 def test_migrations_upgrade_an_old_database(tmp_path):
@@ -24,6 +25,10 @@ def test_migrations_upgrade_an_old_database(tmp_path):
             raw_text TEXT NOT NULL, source_type TEXT NOT NULL, first_seen_at TEXT, last_seen_at TEXT,
             status TEXT NOT NULL DEFAULT 'active', UNIQUE (company_id, external_id));
         INSERT INTO jobs (company_id, external_id, title, raw_text, source_type) VALUES (1, 'x', 'AI Engineer', 't', 'ats');
+        CREATE TABLE job_status (job_id INTEGER PRIMARY KEY REFERENCES jobs (id),
+            status TEXT NOT NULL CHECK (status IN ('new', 'shortlisted', 'applied', 'skipped', 'rejected')),
+            resume_version_id INTEGER, note TEXT, updated_at TEXT NOT NULL DEFAULT (datetime('now')));
+        INSERT INTO job_status (job_id, status, note) VALUES (1, 'applied', 'kept');
         """
     )
     conn.close()
@@ -42,6 +47,8 @@ def test_migrations_upgrade_an_old_database(tmp_path):
     assert "raw_text_hash" in [r[1] for r in conn.execute("PRAGMA table_info(jobs)")]
     assert conn.execute("SELECT COUNT(*) FROM jobs").fetchone()[0] == 1
     conn.execute("INSERT INTO companies (name, ats_type, ats_board_token) VALUES ('w', 'workable', 'w')")
+    assert conn.execute("SELECT status, note FROM job_status").fetchone() == ("applied", "kept")
+    conn.execute("UPDATE job_status SET status = 'archived' WHERE job_id = 1")  # allowed after the rebuild
     assert not conn.execute("PRAGMA foreign_key_check").fetchall()
 
 
