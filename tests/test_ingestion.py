@@ -129,3 +129,28 @@ def test_manual_postings_dedupe_by_url_and_whitespace(db):
     first = ingest_manual_posting("Build  agents", "AI Engineer", "Acme", posting_url="https://x/1")
     assert ingest_manual_posting("Build agents", "AI Engineer", "Acme") == first
     assert ingest_manual_posting("New text", "AI Engineer", "Acme", posting_url="https://x/1") == first
+
+
+def test_clean_stored_html_keeps_requirements_and_matches_next_ingest(db):
+    from db.queries import text_hash
+    from ingestion.cleanup import clean_stored_html, count_html_postings
+
+    job_id = ingest_manual_posting("placeholder", "AI Engineer", "Acme")
+    html_text = '<div class="section"><h2>About</h2><p>Build <strong>RAG</strong> systems.</p></div>'
+    with get_conn() as conn:
+        conn.execute("UPDATE jobs SET raw_text = ?, raw_text_hash = ? WHERE id = ?", (html_text, text_hash(html_text), job_id))
+        conn.execute(
+            "INSERT INTO requirements (job_id, req_type, category, raw_text, confidence) VALUES (?, 'explicit', 'core_skill', 'RAG', 1.0)",
+            (job_id,),
+        )
+
+    assert count_html_postings() == 1
+    assert clean_stored_html() == 1
+    assert count_html_postings() == 0
+    with get_conn() as conn:
+        row = conn.execute("SELECT raw_text, raw_text_hash FROM jobs WHERE id = ?", (job_id,)).fetchone()
+        reqs = conn.execute("SELECT COUNT(*) FROM requirements WHERE job_id = ?", (job_id,)).fetchone()[0]
+    assert "<" not in row["raw_text"] and "Build RAG systems." in row["raw_text"]
+    # The next ingestion strips the same HTML the same way, so the posting won't look changed.
+    assert row["raw_text_hash"] == text_hash(strip_html(html_text))
+    assert reqs == 1
