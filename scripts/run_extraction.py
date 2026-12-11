@@ -27,8 +27,10 @@ def main() -> None:
         stats = process_job(args.job_id)
         print(stats)
     else:
-        process_all_jobs(only_unprocessed=not args.force)
-        print("Done.")
+        result = process_all_jobs(only_unprocessed=not args.force)
+        print(f"Extracted {len(result['succeeded'])} job(s).")
+        for job_id, error in result["failed"].items():
+            print(f"Failed job {job_id}: {error}")
 
 
 if __name__ == "__main__":

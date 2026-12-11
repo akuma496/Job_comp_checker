@@ -25,8 +25,9 @@ ATS_SITES: dict[str, AtsSite] = {
         re.compile(r"boards\.greenhouse\.io/(?:embed/job_board\?for=)?([\w-]+)"),
         frozenset({"embed"}),
     ),
-    "lever": AtsSite(("jobs.lever.co",), re.compile(r"jobs\.lever\.co/([\w-]+)")),
-    "ashby": AtsSite(("jobs.ashbyhq.com",), re.compile(r"jobs\.ashbyhq\.com/([\w-]+)")),
+    "lever": AtsSite(("jobs.lever.co",), re.compile(r"jobs\.lever\.co/([\w.-]+)")),
+    # Ashby board names can contain dots (jobs.ashbyhq.com/mistral.ai/...).
+    "ashby": AtsSite(("jobs.ashbyhq.com",), re.compile(r"jobs\.ashbyhq\.com/([\w.-]+)")),
     "workable": AtsSite(
         ("apply.workable.com",),
         re.compile(r"apply\.workable\.com/([\w-]+)"),
@@ -44,7 +45,8 @@ MAX_PAGES = 5
 @dataclass
 class SearchSpec:
     """What to look for. Titles are OR'd together; keywords and location are
-    AND'd onto the search query. Location also filters fetched postings."""
+    AND'd onto the search query. Keywords and location also filter the postings
+    fetched from each board (see ingestion/pipeline.py)."""
 
     titles: list[str]
     keywords: list[str] = field(default_factory=list)
@@ -126,14 +128,23 @@ def extract_tokens(links: list[str], ats_type: str) -> set[str]:
     tokens = set()
     for link in links:
         match = site.token_pattern.search(link)
-        if match and match.group(1).lower() not in site.reserved_tokens:
-            tokens.add(match.group(1))
+        if not match:
+            continue
+        token = match.group(1).strip(".")
+        if token and token.lower() not in site.reserved_tokens:
+            tokens.add(token)
     return tokens
 
 
-def discover_boards(spec: SearchSpec, ats_type: str, provider: SearchProvider | None = None) -> list[str]:
+@dataclass
+class DiscoveryResult:
+    company_ids: list[int]  # every company the search found, new or already known
+    new_tokens: list[str]
+
+
+def discover_boards(spec: SearchSpec, ats_type: str, provider: SearchProvider | None = None) -> DiscoveryResult:
     """Search for live postings matching spec on one ATS, extract each company's
-    board token from the result URLs, upsert into companies, return new tokens."""
+    board token from the result URLs, and upsert them into companies."""
     if ats_type not in ATS_SITES:
         raise ValueError(f"Unknown ats_type: {ats_type}")
 
@@ -148,16 +159,17 @@ def discover_boards(spec: SearchSpec, ats_type: str, provider: SearchProvider | 
         links.extend(r.link for r in results)
     tokens = extract_tokens(links, ats_type)
 
-    new_tokens = []
+    company_ids, new_tokens = [], []
     with get_conn() as conn:
-        for token in tokens:
-            _, created = get_or_create(
+        for token in sorted(tokens):
+            company_id, created = get_or_create(
                 conn,
                 "companies",
                 {"ats_type": ats_type, "ats_board_token": token},
                 {"name": token, "discovered_via": f"search:{query}"},
             )
+            company_ids.append(company_id)
             if created:
                 new_tokens.append(token)
 
-    return new_tokens
+    return DiscoveryResult(company_ids=company_ids, new_tokens=new_tokens)

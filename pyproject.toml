@@ -1,6 +1,6 @@
 [project]
 name = "job-comp-checker"
-version = "0.1.0"
+version = "0.2.0"
 description = "Compare resumes against job postings, surfacing explicit/inferred requirement gaps."
 requires-python = ">=3.11"
 dependencies = [
@@ -17,9 +17,19 @@ dependencies = [
     "streamlit>=1.39",
 ]
 
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
+[tool.setuptools]
+py-modules = ["config"]
+
 [tool.setuptools.packages.find]
-include = ["ingestion*", "requirements_extraction*", "resume*", "matching*", "dashboard*", "db*"]
+include = ["ingestion*", "requirements_extraction*", "resume*", "matching*", "dashboard*", "db*", "scripts*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

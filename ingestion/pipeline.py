@@ -1,87 +1,133 @@
 import logging
 import re
 
+import requests
+
 from db.connection import get_conn, init_db
-from ingestion.discovery import SearchSpec, discover_boards
+from db.queries import clear_job_analysis, text_hash
+from ingestion.discovery import SearchProvider, SearchSpec, discover_boards
 from ingestion.registry import ATS_REGISTRY
 
 logger = logging.getLogger(__name__)
 
 
+def _whole_word(term: str, text_lower: str) -> bool:
+    """Lookarounds instead of \\b so terms like "C++" still work."""
+    return re.search(rf"(?<!\w){re.escape(term.lower())}(?!\w)", text_lower) is not None
+
+
 def _title_matches_role(title: str, role_title: str) -> bool:
     """Every word of role_title appears as a whole word in title, so "ML"
-    doesn't match "HTML" (lookarounds instead of \\b keep "C++" working)."""
+    doesn't match "HTML"."""
     title_lower = title.lower()
-    return all(
-        re.search(rf"(?<!\w){re.escape(word)}(?!\w)", title_lower)
-        for word in role_title.lower().split()
-    )
+    return all(_whole_word(word, title_lower) for word in role_title.split())
 
 
 def _title_matches_spec(title: str, spec: SearchSpec) -> bool:
     return any(_title_matches_role(title, t) for t in spec.titles)
 
 
+def _keywords_match(posting, spec: SearchSpec) -> bool:
+    """Every required keyword appears in the title or description."""
+    if not spec.keywords:
+        return True
+    text = f"{posting.title}\n{posting.raw_text}".lower()
+    return all(_whole_word(keyword, text) for keyword in spec.keywords)
+
+
 def _location_matches(posting, spec: SearchSpec) -> bool:
-    """Remote postings pass any location filter; otherwise the posting's
-    location text has to mention the requested place."""
+    """Remote postings and postings with no location pass; otherwise the
+    posting's location text has to mention the requested place."""
     if not spec.location:
         return True
     location = (posting.location or "").lower()
-    if posting.remote_flag or "remote" in location:
+    if not location or posting.remote_flag or "remote" in location:
         return True
     return spec.location.lower() in location
 
 
-def _upsert_job(conn, company_id: int, posting, role_query: str) -> None:
+def upsert_job(conn, company_id: int, posting, role_query: str | None) -> int:
+    """Insert a new posting, or refresh a known one. When the posting's text has
+    changed, its requirements and matches are cleared so it gets re-extracted."""
+    new_hash = text_hash(posting.raw_text)
+    existing = conn.execute(
+        "SELECT id, raw_text, raw_text_hash FROM jobs WHERE company_id = ? AND external_id = ?",
+        (company_id, posting.external_id),
+    ).fetchone()
+
+    if existing is None:
+        cursor = conn.execute(
+            """
+            INSERT INTO jobs (
+                company_id, external_id, title, role_query, location, remote_flag, seniority_raw,
+                department, posting_url, raw_text, raw_text_hash, source_type, status
+            )
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'ats', 'active')
+            """,
+            (
+                company_id, posting.external_id, posting.title, role_query, posting.location,
+                int(posting.remote_flag), posting.seniority_raw, posting.department,
+                posting.posting_url, posting.raw_text, new_hash,
+            ),
+        )
+        return cursor.lastrowid
+
+    job_id = existing["id"]
+    old_hash = existing["raw_text_hash"] or text_hash(existing["raw_text"])
     conn.execute(
         """
-        INSERT INTO jobs (
-            company_id, external_id, title, role_query, location, remote_flag,
-            seniority_raw, department, posting_url, raw_text, source_type, status
-        )
-        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 'ats', 'active')
-        ON CONFLICT (company_id, external_id) DO UPDATE SET
-            title = excluded.title,
-            raw_text = excluded.raw_text,
-            last_seen_at = datetime('now'),
-            status = 'active'
+        UPDATE jobs SET
+            title = ?, location = COALESCE(?, location), remote_flag = ?,
+            seniority_raw = COALESCE(?, seniority_raw), department = COALESCE(?, department),
+            posting_url = COALESCE(?, posting_url), raw_text = ?, raw_text_hash = ?,
+            last_seen_at = datetime('now'), status = 'active'
+        WHERE id = ?
         """,
         (
-            company_id,
-            posting.external_id,
-            posting.title,
-            role_query,
-            posting.location,
-            int(posting.remote_flag),
-            posting.seniority_raw,
-            posting.department,
-            posting.posting_url,
-            posting.raw_text,
+            posting.title, posting.location, int(posting.remote_flag), posting.seniority_raw,
+            posting.department, posting.posting_url, posting.raw_text, new_hash, job_id,
         ),
     )
+    if old_hash != new_hash:
+        logger.info("job %d: posting text changed, clearing its requirements and matches", job_id)
+        clear_job_analysis(conn, job_id)
+    return job_id
 
 
-def run_pipeline(spec: SearchSpec | str) -> dict:
-    """Discover boards for spec across every registered ATS, fetch each board's
-    postings, upsert matching jobs, and mark postings that vanished as removed.
-    A plain string is treated as a single role title."""
+def run_pipeline(
+    spec: SearchSpec | str, refresh_all: bool = False, provider: SearchProvider | None = None
+) -> dict:
+    """Discover boards for spec across every registered ATS, fetch the boards it
+    found (every known board when refresh_all), upsert matching jobs, and mark
+    postings that are gone from their board as removed.
+
+    A board that can't be read is logged in stats["errors"] and skipped; the run
+    carries on. A plain string spec is treated as a single role title."""
     if isinstance(spec, str):
         spec = SearchSpec(titles=[spec])
     init_db()
 
-    stats = {"new_companies": 0, "jobs_seen": 0, "jobs_matched": 0, "search_queries": 0}
+    stats = {"new_companies": 0, "jobs_seen": 0, "jobs_matched": 0, "search_queries": 0, "errors": []}
+    found_company_ids: set[int] = set()
 
     for ats_type in ATS_REGISTRY:
-        new_tokens = discover_boards(spec, ats_type)
-        stats["new_companies"] += len(new_tokens)
         stats["search_queries"] += spec.pages
-        logger.info("discovered %d new %s boards", len(new_tokens), ats_type)
+        try:
+            result = discover_boards(spec, ats_type, provider=provider)
+        except (requests.RequestException, ValueError) as exc:
+            stats["errors"].append(f"search on {ats_type} failed: {exc}")
+            logger.warning("discovery failed for %s: %s", ats_type, exc)
+            continue
+        found_company_ids.update(result.company_ids)
+        stats["new_companies"] += len(result.new_tokens)
+        logger.info("found %d %s boards (%d new)", len(result.company_ids), ats_type, len(result.new_tokens))
 
     with get_conn() as conn:
         companies = conn.execute(
             "SELECT id, ats_board_token, ats_type FROM companies WHERE ats_type != 'manual'"
         ).fetchall()
+    if not refresh_all:
+        companies = [c for c in companies if c["id"] in found_company_ids]
 
     ingestor_instances = {ats_type: cls() for ats_type, cls in ATS_REGISTRY.items()}
 
@@ -93,42 +139,37 @@ def run_pipeline(spec: SearchSpec | str) -> dict:
         if ingestor is None:
             continue
 
-        postings = ingestor.fetch_postings(company["ats_board_token"], wanted=wanted)
+        try:
+            postings = ingestor.fetch_postings(company["ats_board_token"], wanted=wanted)
+        except (requests.RequestException, ValueError) as exc:
+            stats["errors"].append(f"{company['ats_type']}:{company['ats_board_token']}: {exc}")
+            logger.warning("could not read %s board %s: %s", company["ats_type"], company["ats_board_token"], exc)
+            continue
         stats["jobs_seen"] += len(postings)
-        title_matches = [p for p in postings if wanted(p.title)]
-        # raw_text is empty when a per-posting description request failed.
-        matching = [p for p in title_matches if _location_matches(p, spec) and p.raw_text]
+        matching = [
+            p for p in postings
+            if wanted(p.title) and p.raw_text and _keywords_match(p, spec) and _location_matches(p, spec)
+        ]
         stats["jobs_matched"] += len(matching)
 
-        # Still-live postings that only failed the location filter or a
-        # description fetch this run shouldn't be marked removed.
-        seen_external_ids = {p.external_id for p in title_matches}
         with get_conn() as conn:
             for posting in matching:
-                _upsert_job(conn, company["id"], posting, spec.label)
+                upsert_job(conn, company["id"], posting, spec.label)
 
-            # Key this off `postings` (the raw fetch), not `seen_external_ids` (the
-            # role-filtered subset) — a board can genuinely have zero postings that
-            # still match the search while the fetch itself succeeded, and we still
-            # want previously-tracked jobs marked removed in that case. Only skip
-            # when `postings` is empty too, since fetch_postings() returns [] on a
-            # failed request as well as on a real empty board, and we'd rather not
-            # mark things removed on an ambiguous/failed fetch.
-            if postings:
-                if seen_external_ids:
-                    placeholders = ",".join("?" * len(seen_external_ids))
-                    conn.execute(
-                        f"""
-                        UPDATE jobs SET status = 'removed'
-                        WHERE company_id = ? AND source_type = 'ats'
-                          AND external_id NOT IN ({placeholders})
-                        """,
-                        (company["id"], *seen_external_ids),
-                    )
-                else:
-                    conn.execute(
-                        "UPDATE jobs SET status = 'removed' WHERE company_id = ? AND source_type = 'ats'",
-                        (company["id"],),
-                    )
+            # A job is removed only when it is gone from its board. Jobs that are
+            # still listed but don't match this search (another role, location,
+            # keyword) stay as they are. An empty fetch can mean a failed request,
+            # so it never removes anything.
+            live_ids = {p.external_id for p in postings}
+            if live_ids:
+                placeholders = ",".join("?" * len(live_ids))
+                conn.execute(
+                    f"""
+                    UPDATE jobs SET status = 'removed'
+                    WHERE company_id = ? AND source_type = 'ats' AND status = 'active'
+                      AND external_id NOT IN ({placeholders})
+                    """,
+                    (company["id"], *live_ids),
+                )
 
     return stats

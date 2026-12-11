@@ -2,114 +2,120 @@ import itertools
 import logging
 from collections import defaultdict
 
-from db.connection import get_conn, get_or_create
+from db.connection import get_conn
 from requirements_extraction.models import RequirementDraft
+from resume.taxonomy import _load_candidates, curated_skill_ids
 
 logger = logging.getLogger(__name__)
 
+# A suggestion needs real evidence. Without these, a skill seen in just two jobs
+# made every skill of the other job a "50% co-occurring" requirement.
+MIN_SKILL_SUPPORT = 5  # jobs that explicitly require the trigger skill
+MIN_PAIR_COUNT = 3  # jobs that explicitly require both skills
+DEFAULT_THRESHOLD = 0.4  # P(partner | trigger)
+MAX_SUGGESTIONS_PER_JOB = 5
 
-def _normalize(raw_text: str) -> str:
-    return raw_text.strip().lower()
+
+def _job_skill_sets(conn, curated: set[int]) -> dict[int, set[int]]:
+    """Curated skills each job explicitly requires."""
+    job_skills: dict[int, set[int]] = defaultdict(set)
+    rows = conn.execute(
+        "SELECT job_id, normalized_skill_id FROM requirements WHERE req_type = 'explicit' AND normalized_skill_id IS NOT NULL"
+    ).fetchall()
+    for row in rows:
+        if row["normalized_skill_id"] in curated:
+            job_skills[row["job_id"]].add(row["normalized_skill_id"])
+    return job_skills
 
 
 def recompute_cooccurrence_matrix() -> None:
-    """Rebuild skill_cooccurrence from scratch based on explicit requirements only
-    (avoids feedback loops from prior inferences).
-
-    Uses naive lowercase normalization as a placeholder until Milestone 3's real skills
-    taxonomy lands (see resume/taxonomy.py's backfill_normalized_skills), which re-maps
-    synonyms (e.g. "k8s" vs "kubernetes") onto one canonical skill — re-run this after
-    that backfill for a quality boost. Cold-start thinness before then is expected.
-    """
+    """Rebuild skill_cooccurrence from scratch: for every pair of curated skills,
+    the number of jobs whose explicit requirements include both. Inferred and
+    co-occurring rows are left out to avoid feedback loops, and free-text phrases
+    that match no curated skill are left out because each one is unique."""
     with get_conn() as conn:
+        curated = curated_skill_ids(_load_candidates(conn))
         conn.execute("DELETE FROM skill_cooccurrence")
-
-        rows = conn.execute(
-            "SELECT id, job_id, raw_text, category, normalized_skill_id FROM requirements WHERE req_type = 'explicit'"
-        ).fetchall()
-
-        job_skills: dict[int, set[int]] = defaultdict(set)
-        for row in rows:
-            skill_id = row["normalized_skill_id"]
-            if skill_id is None:
-                skill_id, _ = get_or_create(
-                    conn, "skills", {"canonical_name": _normalize(row["raw_text"])}, {"category": row["category"]}
-                )
-                conn.execute("UPDATE requirements SET normalized_skill_id = ? WHERE id = ?", (skill_id, row["id"]))
-            job_skills[row["job_id"]].add(skill_id)
-
         pair_counts: dict[tuple[int, int], int] = defaultdict(int)
-        for skill_ids in job_skills.values():
+        for skill_ids in _job_skill_sets(conn, curated).values():
             for a, b in itertools.combinations(sorted(skill_ids), 2):
                 pair_counts[(a, b)] += 1
-
-        for (a, b), count in pair_counts.items():
-            conn.execute(
-                "INSERT INTO skill_cooccurrence (skill_a_id, skill_b_id, cooccurrence_count) VALUES (?, ?, ?)",
-                (a, b, count),
-            )
-
+        conn.executemany(
+            "INSERT INTO skill_cooccurrence (skill_a_id, skill_b_id, cooccurrence_count) VALUES (?, ?, ?)",
+            [(a, b, count) for (a, b), count in pair_counts.items()],
+        )
     logger.info("recomputed co-occurrence matrix: %d skill pairs", len(pair_counts))
 
 
-def generate_cooccurring_requirements(job_id: int, threshold: float = 0.4) -> list[RequirementDraft]:
-    """For a job's already-normalized explicit skills, surface commonly co-occurring
-    partner skills that this job's posting didn't mention, weighted by conditional
-    probability P(partner | this skill) computed from the corpus ingested so far."""
+def generate_cooccurring_requirements(job_id: int, threshold: float = DEFAULT_THRESHOLD) -> list[RequirementDraft]:
+    """Skills that often appear alongside this job's explicit skills in other
+    postings, weighted by P(partner | trigger) over the jobs collected so far.
+
+    Triggers are the job's explicit curated skills only. Each partner keeps its
+    strongest trigger; at most MAX_SUGGESTIONS_PER_JOB are returned, strongest first."""
     with get_conn() as conn:
-        job_skill_rows = conn.execute(
+        rows = conn.execute(
             """
-            SELECT DISTINCT normalized_skill_id AS skill_id FROM requirements
-            WHERE job_id = ? AND normalized_skill_id IS NOT NULL
+            SELECT DISTINCT r.normalized_skill_id AS skill_id, s.canonical_name
+            FROM requirements r JOIN skills s ON s.id = r.normalized_skill_id
+            WHERE r.job_id = ? AND r.req_type = 'explicit'
             """,
             (job_id,),
         ).fetchall()
-        job_skill_ids = {row["skill_id"] for row in job_skill_rows}
-        if not job_skill_ids:
+        curated = curated_skill_ids(_load_candidates(conn))
+        triggers = {r["skill_id"]: r["canonical_name"] for r in rows if r["skill_id"] in curated}
+        if not triggers:
             return []
 
-        drafts: dict[int, RequirementDraft] = {}
-        for skill_id in job_skill_ids:
-            trigger = conn.execute("SELECT canonical_name FROM skills WHERE id = ?", (skill_id,)).fetchone()
-            trigger_name = trigger["canonical_name"] if trigger else str(skill_id)
+        # Everything the job already asks for, of any type, is never suggested.
+        present = {
+            r["normalized_skill_id"]
+            for r in conn.execute(
+                "SELECT normalized_skill_id FROM requirements WHERE job_id = ? AND normalized_skill_id IS NOT NULL",
+                (job_id,),
+            )
+        }
 
-            total_row = conn.execute(
+        best: dict[int, tuple[float, str]] = {}
+        for skill_id, trigger_name in triggers.items():
+            total = conn.execute(
                 """
                 SELECT COUNT(DISTINCT job_id) AS total FROM requirements
                 WHERE req_type = 'explicit' AND normalized_skill_id = ?
                 """,
                 (skill_id,),
-            ).fetchone()
-            total = total_row["total"] or 0
-            if total == 0:
+            ).fetchone()["total"]
+            if total < MIN_SKILL_SUPPORT:
                 continue
-
             partner_rows = conn.execute(
                 """
-                SELECT
-                    CASE WHEN skill_a_id = ? THEN skill_b_id ELSE skill_a_id END AS partner_id,
-                    cooccurrence_count
+                SELECT CASE WHEN skill_a_id = ? THEN skill_b_id ELSE skill_a_id END AS partner_id,
+                       cooccurrence_count
                 FROM skill_cooccurrence
-                WHERE skill_a_id = ? OR skill_b_id = ?
+                WHERE (skill_a_id = ? OR skill_b_id = ?) AND cooccurrence_count >= ?
                 """,
-                (skill_id, skill_id, skill_id),
+                (skill_id, skill_id, skill_id, MIN_PAIR_COUNT),
             ).fetchall()
+            for partner in partner_rows:
+                partner_id = partner["partner_id"]
+                if partner_id in present:
+                    continue
+                probability = partner["cooccurrence_count"] / total
+                if probability >= threshold and probability > best.get(partner_id, (0.0, ""))[0]:
+                    best[partner_id] = (probability, trigger_name)
 
-            for partner_row in partner_rows:
-                partner_id = partner_row["partner_id"]
-                if partner_id in job_skill_ids or partner_id in drafts:
-                    continue
-                probability = partner_row["cooccurrence_count"] / total
-                if probability < threshold:
-                    continue
-                skill = conn.execute(
-                    "SELECT canonical_name, category FROM skills WHERE id = ?", (partner_id,)
-                ).fetchone()
-                drafts[partner_id] = RequirementDraft(
+        drafts = []
+        for partner_id, (probability, trigger_name) in sorted(best.items(), key=lambda kv: -kv[1][0])[
+            :MAX_SUGGESTIONS_PER_JOB
+        ]:
+            skill = conn.execute("SELECT canonical_name, category FROM skills WHERE id = ?", (partner_id,)).fetchone()
+            drafts.append(
+                RequirementDraft(
                     raw_text=skill["canonical_name"],
                     category=skill["category"] or "core_skill",
                     confidence=round(probability, 2),
                     source_detail=f'co-occurs with "{trigger_name}" in {round(probability * 100)}% of postings requiring it',
+                    skill_id=partner_id,
                 )
-
-    return list(drafts.values())
+            )
+    return drafts

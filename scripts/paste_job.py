@@ -19,11 +19,15 @@ def main() -> None:
     parser.add_argument("--title", required=True)
     parser.add_argument("--file", required=True, help="Path to a text file containing the pasted posting")
     parser.add_argument("--role-query", default=None)
+    parser.add_argument("--url", default=None, help="Link to the posting (used to spot duplicates)")
+    parser.add_argument("--location", default=None)
     args = parser.parse_args()
 
     init_db()
     raw_text = Path(args.file).read_text(encoding="utf-8")
-    job_id = ingest_manual_posting(raw_text, args.title, args.company, args.role_query)
+    job_id = ingest_manual_posting(
+        raw_text, args.title, args.company, args.role_query, posting_url=args.url, location=args.location
+    )
     print(f"Ingested manual posting as job id {job_id}")
 
 

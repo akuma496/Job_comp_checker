@@ -1,11 +1,26 @@
 import hashlib
 
 from db.connection import get_conn, get_or_create
+from db.queries import clear_job_analysis, text_hash
 
 
-def ingest_manual_posting(raw_text: str, title: str, company_name: str, role_query: str | None = None) -> int:
-    """Insert a pasted job posting through the same jobs table the ATS ingestors use."""
-    external_id = hashlib.sha256(raw_text.encode("utf-8")).hexdigest()[:16]
+def ingest_manual_posting(
+    raw_text: str,
+    title: str,
+    company_name: str,
+    role_query: str | None = None,
+    posting_url: str | None = None,
+    location: str | None = None,
+) -> int:
+    """Insert a pasted job posting through the same jobs table the ATS ingestors use.
+
+    The same posting pasted again (same link, or the same text with different
+    spacing) updates the existing job instead of creating a duplicate."""
+    raw_text = raw_text.strip()
+    posting_url = (posting_url or "").strip() or None
+    location = (location or "").strip() or None
+    new_hash = text_hash(raw_text)
+    external_id = new_hash[:16]
 
     with get_conn() as conn:
         company_id, _ = get_or_create(
@@ -18,19 +33,40 @@ def ingest_manual_posting(raw_text: str, title: str, company_name: str, role_que
             },
         )
 
+        existing = None
+        if posting_url:
+            existing = conn.execute(
+                "SELECT id, raw_text, raw_text_hash FROM jobs WHERE company_id = ? AND posting_url = ?",
+                (company_id, posting_url),
+            ).fetchone()
+        if existing is None:
+            existing = conn.execute(
+                "SELECT id, raw_text, raw_text_hash FROM jobs WHERE company_id = ? AND external_id = ?",
+                (company_id, external_id),
+            ).fetchone()
+
+        if existing is None:
+            cursor = conn.execute(
+                """
+                INSERT INTO jobs (company_id, external_id, title, role_query, location, posting_url,
+                                  raw_text, raw_text_hash, source_type)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'manual')
+                """,
+                (company_id, external_id, title, role_query, location, posting_url, raw_text, new_hash),
+            )
+            return cursor.lastrowid
+
+        job_id = existing["id"]
+        old_hash = existing["raw_text_hash"] or text_hash(existing["raw_text"])
         conn.execute(
             """
-            INSERT INTO jobs (company_id, external_id, title, role_query, raw_text, source_type)
-            VALUES (?, ?, ?, ?, ?, 'manual')
-            ON CONFLICT (company_id, external_id) DO UPDATE SET
-                last_seen_at = datetime('now'),
-                raw_text = excluded.raw_text
+            UPDATE jobs SET title = ?, raw_text = ?, raw_text_hash = ?,
+                location = COALESCE(?, location), posting_url = COALESCE(?, posting_url),
+                last_seen_at = datetime('now'), status = 'active'
+            WHERE id = ?
             """,
-            (company_id, external_id, title, role_query, raw_text),
+            (title, raw_text, new_hash, location, posting_url, job_id),
         )
-        job_id = conn.execute(
-            "SELECT id FROM jobs WHERE company_id = ? AND external_id = ?",
-            (company_id, external_id),
-        ).fetchone()["id"]
-
+        if old_hash != new_hash:
+            clear_job_analysis(conn, job_id)
     return job_id

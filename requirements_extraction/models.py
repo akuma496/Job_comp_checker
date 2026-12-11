@@ -1,10 +1,27 @@
 import json
 import logging
+import re
 from dataclasses import dataclass
 
 logger = logging.getLogger(__name__)
 
 CATEGORIES = ("core_skill", "tool", "domain_knowledge", "seniority_leadership")
+MAX_REQUIREMENT_CHARS = 300
+
+# Phrases that say something is NOT needed ("A degree is not required",
+# "No prior experience necessary"). Extraction sometimes returns these as
+# requirements; scoring or normalizing them would invert their meaning.
+_NEGATION_RE = re.compile(
+    r"\b(?:is|are|isn't|aren't)\s+not\s+(?:required|necessary|needed|mandatory|a\s+requirement|a\s+must)\b"
+    r"|\b(?:isn't|aren't|not)\s+(?:required|necessary|needed|mandatory)\b"
+    r"|\bno\s+(?!less\b|fewer\b|more\b|later\b|sooner\b)(?:\S+\s+){0,3}?(?:is\s+|are\s+)?(?:required|necessary|needed)\b"
+    r"|\b(?:do|does|don't|doesn't)\s+(?:not\s+)?need\b",
+    re.IGNORECASE,
+)
+
+
+def is_negated(text: str) -> bool:
+    return bool(_NEGATION_RE.search(text or ""))
 
 
 @dataclass
@@ -13,6 +30,7 @@ class RequirementDraft:
     category: str
     confidence: float = 1.0
     source_detail: str | None = None
+    skill_id: int | None = None  # curated taxonomy skill, when one matches
 
 
 def coerce_items(raw) -> list:

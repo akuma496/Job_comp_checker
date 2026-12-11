@@ -1,0 +1,131 @@
+import requests
+
+from db.connection import get_conn
+from ingestion import pipeline
+from ingestion.base import AtsIngestor, RawPosting, strip_html
+from ingestion.discovery import SearchResult, SearchSpec, build_query, extract_tokens
+from ingestion.manual import ingest_manual_posting
+
+
+def test_strip_html_decodes_entity_encoded_markup():
+    greenhouse = "&lt;div class=&quot;x&quot;&gt;&lt;h2&gt;&lt;strong&gt;About&lt;/strong&gt;&lt;/h2&gt;&lt;p&gt;Build R&amp;amp;D tools&lt;/p&gt;&lt;/div&gt;"
+    text = strip_html(greenhouse)
+    assert "<" not in text and "&lt;" not in text
+    assert "About" in text and "Build R&D tools" in text
+
+
+def test_strip_html_drops_scripts_and_keeps_line_breaks():
+    text = strip_html("<p>One</p><script>alert(1)</script><ul><li>Two</li><li>Three</li></ul>")
+    assert "alert" not in text
+    assert text.splitlines() == ["One", "Two", "Three"]
+
+
+def test_build_query_or_titles_and_keywords():
+    spec = SearchSpec(titles=["founding engineer", "first engineer"], keywords=["remote"], location="SF", pages=9)
+    assert spec.pages == 5
+    query = build_query(spec, "greenhouse")
+    assert query.startswith("(site:boards.greenhouse.io OR site:job-boards.greenhouse.io)")
+    assert '("founding engineer" OR "first engineer") "remote" "SF"' in query
+
+
+def test_extract_tokens_handles_dots_and_reserved_segments():
+    links = [
+        "https://jobs.ashbyhq.com/mistral.ai/b7384773-a966-48ef-a92c-b64b6f70fd90",
+        "https://apply.workable.com/j/81B46579FE",
+        "https://apply.workable.com/huggingface/j/81B46579FE",
+        "https://boards.greenhouse.io/embed/job_app?for=x",
+    ]
+    assert extract_tokens(links, "ashby") == {"mistral.ai"}
+    assert extract_tokens(links, "workable") == {"huggingface"}
+    assert extract_tokens(links, "greenhouse") == set()
+
+
+def test_title_matching_uses_whole_words():
+    assert pipeline._title_matches_role("Senior ML Engineer", "ML engineer")
+    assert not pipeline._title_matches_role("HTML Engineer", "ML engineer")
+    assert pipeline._title_matches_role("C++ Engineer", "c++ engineer")
+
+
+def test_keywords_and_location_filter_postings():
+    spec = SearchSpec(titles=["engineer"], keywords=["LLM"], location="Phoenix")
+    llm = RawPosting("1", "AI Engineer", "Work on LLM apps", location="Phoenix, AZ")
+    plain = RawPosting("2", "AI Engineer", "Work on web apps", location="Phoenix, AZ")
+    remote = RawPosting("3", "AI Engineer", "LLM", location="Remote")
+    elsewhere = RawPosting("4", "AI Engineer", "LLM", location="Boston")
+    unknown = RawPosting("5", "AI Engineer", "LLM", location=None)
+    assert pipeline._keywords_match(llm, spec) and not pipeline._keywords_match(plain, spec)
+    assert pipeline._location_matches(remote, spec)
+    assert not pipeline._location_matches(elsewhere, spec)
+    assert pipeline._location_matches(unknown, spec)
+
+
+class _FakeBoard(AtsIngestor):
+    ats_type = "lever"
+    boards: dict = {}
+
+    def fetch_postings(self, board_token, wanted=None):
+        board = self.boards[board_token]
+        if isinstance(board, Exception):
+            raise board
+        return list(board)
+
+
+class _FakeSearch:
+    def __init__(self, links):
+        self.links = links
+
+    def search(self, query, page=1):
+        if page > 1 or "lever" not in query:
+            return []
+        return [SearchResult("", link, "") for link in self.links]
+
+
+def _job_status(external_id):
+    with get_conn() as conn:
+        row = conn.execute("SELECT status FROM jobs WHERE external_id = ?", (external_id,)).fetchone()
+    return row["status"] if row else None
+
+
+def test_pipeline_keeps_other_roles_and_survives_a_failing_board(db, monkeypatch):
+    monkeypatch.setattr(pipeline, "ATS_REGISTRY", {"lever": _FakeBoard})
+    _FakeBoard.boards = {
+        "acme": [
+            RawPosting("a1", "AI Engineer", "Build LLM agents"),
+            RawPosting("a2", "Backend Engineer", "Build APIs"),
+        ],
+        "broken": requests.ConnectionError("reset"),
+    }
+    search = _FakeSearch(["https://jobs.lever.co/acme/x", "https://jobs.lever.co/broken/y"])
+
+    stats = pipeline.run_pipeline(SearchSpec(titles=["AI Engineer"]), provider=search)
+    assert _job_status("a1") == "active"
+    assert any("broken" in e for e in stats["errors"])
+
+    # A second search for another role must not remove the AI Engineer job.
+    pipeline.run_pipeline(SearchSpec(titles=["Backend Engineer"]), provider=search)
+    assert _job_status("a1") == "active" and _job_status("a2") == "active"
+
+    # Gone from the board: removed. Still listed: kept.
+    _FakeBoard.boards["acme"] = [RawPosting("a2", "Backend Engineer", "Build APIs")]
+    pipeline.run_pipeline(SearchSpec(titles=["Backend Engineer"]), provider=search)
+    assert _job_status("a1") == "removed" and _job_status("a2") == "active"
+
+
+def test_changed_posting_text_clears_its_requirements(db):
+    with get_conn() as conn:
+        conn.execute("INSERT INTO companies (name, ats_type, ats_board_token) VALUES ('acme', 'lever', 'acme')")
+        job_id = pipeline.upsert_job(conn, 1, RawPosting("x", "AI Engineer", "Python"), "q")
+        conn.execute(
+            "INSERT INTO requirements (job_id, req_type, category, raw_text) VALUES (?, 'explicit', 'tool', 'Python')",
+            (job_id,),
+        )
+        pipeline.upsert_job(conn, 1, RawPosting("x", "AI Engineer", "Python   "), "q")  # spacing only
+        assert conn.execute("SELECT COUNT(*) FROM requirements").fetchone()[0] == 1
+        pipeline.upsert_job(conn, 1, RawPosting("x", "AI Engineer", "Rust"), "q")
+        assert conn.execute("SELECT COUNT(*) FROM requirements").fetchone()[0] == 0
+
+
+def test_manual_postings_dedupe_by_url_and_whitespace(db):
+    first = ingest_manual_posting("Build  agents", "AI Engineer", "Acme", posting_url="https://x/1")
+    assert ingest_manual_posting("Build agents", "AI Engineer", "Acme") == first
+    assert ingest_manual_posting("New text", "AI Engineer", "Acme", posting_url="https://x/1") == first

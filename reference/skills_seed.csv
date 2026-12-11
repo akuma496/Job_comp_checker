@@ -1,0 +1,184 @@
+canonical_name,category,aliases
+Python,core_skill,
+JavaScript,core_skill,JS
+TypeScript,core_skill,TS
+Java,core_skill,
+C++,core_skill,Cpp
+C#,core_skill,CSharp
+Go,core_skill,Golang
+Rust,core_skill,
+Ruby,core_skill,
+PHP,core_skill,
+Swift,core_skill,
+Kotlin,core_skill,
+Scala,core_skill,
+R,core_skill,
+SQL,core_skill,
+Bash,core_skill,Shell scripting|Shell
+Machine Learning,core_skill,ML
+Deep Learning,core_skill,DL
+Natural Language Processing,core_skill,NLP
+Computer Vision,core_skill,
+Large Language Models,core_skill,LLM|LLMs
+Prompt Engineering,core_skill,prompt design
+Retrieval Augmented Generation,core_skill,RAG
+Fine-tuning,core_skill,model fine-tuning
+Reinforcement Learning,core_skill,RL
+MLOps,core_skill,ML Ops
+Model Deployment,core_skill,
+Embeddings,core_skill,vector embeddings
+Vector Databases,tool,vector DB|vector store
+Distributed Systems,core_skill,
+System Design,core_skill,
+Data Structures and Algorithms,core_skill,DSA
+Object-Oriented Programming,core_skill,OOP
+Functional Programming,core_skill,
+API Design,core_skill,
+Microservices,core_skill,
+REST APIs,core_skill,REST|RESTful APIs
+GraphQL,core_skill,
+Unit Testing,core_skill,
+Test-Driven Development,core_skill,TDD
+Data Engineering,core_skill,
+ETL,core_skill,extract transform load
+Data Pipelines,core_skill,
+PyTorch,tool,
+TensorFlow,tool,
+Keras,tool,
+scikit-learn,tool,sklearn
+Hugging Face,tool,HuggingFace|transformers library
+LangChain,tool,
+LangGraph,tool,
+LlamaIndex,tool,
+OpenAI API,tool,
+Anthropic API,tool,Claude API
+Pandas,tool,
+NumPy,tool,
+Docker,tool,containerization
+Kubernetes,tool,K8s
+Terraform,tool,IaC|Infrastructure as Code
+Ansible,tool,
+Jenkins,tool,
+GitHub Actions,tool,
+GitLab CI,tool,GitLab CI/CD
+CI/CD,tool,continuous integration|continuous deployment
+Prometheus,tool,
+Grafana,tool,
+Datadog,tool,
+Splunk,tool,
+ELK Stack,tool,Elasticsearch Logstash Kibana
+OpenTelemetry,tool,
+AWS,tool,Amazon Web Services
+Google Cloud,tool,GCP
+Microsoft Azure,tool,Azure
+Cloud Computing,core_skill,
+PostgreSQL,tool,Postgres
+MySQL,tool,
+MongoDB,tool,
+Redis,tool,
+Snowflake,tool,
+Apache Spark,tool,Spark
+Apache Kafka,tool,Kafka
+Airflow,tool,Apache Airflow
+NoSQL,core_skill,
+FastAPI,tool,
+Django,tool,
+Flask,tool,
+Node.js,tool,NodeJS
+React,tool,ReactJS
+Vue.js,tool,Vue
+Angular,tool,
+Git,tool,
+GitHub,tool,
+JIRA,tool,
+Confluence,tool,
+Tableau,tool,
+Power BI,tool,Microsoft Power BI
+Salesforce,tool,
+SAP,tool,
+Oracle,tool,
+Excel,tool,Microsoft Excel
+Figma,tool,
+Bachelor's Degree,domain_knowledge,BS degree|BA degree
+Master's Degree,domain_knowledge,MS degree
+PhD,domain_knowledge,doctorate
+Computer Science Degree,domain_knowledge,CS degree
+Healthcare Industry Experience,domain_knowledge,healthcare domain
+Fintech Experience,domain_knowledge,financial services domain
+Compliance,domain_knowledge,regulatory compliance
+HIPAA,domain_knowledge,
+SOC 2,domain_knowledge,SOC2
+GDPR,domain_knowledge,
+Supply Chain,domain_knowledge,
+Enterprise Sales,domain_knowledge,
+Pre-sales,domain_knowledge,presales
+Customer Success,domain_knowledge,
+Business Intelligence,domain_knowledge,BI
+Data Privacy,domain_knowledge,
+Security,domain_knowledge,application security|AppSec
+Penetration Testing,domain_knowledge,pen testing
+Bilingual,domain_knowledge,fluent in multiple languages
+Spanish Fluency,domain_knowledge,fluent Spanish
+French Fluency,domain_knowledge,fluent French
+German Fluency,domain_knowledge,fluent German
+On-call Rotation,seniority_leadership,on-call
+Technical Leadership,seniority_leadership,tech lead
+Team Management,seniority_leadership,people management
+Mentorship,seniority_leadership,mentoring engineers
+Cross-functional Collaboration,seniority_leadership,cross-functional
+Stakeholder Management,seniority_leadership,
+Executive Communication,seniority_leadership,presenting to executives
+Agile,seniority_leadership,Scrum
+Project Management,seniority_leadership,
+Code Review,seniority_leadership,
+Ownership Mindset,seniority_leadership,high ownership
+Willingness to Travel,seniority_leadership,travel required
+Startup Experience,seniority_leadership,early-stage startup
+Individual Contributor,seniority_leadership,IC role
+Leadership,seniority_leadership,led a team|leading a team|guide and inspire|guided|inspired a team|directed a team|oversaw a team|spearheaded|managed a team|team lead experience
+Security Clearance,domain_knowledge,security clearance|secret clearance|top secret|TS/SCI|public trust clearance
+Generative AI,core_skill,GenAI|gen AI
+AI Agents,core_skill,agentic AI|LLM agents|autonomous agents|agentic workflows|agentic systems
+LLM Evaluation,core_skill,evals|LLM evals|model evaluation|evaluation harness|eval harness
+Model Context Protocol,tool,MCP|MCP server|MCP servers
+Pinecone,tool,
+Weaviate,tool,
+ChromaDB,tool,Chroma
+FAISS,tool,
+pgvector,tool,
+vLLM,tool,
+CUDA,tool,
+Ray,tool,
+MLflow,tool,
+Weights & Biases,tool,W&B|wandb
+CrewAI,tool,
+AutoGen,tool,
+Gemini API,tool,Google Gemini
+AI Coding Assistants,tool,Claude Code|GitHub Copilot|Copilot|Codex
+Linux,tool,
+Next.js,tool,NextJS
+Tailwind CSS,tool,Tailwind
+HTML,core_skill,HTML5
+CSS,core_skill,CSS3
+Playwright,tool,
+Selenium,tool,
+Browser Automation,core_skill,web automation
+Streamlit,tool,
+Supabase,tool,
+AWS Lambda,tool,Lambda
+DynamoDB,tool,
+BigQuery,tool,
+Databricks,tool,
+dbt,tool,
+Elasticsearch,tool,
+Celery,tool,
+RabbitMQ,tool,
+Sentry,tool,
+gRPC,tool,
+WebSockets,core_skill,WebSocket
+OAuth,core_skill,OAuth2|OAuth 2.0
+Webhooks,core_skill,webhook
+Statistics,core_skill,statistical analysis
+A/B Testing,core_skill,A/B tests|A/B test|experimentation
+Data Analysis,core_skill,data analytics
+Observability,core_skill,monitoring and alerting

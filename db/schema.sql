@@ -34,6 +34,7 @@ CREATE TABLE IF NOT EXISTS jobs (
     first_seen_at TEXT NOT NULL DEFAULT (datetime('now')),
     last_seen_at TEXT NOT NULL DEFAULT (datetime('now')),
     status TEXT NOT NULL DEFAULT 'active' CHECK (status IN ('active', 'closed', 'removed')),
+    raw_text_hash TEXT,
     UNIQUE (company_id, external_id)
 );
 
@@ -97,6 +98,7 @@ CREATE TABLE IF NOT EXISTS matches (
     gap_list_json TEXT,
     credibility_score REAL,
     credibility_detail_json TEXT,
+    matched_json TEXT,
     UNIQUE (resume_version_id, job_id)
 );
 
@@ -113,6 +115,23 @@ CREATE TABLE IF NOT EXISTS embedding_cache (
     text TEXT NOT NULL,
     embedding BLOB NOT NULL,
     created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+-- Where you are with each job. No row means 'new'.
+CREATE TABLE IF NOT EXISTS job_status (
+    job_id INTEGER PRIMARY KEY REFERENCES jobs (id),
+    status TEXT NOT NULL CHECK (status IN ('new', 'shortlisted', 'applied', 'skipped', 'rejected')),
+    resume_version_id INTEGER REFERENCES resume_versions (id),
+    note TEXT,
+    updated_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+
+-- Your eligibility facts (work authorization, clearance, countries...), used to
+-- flag dealbreaker jobs. Values are JSON. Unset keys mean "unknown".
+CREATE TABLE IF NOT EXISTS profile_facts (
+    key TEXT PRIMARY KEY,
+    value_json TEXT NOT NULL,
+    updated_at TEXT NOT NULL DEFAULT (datetime('now'))
 );
 
 CREATE INDEX IF NOT EXISTS idx_jobs_company ON jobs (company_id);

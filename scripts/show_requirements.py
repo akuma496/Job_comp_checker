@@ -16,6 +16,7 @@ SECTION_TITLES = {
 
 
 def main() -> None:
+    sys.stdout.reconfigure(errors="replace")  # Windows consoles can't print every character
     parser = argparse.ArgumentParser()
     parser.add_argument("--job-id", type=int, required=True)
     args = parser.parse_args()

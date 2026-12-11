@@ -1,0 +1,83 @@
+import sqlite3
+
+from config import settings
+from db.connection import MIGRATIONS, init_db
+from ingestion.firefox_tabs import _lz4_block_decompress, classify
+from resume.parser import latex_to_text, parsed_resume_from_json, resume_evidence_phrases
+from scripts.watch_tabs import title_wanted, years_asked
+
+
+def test_migrations_upgrade_an_old_database(tmp_path):
+    path = tmp_path / "old.db"
+    conn = sqlite3.connect(path)
+    conn.executescript(
+        """
+        CREATE TABLE companies (
+            id INTEGER PRIMARY KEY, name TEXT NOT NULL,
+            ats_type TEXT NOT NULL CHECK (ats_type IN ('greenhouse', 'lever', 'ashby', 'manual')),
+            ats_board_token TEXT NOT NULL, discovered_via TEXT,
+            created_at TEXT NOT NULL DEFAULT (datetime('now')), UNIQUE (ats_type, ats_board_token));
+        INSERT INTO companies (name, ats_type, ats_board_token) VALUES ('acme', 'lever', 'acme');
+        CREATE TABLE jobs (id INTEGER PRIMARY KEY, company_id INTEGER NOT NULL REFERENCES companies (id),
+            external_id TEXT NOT NULL, title TEXT NOT NULL, role_query TEXT, location TEXT,
+            remote_flag INTEGER NOT NULL DEFAULT 0, seniority_raw TEXT, department TEXT, posting_url TEXT,
+            raw_text TEXT NOT NULL, source_type TEXT NOT NULL, first_seen_at TEXT, last_seen_at TEXT,
+            status TEXT NOT NULL DEFAULT 'active', UNIQUE (company_id, external_id));
+        INSERT INTO jobs (company_id, external_id, title, raw_text, source_type) VALUES (1, 'x', 'AI Engineer', 't', 'ats');
+        """
+    )
+    conn.close()
+
+    original = settings.db_path
+    settings.db_path = str(path)
+    try:
+        init_db(force=True)
+        init_db(force=True)  # second run is a no-op
+    finally:
+        settings.db_path = original
+
+    conn = sqlite3.connect(path)
+    assert conn.execute("PRAGMA user_version").fetchone()[0] == len(MIGRATIONS)
+    assert "workable" in conn.execute("SELECT sql FROM sqlite_master WHERE name = 'companies'").fetchone()[0]
+    assert "raw_text_hash" in [r[1] for r in conn.execute("PRAGMA table_info(jobs)")]
+    assert conn.execute("SELECT COUNT(*) FROM jobs").fetchone()[0] == 1
+    conn.execute("INSERT INTO companies (name, ats_type, ats_board_token) VALUES ('w', 'workable', 'w')")
+    assert not conn.execute("PRAGMA foreign_key_check").fetchall()
+
+
+def test_lz4_literal_block():
+    data = b"hello firefox"
+    assert _lz4_block_decompress(bytes([len(data) << 4]) + data, len(data)) == data
+
+
+def test_classify_tab_urls():
+    assert classify("https://apply.workable.com/huggingface/j/81B46579FE/", "t").key == "workable:huggingface:81b46579fe"
+    assert classify("https://jobs.smartrecruiters.com/Visa/744000164793960-ai-engineer", "t").key == "smartrecruiters:Visa:744000164793960"
+    assert classify("https://www.linkedin.com/jobs/search/?currentJobId=4012345678&keywords=ai", "t").key == "linkedin:4012345678"
+    assert classify("https://jobs.lever.co/../00000000-0000-0000-0000-000000000000", "t") is None
+
+
+def test_watcher_years_and_titles():
+    assert years_asked("3+ years of Python experience. We have 15 years of experience in healthcare.") == 3
+    assert years_asked("No requirement listed") is None
+    assert title_wanted("Member of Technical Staff, Applied AI")
+    assert title_wanted("Applied Scientist")
+    assert not title_wanted("Staff Software Engineer")
+    assert title_wanted("Senior AI Engineer")
+
+
+def test_latex_resume_to_text():
+    text = latex_to_text(r"\documentclass{article}\begin{document}\section{Skills}\textbf{Python} \& SQL"
+                         r"\begin{itemize}\item Cut latency 40\%\end{itemize}\end{document}")
+    assert "Python" in text and "& SQL" in text and "- Cut latency 40%" in text and "\\" not in text
+
+
+def test_old_parsed_json_still_loads_and_education_is_evidence():
+    parsed = parsed_resume_from_json(
+        '{"experience": [{"title": "AI Engineer", "company": "Acme", "start_date": "2024-01-01", "bullets": ["Built RAG"]}],'
+        ' "education": [{"degree": "Master of Science", "institution": "State University", "field_of_study": "SE"}],'
+        ' "skills_claimed": ["Python"]}'
+    )
+    phrases = resume_evidence_phrases(parsed)
+    assert "AI Engineer at Acme" in phrases and "Master of Science in SE, State University" in phrases and "Built RAG" in phrases
+    assert parsed.projects == []

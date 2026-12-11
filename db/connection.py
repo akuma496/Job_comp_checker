@@ -6,69 +6,118 @@ from config import settings
 
 SCHEMA_PATH = Path(__file__).resolve().parent / "schema.sql"
 
+_COMPANIES_ATS_TYPES = ("greenhouse", "lever", "ashby", "workable", "smartrecruiters", "manual")
+
+# Databases already brought up to date by init_db() in this process. Streamlit
+# re-runs dashboard/app.py on every click, so without this the schema script and
+# migration check would run (and take a write lock) on every interaction.
+_initialized: set[str] = set()
+
 
 def _configure(conn: sqlite3.Connection) -> None:
     conn.execute("PRAGMA foreign_keys = ON")
+    # Wait up to 5 s for another process's write lock instead of failing at once.
+    conn.execute("PRAGMA busy_timeout = 5000")
     conn.row_factory = sqlite3.Row
 
 
-_COMPANIES_ATS_TYPES = ("greenhouse", "lever", "ashby", "workable", "smartrecruiters", "manual")
+def _column_exists(conn: sqlite3.Connection, table: str, column: str) -> bool:
+    return any(row["name"] == column for row in conn.execute(f"PRAGMA table_info({table})"))
 
 
-def _migrate_companies_ats_check(conn: sqlite3.Connection) -> None:
-    """SQLite can't alter a CHECK constraint, so a database created before an ATS
-    type was added gets its companies table rebuilt (SQLite's documented
-    create-copy-drop-rename procedure; ids are kept, so jobs.company_id holds)."""
+# --- Migrations -------------------------------------------------------------------
+# Each step is idempotent (it checks before changing anything) and runs inside one
+# BEGIN IMMEDIATE transaction with foreign keys off. PRAGMA user_version records how
+# many steps have run, so later starts skip them. Append new steps; never reorder.
+
+
+def _m1_companies_ats_check(conn: sqlite3.Connection) -> None:
+    """SQLite can't alter a CHECK constraint, so a companies table created before an
+    ATS type was added is rebuilt (create-copy-drop-rename; ids are kept, so
+    jobs.company_id stays valid)."""
     row = conn.execute("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'companies'").fetchone()
     if row is None or all(f"'{t}'" in row["sql"] for t in _COMPANIES_ATS_TYPES):
         return
-
     allowed = ", ".join(f"'{t}'" for t in _COMPANIES_ATS_TYPES)
+    conn.execute(
+        f"""
+        CREATE TABLE companies_new (
+            id INTEGER PRIMARY KEY,
+            name TEXT NOT NULL,
+            ats_type TEXT NOT NULL CHECK (ats_type IN ({allowed})),
+            ats_board_token TEXT NOT NULL,
+            discovered_via TEXT,
+            created_at TEXT NOT NULL DEFAULT (datetime('now')),
+            UNIQUE (ats_type, ats_board_token)
+        )
+        """
+    )
+    conn.execute(
+        "INSERT INTO companies_new (id, name, ats_type, ats_board_token, discovered_via, created_at) "
+        "SELECT id, name, ats_type, ats_board_token, discovered_via, created_at FROM companies"
+    )
+    conn.execute("DROP TABLE companies")
+    conn.execute("ALTER TABLE companies_new RENAME TO companies")
+
+
+def _m2_jobs_raw_text_hash(conn: sqlite3.Connection) -> None:
+    """Lets ingestion notice when a posting's text changes (its requirements and
+    matches are then stale)."""
+    if not _column_exists(conn, "jobs", "raw_text_hash"):
+        conn.execute("ALTER TABLE jobs ADD COLUMN raw_text_hash TEXT")
+
+
+def _m3_matches_matched_json(conn: sqlite3.Connection) -> None:
+    """The requirements a resume covers, so the dashboard can show proof points."""
+    if not _column_exists(conn, "matches", "matched_json"):
+        conn.execute("ALTER TABLE matches ADD COLUMN matched_json TEXT")
+
+
+MIGRATIONS = [_m1_companies_ats_check, _m2_jobs_raw_text_hash, _m3_matches_matched_json]
+
+
+def _run_migrations(conn: sqlite3.Connection) -> None:
+    """conn must be in autocommit mode (isolation_level=None)."""
+    # foreign_keys can't change inside a transaction, so switch it off first.
     conn.execute("PRAGMA foreign_keys = OFF")
     try:
-        conn.executescript(
-            f"""
-            BEGIN;
-            CREATE TABLE companies_new (
-                id INTEGER PRIMARY KEY,
-                name TEXT NOT NULL,
-                ats_type TEXT NOT NULL CHECK (ats_type IN ({allowed})),
-                ats_board_token TEXT NOT NULL,
-                discovered_via TEXT,
-                created_at TEXT NOT NULL DEFAULT (datetime('now')),
-                UNIQUE (ats_type, ats_board_token)
-            );
-            INSERT INTO companies_new (id, name, ats_type, ats_board_token, discovered_via, created_at)
-                SELECT id, name, ats_type, ats_board_token, discovered_via, created_at FROM companies;
-            DROP TABLE companies;
-            ALTER TABLE companies_new RENAME TO companies;
-            COMMIT;
-            """
-        )
-        problems = conn.execute("PRAGMA foreign_key_check").fetchall()
-        if problems:
-            raise RuntimeError(f"companies migration left {len(problems)} broken foreign keys")
-    except Exception:
-        if conn.in_transaction:
+        conn.execute("BEGIN IMMEDIATE")
+        try:
+            # Re-read inside the write lock: another process may have just migrated.
+            version = conn.execute("PRAGMA user_version").fetchone()[0]
+            for number, step in enumerate(MIGRATIONS[version:], start=version + 1):
+                step(conn)
+                conn.execute(f"PRAGMA user_version = {number}")
+            problems = conn.execute("PRAGMA foreign_key_check").fetchall()
+            if problems:
+                raise RuntimeError(f"migration would leave {len(problems)} broken foreign key(s)")
+            conn.execute("COMMIT")
+        except Exception:
             conn.execute("ROLLBACK")
-        raise
+            raise
     finally:
         conn.execute("PRAGMA foreign_keys = ON")
 
 
-def init_db() -> None:
-    conn = sqlite3.connect(settings.db_full_path)
+def init_db(force: bool = False) -> None:
+    path = str(settings.db_full_path)
+    if path in _initialized and not force:
+        return
+    conn = sqlite3.connect(path, isolation_level=None)
     try:
         _configure(conn)
-        _migrate_companies_ats_check(conn)
+        # WAL lets the dashboard read while a script or the tab watcher writes.
+        # It is stored in the database file, so setting it once is enough.
+        conn.execute("PRAGMA journal_mode = WAL")
         conn.executescript(SCHEMA_PATH.read_text(encoding="utf-8"))
+        _run_migrations(conn)
         conn.execute(
             "INSERT OR IGNORE INTO users (id, email) VALUES (1, ?)",
-            (settings.user_email,),
+            (settings.user_email or "owner@localhost",),
         )
-        conn.commit()
     finally:
         conn.close()
+    _initialized.add(path)
 
 
 @contextmanager

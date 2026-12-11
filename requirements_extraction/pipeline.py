@@ -1,9 +1,11 @@
 import logging
 
 from db.connection import get_conn
+from db.queries import clear_all_matches, clear_job_matches
 from requirements_extraction.combined import extract_requirements
 from requirements_extraction.cooccurrence import generate_cooccurring_requirements, recompute_cooccurrence_matrix
 from requirements_extraction.models import RequirementDraft
+from resume.taxonomy import _load_candidates, normalize_skill
 
 logger = logging.getLogger(__name__)
 
@@ -18,14 +20,16 @@ def _clear_requirements(conn, job_id: int) -> None:
 
 
 def _insert_drafts(conn, job_id: int, req_type: str, drafts: list[RequirementDraft]) -> None:
-    for draft in drafts:
-        conn.execute(
-            """
-            INSERT INTO requirements (job_id, req_type, category, raw_text, confidence, source_detail)
-            VALUES (?, ?, ?, ?, ?, ?)
-            """,
-            (job_id, req_type, draft.category, draft.raw_text, draft.confidence, draft.source_detail),
-        )
+    conn.executemany(
+        """
+        INSERT INTO requirements (job_id, req_type, category, raw_text, normalized_skill_id, confidence, source_detail)
+        VALUES (?, ?, ?, ?, ?, ?, ?)
+        """,
+        [
+            (job_id, req_type, d.category, d.raw_text, d.skill_id, d.confidence, d.source_detail)
+            for d in drafts
+        ],
+    )
 
 
 def _store_cooccurring(job_id: int) -> list[RequirementDraft]:
@@ -41,27 +45,39 @@ def _store_cooccurring(job_id: int) -> list[RequirementDraft]:
     with get_conn() as conn:
         conn.execute("DELETE FROM requirements WHERE job_id = ? AND req_type = 'cooccurring'", (job_id,))
         _insert_drafts(conn, job_id, "cooccurring", cooccurring_drafts)
+        clear_job_matches(conn, job_id)
     return cooccurring_drafts
 
 
 def process_job(job_id: int, recompute_cooccurrence: bool = True) -> dict:
     """Idempotent: clears this job's prior requirements rows before reinserting,
-    so reruns after prompt tweaks don't duplicate.
+    so reruns after prompt tweaks don't duplicate. Each requirement is linked to
+    its curated taxonomy skill at insert time, and the job's stored match results
+    are deleted because they were computed from the old requirements.
 
-    recompute_cooccurrence=False skips the (expensive, full-corpus O(n^2)) matrix
-    rebuild here — used by process_all_jobs, which rebuilds once after its whole
-    batch instead of once per job."""
+    recompute_cooccurrence=False skips the full-corpus matrix rebuild here — used
+    by batch callers, which rebuild once after the whole batch instead."""
     with get_conn() as conn:
-        job = conn.execute("SELECT * FROM jobs WHERE id = ?", (job_id,)).fetchone()
+        job = conn.execute(
+            """
+            SELECT jobs.*, companies.name AS company_name FROM jobs
+            JOIN companies ON companies.id = jobs.company_id WHERE jobs.id = ?
+            """,
+            (job_id,),
+        ).fetchone()
+        candidates = _load_candidates(conn)
     if job is None:
         raise ValueError(f"No job with id {job_id}")
 
     explicit_drafts, inferred_drafts = extract_requirements(job)
+    for draft in explicit_drafts + inferred_drafts:
+        draft.skill_id = normalize_skill(draft.raw_text, candidates=candidates)
 
     with get_conn() as conn:
         _clear_requirements(conn, job_id)
         _insert_drafts(conn, job_id, "explicit", explicit_drafts)
         _insert_drafts(conn, job_id, "context_inferred", inferred_drafts)
+        clear_job_matches(conn, job_id)
 
     cooccurring_drafts = []
     if recompute_cooccurrence:
@@ -84,10 +100,9 @@ def process_job(job_id: int, recompute_cooccurrence: bool = True) -> dict:
 
 def finalize_cooccurrence_for_batch(job_ids: list[int]) -> None:
     """One matrix rebuild + one co-occurring pass across all of job_ids, instead of
-    rebuilding the full O(n^2) matrix from scratch after every single job. Callers
-    that process many jobs in a loop (process_all_jobs, the dashboard's bulk
-    re-extract button) should call process_job(..., recompute_cooccurrence=False)
-    in the loop and then this once at the end."""
+    rebuilding the full matrix after every single job. Callers that process many
+    jobs in a loop should call process_job(..., recompute_cooccurrence=False) in
+    the loop and then this once at the end."""
     if not job_ids:
         return
     recompute_cooccurrence_matrix()
@@ -95,24 +110,54 @@ def finalize_cooccurrence_for_batch(job_ids: list[int]) -> None:
         _store_cooccurring(job_id)
 
 
-def process_all_jobs(only_unprocessed: bool = True) -> None:
-    """`only_unprocessed` matches the dashboard's own "incomplete" definition
-    (missing explicit rows specifically) rather than "any row exists" — a job that
-    got 0 explicit requirements from a Claude hiccup but has context_inferred/
-    cooccurring rows would otherwise be silently skipped forever on CLI reruns
-    while the dashboard would still (correctly) offer to re-extract it."""
+def incomplete_job_ids() -> list[int]:
+    """Active jobs with no explicit requirements: never extracted, cleared because
+    the posting changed, or a failed extraction."""
     with get_conn() as conn:
-        if only_unprocessed:
-            rows = conn.execute(
-                """
-                SELECT id FROM jobs WHERE status = 'active'
-                AND id NOT IN (SELECT DISTINCT job_id FROM requirements WHERE req_type = 'explicit')
-                """
-            ).fetchall()
-        else:
-            rows = conn.execute("SELECT id FROM jobs WHERE status = 'active'").fetchall()
+        rows = conn.execute(
+            """
+            SELECT id FROM jobs WHERE status = 'active'
+            AND id NOT IN (SELECT DISTINCT job_id FROM requirements WHERE req_type = 'explicit')
+            """
+        ).fetchall()
+    return [row["id"] for row in rows]
 
-    job_ids = [row["id"] for row in rows]
+
+def process_all_jobs(only_unprocessed: bool = True) -> dict:
+    """Extract every incomplete active job (or every active job). A job that fails
+    is logged and skipped; the rest still run, and co-occurrence is finalized for
+    the ones that succeeded."""
+    if only_unprocessed:
+        job_ids = incomplete_job_ids()
+    else:
+        with get_conn() as conn:
+            job_ids = [row["id"] for row in conn.execute("SELECT id FROM jobs WHERE status = 'active'")]
+
+    succeeded, failed = [], {}
     for job_id in job_ids:
-        process_job(job_id, recompute_cooccurrence=False)
+        try:
+            process_job(job_id, recompute_cooccurrence=False)
+            succeeded.append(job_id)
+        except Exception as exc:  # one bad job shouldn't stop the batch
+            logger.exception("extraction failed for job %d", job_id)
+            failed[job_id] = str(exc)
+    finalize_cooccurrence_for_batch(succeeded)
+    return {"succeeded": succeeded, "failed": failed}
+
+
+def rebuild_taxonomy_links() -> dict:
+    """Local only, no API calls: load the seed taxonomy, re-link every requirement
+    to curated skills, rebuild co-occurrence, regenerate every active job's
+    co-occurring requirements, and drop all stored matches (they're recomputed on
+    demand from the dashboard)."""
+    from resume.taxonomy import backfill_normalized_skills, load_seed_taxonomy
+
+    load_seed_taxonomy()
+    relinked = backfill_normalized_skills()
+    with get_conn() as conn:
+        job_ids = [row["id"] for row in conn.execute("SELECT id FROM jobs WHERE status = 'active'")]
     finalize_cooccurrence_for_batch(job_ids)
+    with get_conn() as conn:
+        clear_all_matches(conn)
+        cooccurring = conn.execute("SELECT COUNT(*) FROM requirements WHERE req_type = 'cooccurring'").fetchone()[0]
+    return {"relinked": relinked, "jobs": len(job_ids), "cooccurring": cooccurring}

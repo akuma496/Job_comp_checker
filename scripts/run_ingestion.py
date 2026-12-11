@@ -29,18 +29,24 @@ def main() -> None:
     )
     parser.add_argument(
         "--keyword", action="append", default=[],
-        help='Extra term every search result must contain, e.g. "remote". Repeatable.',
+        help='Term every search result and kept posting must contain, e.g. "LLM". Repeatable.',
     )
     parser.add_argument("--location", help="Location added to the search and used to filter postings (remote ones pass)")
     parser.add_argument("--pages", type=int, default=1, help=f"Search result pages per ATS (1-{MAX_PAGES})")
+    parser.add_argument(
+        "--refresh-all", action="store_true",
+        help="Also re-read every company board found by earlier searches (slower)",
+    )
     args = parser.parse_args()
 
     spec = SearchSpec(titles=args.role, keywords=args.keyword, location=args.location, pages=args.pages)
-    stats = run_pipeline(spec)
+    stats = run_pipeline(spec, refresh_all=args.refresh_all)
     print(f"Serper searches used (at most): {stats['search_queries']}")
     print(f"New companies discovered: {stats['new_companies']}")
     print(f"Postings seen across boards: {stats['jobs_seen']}")
     print(f"Postings matching '{spec.label}': {stats['jobs_matched']}")
+    for error in stats["errors"]:
+        print(f"Skipped: {error}")
 
 
 if __name__ == "__main__":
