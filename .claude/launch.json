@@ -4,7 +4,7 @@
     {
       "name": "streamlit-dashboard",
       "runtimeExecutable": ".venv/Scripts/python.exe",
-      "runtimeArgs": ["-m", "streamlit", "run", "dashboard/app.py", "--server.port", "8501", "--server.headless", "true"],
+      "runtimeArgs": ["-m", "streamlit", "run", "dashboard/app.py", "--server.address", "127.0.0.1", "--server.port", "8501", "--server.headless", "true"],
       "port": 8501
     }
   ]

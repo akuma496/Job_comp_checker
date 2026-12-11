@@ -1,0 +1,8 @@
+[server]
+# Only this computer can open the dashboard.
+address = "127.0.0.1"
+port = 8501
+headless = true
+
+[browser]
+gatherUsageStats = false

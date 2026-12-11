@@ -1,5 +1,0 @@
-# Copy this file to .env and fill in real values. Never commit .env.
-ANTHROPIC_API_KEY=
-SERPER_API_KEY=
-DB_PATH=data/job_comp_checker.db
-USER_EMAIL=user@example.com

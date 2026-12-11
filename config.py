@@ -6,12 +6,15 @@ BASE_DIR = Path(__file__).resolve().parent
 
 
 class Settings(BaseSettings):
-    model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
+    # Absolute path, so scripts (and a future MCP server) started from any
+    # folder still find the repo's .env and the same database.
+    model_config = SettingsConfigDict(env_file=BASE_DIR / ".env", env_file_encoding="utf-8", extra="ignore")
 
     anthropic_api_key: str = ""
     serper_api_key: str = ""
     db_path: str = "data/job_comp_checker.db"
-    user_email: str = "user@example.com"
+    # Only stored in the local users table. Never sent anywhere.
+    user_email: str = ""
 
     claude_model: str = "claude-sonnet-5"
     embedding_model: str = "all-MiniLM-L6-v2"

@@ -9,3 +9,6 @@ data/reference/
 data/resumes/
 *.egg-info/
 .pytest_cache/
+data/*.db-wal
+data/*.db-shm
+data/backups/
