@@ -5,8 +5,9 @@ from pathlib import Path
 import streamlit as st
 
 from config import BASE_DIR
+from dashboard.ui import flash, md_escape
 from db.connection import get_conn, get_or_create
-from resume.parser import extract_raw_text, parsed_resume_to_json, structure_resume
+from resume.parser import SUPPORTED_RESUME_TYPES, extract_raw_text, parsed_resume_to_json, structure_resume
 
 RESUME_DIR = BASE_DIR / "data" / "resumes"
 
@@ -25,9 +26,9 @@ def _load_resumes() -> list[dict]:
     with get_conn() as conn:
         rows = conn.execute(
             """
-            SELECT resume_versions.id, resumes.display_name, resume_versions.version_label,
-                   resume_versions.file_path, resume_versions.raw_text, resume_versions.parsed_json,
-                   resume_versions.parsed_at
+            SELECT resume_versions.id, resume_versions.resume_id, resumes.display_name,
+                   resume_versions.version_label, resume_versions.file_path, resume_versions.raw_text,
+                   resume_versions.parsed_json, resume_versions.parsed_at
             FROM resume_versions JOIN resumes ON resumes.id = resume_versions.resume_id
             ORDER BY resume_versions.id DESC
             """
@@ -35,12 +36,75 @@ def _load_resumes() -> list[dict]:
     return [dict(r) for r in rows]
 
 
+def _delete_version(version: dict) -> None:
+    """Remove a resume version, its match results and its uploaded file. The
+    resume group goes too when this was its last version."""
+    with get_conn() as conn:
+        conn.execute("DELETE FROM matches WHERE resume_version_id = ?", (version["id"],))
+        conn.execute("UPDATE job_status SET resume_version_id = NULL WHERE resume_version_id = ?", (version["id"],))
+        conn.execute("DELETE FROM resume_versions WHERE id = ?", (version["id"],))
+        remaining = conn.execute(
+            "SELECT COUNT(*) FROM resume_versions WHERE resume_id = ?", (version["resume_id"],)
+        ).fetchone()[0]
+        if remaining == 0:
+            conn.execute("DELETE FROM resumes WHERE id = ?", (version["resume_id"],))
+    path = Path(version["file_path"] or "")
+    try:
+        if path.is_file() and path.resolve().is_relative_to(RESUME_DIR.resolve()):
+            path.unlink()
+    except OSError:
+        pass
+
+
+def _structure(version: dict) -> None:
+    with st.spinner("Structuring resume..."):
+        try:
+            parsed = structure_resume(version["raw_text"])
+            with get_conn() as conn:
+                conn.execute(
+                    "UPDATE resume_versions SET parsed_json = ?, parsed_at = datetime('now') WHERE id = ?",
+                    (parsed_resume_to_json(parsed), version["id"]),
+                )
+                # Matches were computed from the old structure.
+                conn.execute("DELETE FROM matches WHERE resume_version_id = ?", (version["id"],))
+        except Exception as exc:
+            st.error(f"Structuring failed: {exc}")
+        else:
+            flash(f'Structured "{version["display_name"]} / {version["version_label"]}". Recompute its matches on Portfolio.')
+            st.rerun()
+
+
+def _render_structured(data: dict) -> None:
+    experience = data.get("experience") or []
+    st.write(f"**Experience** ({len(experience)})")
+    for exp in experience:
+        end = exp.get("end_date") or "present"
+        st.write(md_escape(f"- {exp.get('title', '')} @ {exp.get('company', '')} ({exp.get('start_date')} → {end})"))
+        for bullet in exp.get("bullets") or []:
+            st.caption(md_escape(f"· {bullet}"))
+    projects = data.get("projects") or []
+    if projects:
+        st.write(f"**Projects** ({len(projects)})")
+        for project in projects:
+            st.write(md_escape(f"- {project.get('name', '')}"))
+            for bullet in project.get("bullets") or []:
+                st.caption(md_escape(f"· {bullet}"))
+    education = data.get("education") or []
+    st.write(f"**Education** ({len(education)})")
+    for edu in education:
+        field = f" in {edu['field_of_study']}" if edu.get("field_of_study") else ""
+        st.write(md_escape(f"- {edu.get('degree', '')}{field}, {edu.get('institution', '')}"))
+    st.write("**Skills claimed**: " + md_escape(", ".join(data.get("skills_claimed") or [])))
+    if "projects" not in data:
+        st.caption("Parsed before projects were supported. Re-parse to include them.")
+
+
 def render() -> None:
     st.header("Resumes")
     st.caption(
         "Upload a resume file per tailored version (e.g. \"backend-focused\", \"data-focused\"). "
-        "Raw text is extracted now; structured parsing (experience entries, dates, skills) and "
-        "matching against jobs arrive with the matching engine."
+        "Raw text is extracted on upload; \"Parse structure\" (1 Claude call) adds experience, "
+        "dates, education, projects and skills, which matching and the credibility check use."
     )
 
     existing_names = sorted({r["display_name"] for r in _load_resumes()})
@@ -55,7 +119,7 @@ def render() -> None:
             placeholder='e.g. "v1"',
             help="Only used when uploading a single file. For multiple files, each version label is derived from its filename.",
         )
-        uploaded_files = st.file_uploader("Resume file(s)", type=["pdf", "docx", "txt"], accept_multiple_files=True)
+        uploaded_files = st.file_uploader("Resume file(s)", type=list(SUPPORTED_RESUME_TYPES), accept_multiple_files=True)
         submitted = st.form_submit_button("Add resume version(s)")
 
     if submitted:
@@ -90,8 +154,13 @@ def render() -> None:
 
                 try:
                     raw_text = extract_raw_text(dest_path)
-                except ValueError as exc:
-                    st.error(f"{uploaded_file.name}: {exc}")
+                except Exception as exc:
+                    dest_path.unlink(missing_ok=True)
+                    flash(f"{uploaded_file.name}: could not read it ({exc})", "error")
+                    continue
+                if not raw_text.strip():
+                    dest_path.unlink(missing_ok=True)
+                    flash(f"{uploaded_file.name}: no text found (a scanned image PDF?)", "error")
                     continue
 
                 with get_conn() as conn:
@@ -107,8 +176,8 @@ def render() -> None:
 
             if added:
                 summary = ", ".join(f'"{label}" ({chars} chars)' for label, chars in added)
-                st.success(f'Added to "{display_name}": {summary}')
-                st.rerun()
+                flash(f'Added to "{display_name}": {summary}')
+            st.rerun()
 
     st.divider()
     st.subheader("Uploaded resume versions")
@@ -119,37 +188,22 @@ def render() -> None:
 
     for version in versions:
         with st.expander(f"{version['display_name']} — {version['version_label']}"):
-            st.caption(Path(version["file_path"]).name)
+            st.caption(Path(version["file_path"] or "").name)
+
+            actions = st.columns([2, 2, 3])
+            parse_label = "Re-parse structure (1 Claude call)" if version["parsed_json"] else "Parse structure (1 Claude call)"
+            if actions[0].button(parse_label, key=f"parse_{version['id']}"):
+                _structure(version)
+            confirm = actions[2].checkbox("Yes, delete this version", key=f"confirm_delete_{version['id']}")
+            if actions[1].button("Delete version", key=f"delete_{version['id']}", disabled=not confirm):
+                _delete_version(version)
+                flash(f'Deleted "{version["display_name"]} / {version["version_label"]}" and its matches.')
+                st.rerun()
 
             if version["parsed_json"]:
                 st.success(f"Structured (parsed {version['parsed_at']})")
-                data = json.loads(version["parsed_json"])
-                st.write(f"**Experience** ({len(data['experience'])})")
-                for exp in data["experience"]:
-                    end = exp["end_date"] or "present"
-                    st.write(f"- {exp['title']} @ {exp['company']} ({exp['start_date']} → {end})")
-                    for bullet in exp["bullets"]:
-                        st.caption(f"　· {bullet}")
-                st.write(f"**Education** ({len(data['education'])})")
-                for edu in data["education"]:
-                    st.write(f"- {edu['degree']}, {edu['institution']}")
-                st.write(f"**Skills claimed**: {', '.join(data['skills_claimed'])}")
-            else:
-                if st.button("Parse structure (uses 1 Claude call)", key=f"parse_{version['id']}"):
-                    with st.spinner("Structuring resume..."):
-                        try:
-                            parsed = structure_resume(version["raw_text"])
-                            parsed_json = parsed_resume_to_json(parsed)
-                            with get_conn() as conn:
-                                conn.execute(
-                                    "UPDATE resume_versions SET parsed_json = ?, parsed_at = datetime('now') WHERE id = ?",
-                                    (parsed_json, version["id"]),
-                                )
-                        except Exception as exc:
-                            st.error(f"Structuring failed: {exc}")
-                        else:
-                            st.rerun()
+                _render_structured(json.loads(version["parsed_json"]))
 
             st.divider()
-            preview = (version["raw_text"] or "")[:2000]
-            st.text(preview + ("..." if len(version["raw_text"] or "") > 2000 else ""))
+            raw_text = version["raw_text"] or ""
+            st.text(raw_text[:2000] + ("..." if len(raw_text) > 2000 else ""))

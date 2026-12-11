@@ -4,7 +4,10 @@ import pandas as pd
 import streamlit as st
 
 from dashboard.charts import REQ_TYPE_LABELS, build_requirement_count_bar, render_req_type_badge
+from dashboard.ui import flash, md_escape, render_eligibility
 from db.connection import get_conn
+from db.queries import load_profile
+from matching.eligibility import assess_job
 from requirements_extraction.pipeline import process_job
 
 REQ_TYPE_ORDER = ["explicit", "context_inferred", "cooccurring"]
@@ -44,9 +47,8 @@ def _load_job_detail(job_id: int) -> dict:
 def render() -> None:
     st.header("Jobs & Requirements Browser")
     st.caption(
-        "Browse jobs ingested so far (Milestone 1) and their explicit / context-inferred / "
-        "co-occurring requirements (Milestone 2). Match/gap scoring against a resume arrives "
-        "in a later milestone."
+        "Browse ingested jobs and their explicit, context-inferred and co-occurring requirements. "
+        "Match scores are on the Single Job Match and Portfolio pages."
     )
 
     df = _load_jobs_df()
@@ -93,15 +95,20 @@ def render() -> None:
     meta_cols[2].metric("Source", job["source_type"])
     meta_cols[3].metric("Status", job["status"])
     if job["posting_url"]:
-        st.markdown(f"[View original posting]({job['posting_url']})")
+        st.link_button("Open posting", job["posting_url"])
+    _, gate_results = assess_job(job["raw_text"], job["location"], job["remote_flag"], load_profile())
+    render_eligibility(gate_results)
+    with st.expander("Posting text"):
+        st.text(job["raw_text"])
 
-    if st.button("Re-extract this job", key=f"reextract_{job_id}", help="Costs 1 Claude API call"):
+    if st.button("Extract / re-extract this job", key=f"reextract_{job_id}", help="Costs 1 Claude API call"):
         with st.spinner("Extracting requirements..."):
             try:
-                process_job(job_id)
+                stats = process_job(job_id)
             except Exception as exc:
                 st.error(f"Extraction failed: {exc}")
             else:
+                flash(f"Extracted {stats['explicit']} explicit and {stats['context_inferred']} implied requirement(s).")
                 st.rerun()
 
     reqs_by_type: dict[str, list[dict]] = {t: [] for t in REQ_TYPE_ORDER}
@@ -110,7 +117,7 @@ def render() -> None:
 
     counts = {t: len(reqs_by_type.get(t, [])) for t in REQ_TYPE_ORDER}
     if sum(counts.values()) == 0:
-        st.warning("This job hasn't been through requirement extraction yet (Milestone 2).")
+        st.warning("This job hasn't been through requirement extraction yet.")
         return
 
     st.plotly_chart(build_requirement_count_bar(counts), use_container_width=True)
@@ -128,4 +135,4 @@ def render() -> None:
                     unsafe_allow_html=True,
                 )
                 if item["source_detail"]:
-                    st.caption(f"why: {item['source_detail']}")
+                    st.caption(md_escape(f"why: {item['source_detail']}"))
