@@ -47,7 +47,7 @@ def _load_job_detail(job_id: int) -> dict:
 def render() -> None:
     st.caption(
         "Browse ingested jobs and their explicit, context-inferred and co-occurring requirements. "
-        "Match scores are on the Single Job Match and Portfolio pages."
+        "Fit scores and triage are on the Apply queue page."
     )
 
     df = _load_jobs_df()

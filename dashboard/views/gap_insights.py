@@ -5,7 +5,7 @@ import pandas as pd
 import streamlit as st
 
 from dashboard.charts import build_gap_bar_figure, build_heatmap_figure, category_label
-from dashboard.ui import eligibility_label, flash
+from dashboard.ui import flash
 from db.connection import get_conn
 from db.queries import JOB_STATUSES, NOT_ARCHIVED_SQL, job_statuses, load_profile, load_resume_versions
 from matching.eligibility import assess_job
@@ -54,31 +54,31 @@ def _skill_names() -> dict[int, str]:
 
 
 def render() -> None:
-    st.caption("Every tracked job for one resume version: what to apply to next, and your most common gaps.")
+    st.caption(
+        "Your most common gaps across many jobs, and how well one resume covers each category. "
+        "To triage single jobs, use the Apply queue."
+    )
 
     resume_versions = load_resume_versions()
     if not resume_versions:
         st.info('No resumes uploaded yet. Add one on the "Resumes" page.')
         return
 
-    resume_options = {f"{r['display_name']} / {r['version_label']} (#{r['id']})": r["id"] for r in resume_versions}
-    resume_version_id = resume_options[st.selectbox("Resume version", list(resume_options.keys()))]
+    resume_options = {f"{r['display_name']} / {r['version_label']}": r["id"] for r in resume_versions}
+    resume_version_id = resume_options[st.selectbox("Resume version", list(resume_options), key="insights_resume")]
 
     active_ids = set(_active_job_ids())
     missing_ids = active_ids - _matched_job_ids(resume_version_id)
 
     def _run_matches(job_ids: list[int]) -> None:
-        progress = st.progress(0.0)
-        status = st.empty()
+        progress = st.progress(0.0, text="Scoring (local, no API cost)...")
 
         def _on_progress(i: int, total: int, job_id: int) -> None:
-            status.write(f"Matching job {job_id} ({i + 1}/{total})...")
-            progress.progress((i + 1) / total)
+            progress.progress((i + 1) / total, text=f"Scoring job {job_id} ({i + 1}/{total})...")
 
         results = compute_match_batch(resume_version_id, job_ids, progress_callback=_on_progress)
-        status.empty()
         failed = {job_id: r for job_id, r in results.items() if isinstance(r, Exception)}
-        flash(f"Matched {len(results) - len(failed)} job(s).")
+        flash(f"Scored {len(results) - len(failed)} job(s).")
         for job_id, error in failed.items():
             flash(f"Job {job_id} failed: {error}", "warning")
         st.rerun()
@@ -89,14 +89,14 @@ def render() -> None:
             _run_matches(sorted(missing_ids))
     with col2:
         if active_ids and st.button(
-            f"Rescore all {len(active_ids)} job(s) (local, no API cost)",
-            help="Force-redo every match, not just missing ones — useful after tuning changes (thresholds, taxonomy, etc.)",
+            f"Rescore all {len(active_ids)} non-archived job(s) (local, no API cost)",
+            help="Redo every match, not just missing ones: after tuning changes, or to fill in proof points on old scores.",
         ):
             _run_matches(sorted(active_ids))
 
     matches = _load_matches_with_jobs(resume_version_id)
     if not matches:
-        st.info("No matches computed yet for this resume version.")
+        st.info("No jobs scored yet for this resume version.")
         return
 
     profile = load_profile()
@@ -108,76 +108,30 @@ def render() -> None:
     # --- Filters -------------------------------------------------------------------
     with st.container(border=True):
         f1, f2, f3 = st.columns([2, 2, 1])
-        search = f1.text_input("Search title or company", key="portfolio_search")
-        status_filter = f2.multiselect("Status", list(JOB_STATUSES), default=["new", "shortlisted"])
-        min_score = f3.slider("Min match %", 0, 100, 0, step=5)
-        g1, g2 = st.columns(2)
-        hide_blockers = g1.checkbox("Hide dealbreakers", value=True, help='Set your facts under "My eligibility" in the sidebar.')
-        hide_incomplete = g2.checkbox("Hide jobs that need extraction", value=True)
+        search = f1.text_input("Search title or company", key="insights_search")
+        status_filter = f2.multiselect(
+            "Your status", list(JOB_STATUSES), format_func=str.capitalize, key="insights_status",
+            help="Leave empty to include every job, archived ones too.",
+        )
+        min_score = f3.slider("Minimum fit %", 0, 100, 0, step=5, key="insights_min_fit")
+        hide_blockers = st.checkbox(
+            "Leave out dealbreakers", value=False, key="insights_hide_blockers",
+            help='Uses your facts under "My eligibility" in the sidebar.',
+        )
 
     def keep(m: dict) -> bool:
+        if m["overall_score"] is None:
+            return False
         if search and search.lower() not in f"{m['title']} {m['company']}".lower():
             return False
         if status_filter and m["job_status"] not in status_filter:
             return False
         if hide_blockers and m["eligibility"] == "blocker":
             return False
-        if m["overall_score"] is None:
-            return not hide_incomplete
         return m["overall_score"] * 100 >= min_score
 
     shown = [m for m in matches if keep(m)]
-    st.write(f"{len(shown)} of {len(matches)} job(s) shown")
-    if not profile:
-        st.caption('Tip: fill in "My eligibility" in the sidebar so jobs you can\'t take are flagged.')
-
-    st.header("Best matches")
-    best_matches_df = pd.DataFrame(
-        [
-            {
-                "Rank": i + 1,
-                "Job": m["title"],
-                "Company": m["company"],
-                "Location": m["location"] or "",
-                "Match %": round(m["overall_score"] * 100) if m["overall_score"] is not None else None,
-                "Eligible": eligibility_label(m["eligibility"]),
-                "Status": m["job_status"],
-            }
-            for i, m in enumerate(shown)
-        ]
-    )
-    if shown:
-        selection = st.dataframe(
-            best_matches_df,
-            hide_index=True,
-            width="stretch",
-            on_select="rerun",
-            selection_mode="single-row",
-            column_config={
-                "Match %": st.column_config.ProgressColumn(
-                    format="%d%%", min_value=0, max_value=100,
-                    help="Blank means this job still needs requirement extraction",
-                ),
-                "Eligible": st.column_config.TextColumn(help='Set your facts under "My eligibility" in the sidebar'),
-            },
-        )
-        selected_rows = selection.selection.rows if selection and selection.selection else []
-        if selected_rows:
-            selected_match = shown[selected_rows[0]]
-            name = f"{selected_match['title']} — {selected_match['company']}"
-            open_col, posting_col = st.columns(2)
-            if open_col.button(f"Open match details: {name}", icon=":material/arrow_forward:", width="stretch"):
-                from dashboard.navigation import SINGLE_JOB  # imported here: navigation imports this module
-
-                st.session_state["_jump_to_job_id"] = selected_match["job_id"]
-                st.session_state["_jump_to_resume_version_id"] = resume_version_id
-                st.switch_page(SINGLE_JOB)
-            if selected_match["posting_url"]:
-                posting_col.link_button(
-                    f"Open posting: {name}", selected_match["posting_url"], icon=":material/open_in_new:", width="stretch"
-                )
-        else:
-            st.caption("Select a row to open its match details or its posting.")
+    st.write(f"{len(shown)} scored job(s) included")
 
     scored = [m for m in shown if m["overall_score"] is not None]
     if not scored:

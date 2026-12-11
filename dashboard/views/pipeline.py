@@ -6,7 +6,7 @@ from dashboard.ui import flash
 from dashboard.views.keywords import clear_report_cache
 from db.queries import archive_jobs_first_seen_before, count_archivable, unarchive_all
 from ingestion.discovery import MAX_PAGES, SearchSpec, build_query
-from ingestion.manual import ingest_manual_posting
+from ingestion.cleanup import clean_stored_html, count_html_postings
 from ingestion.pipeline import run_pipeline
 from ingestion.registry import ATS_REGISTRY
 from requirements_extraction.pipeline import (
@@ -45,7 +45,7 @@ def _confirm_ingestion(spec: SearchSpec, refresh_all: bool) -> None:
 
 
 def _ingestion_section() -> None:
-    st.header("1. Pull jobs (Serper.dev search + ATS boards)")
+    st.subheader("Pull jobs (Serper.dev search + ATS boards)")
     st.caption(
         f"Searches Greenhouse, Lever, Ashby, Workable and SmartRecruiters. Costs one Serper.dev "
         f"search per ATS per results page ({len(ATS_REGISTRY)} × pages per run), not per job."
@@ -60,7 +60,7 @@ def _ingestion_section() -> None:
         "Location", placeholder="San Francisco",
         help="Added to the search, and postings elsewhere are skipped. Remote postings always pass.",
     )
-    pages = col_pages.number_input("Result pages", min_value=1, max_value=MAX_PAGES, value=1)
+    pages = col_pages.number_input("Pages", min_value=1, max_value=MAX_PAGES, value=1, help="Result pages per job board")
     refresh_all = st.checkbox(
         "Also re-read every company found by earlier searches",
         help="Slower. Without it, only the companies this search finds are read.",
@@ -72,39 +72,6 @@ def _ingestion_section() -> None:
         st.caption("Add at least one role title to run ingestion.")
     if st.button("Run ingestion…", disabled=not titles):
         _confirm_ingestion(SearchSpec(titles=titles, keywords=keywords, location=location, pages=int(pages)), refresh_all)
-
-
-def _manual_section() -> None:
-    st.header("2. Add a job by hand")
-    st.caption("For postings from LinkedIn, Workday or a company site. Extract it afterwards (1 Claude call).")
-    # A new key empties the form after a successful add; after an error the text stays.
-    form_round = st.session_state.setdefault("_manual_form_round", 0)
-    with st.form(f"manual_job_form_{form_round}"):
-        c1, c2 = st.columns(2)
-        company = c1.text_input("Company")
-        title = c2.text_input("Job title")
-        c3, c4 = st.columns(2)
-        url = c3.text_input("Link to the posting", help="Used to open it later and to spot duplicates.")
-        location = c4.text_input("Location")
-        text = st.text_area("Posting text (paste the whole description)", height=200)
-        extract_now = st.checkbox("Extract requirements now (1 Claude call)")
-        submitted = st.form_submit_button("Add job")
-    if submitted:
-        empty = [name for name, value in (("Company", company), ("Job title", title), ("Posting text", text)) if not value.strip()]
-        if empty:
-            st.error(f"Required but empty: {', '.join(empty)}. Fill them in and add the job again.")
-            return
-        job_id = ingest_manual_posting(text, title.strip(), company.strip(), posting_url=url, location=location)
-        message = f'Added "{title.strip()}" at {company.strip()} (job #{job_id}).'
-        if extract_now:
-            try:
-                stats = process_job(job_id)
-                message += f" Extracted {stats['explicit']} explicit requirement(s)."
-            except Exception as exc:
-                flash(f"Job added, but extraction failed: {exc}", "error")
-        flash(message)
-        st.session_state["_manual_form_round"] = form_round + 1
-        st.rerun()
 
 
 @st.dialog("Extract requirements?")
@@ -121,8 +88,8 @@ def _confirm_extraction(job_ids: list[int]) -> None:
 
 
 def _extraction_section() -> None:
-    st.header("3. Extract requirements")
-    st.caption("Costs Anthropic API credit — one Claude call per job processed. Archived jobs are skipped.")
+    st.subheader("Extract requirements (Claude)")
+    st.caption("One Claude call per job. Archived jobs are skipped.")
     incomplete_ids = incomplete_job_ids()
     st.write(
         f"Jobs needing extraction (never processed, posting changed, or failed before): **{len(incomplete_ids)}**"
@@ -155,26 +122,26 @@ def _run_extraction(incomplete_ids: list[int]) -> None:
 
 
 def _taxonomy_section() -> None:
-    st.header("4. Rebuild skill links")
+    st.subheader("Rebuild skill links")
     st.caption(
         "Loads the curated skills list (reference/skills_seed.csv), re-links every requirement to it, "
-        "rebuilds co-occurrence suggestions and clears stored matches so they're recomputed. "
-        "Local only — no API cost. Run it after editing the seed CSV."
+        "rebuilds co-occurrence suggestions and clears stored scores so they're recomputed. "
+        "Run it after editing the seed CSV."
     )
     if st.button("Rebuild skill links"):
         with st.spinner("Rebuilding..."):
             result = rebuild_taxonomy_links()
         flash(
             f"{result['relinked']} requirement link(s) changed; {result['cooccurring']} co-occurring hint(s) "
-            f"across {result['jobs']} job(s). Recompute matches on the Portfolio page."
+            f"across {result['jobs']} job(s). Rescore jobs on the Apply queue or Gap insights (local, free)."
         )
         st.rerun()
 
 
 def _archive_section() -> None:
-    st.header("5. Archive jobs you won't apply to")
+    st.subheader("Archive jobs you won't apply to")
     st.caption(
-        "Archived jobs leave Portfolio and Single Job Match and are skipped by extraction, but stay in the "
+        "Archived jobs leave the Apply queue and are skipped by extraction, but stay in the "
         "database as reference text for the Keyword Scanner. Jobs you shortlisted, applied to, skipped or "
         "were rejected from keep their status."
     )
@@ -197,14 +164,39 @@ def _archive_section() -> None:
         st.rerun()
 
 
+def _html_cleanup_section() -> None:
+    st.subheader("Clean HTML from stored postings")
+    count = count_html_postings()
+    st.caption(
+        "Some postings stored before an ingestion fix still contain HTML tags. This strips them in place; "
+        "their requirements and scores are kept."
+    )
+    if st.button(f"Clean {count} posting(s)", disabled=count == 0, width="stretch"):
+        cleaned = clean_stored_html()
+        clear_report_cache()
+        flash(f"Cleaned HTML from {cleaned} posting(s).")
+        st.rerun()
+
+
 def render() -> None:
-    st.caption("Trigger ingestion and requirement extraction without leaving the browser.")
-    _ingestion_section()
-    st.divider()
-    _manual_section()
-    st.divider()
-    _extraction_section()
-    st.divider()
-    _taxonomy_section()
-    st.divider()
-    _archive_section()
+    st.caption(
+        'Free actions run on this computer. Paid actions use API credit and ask you to confirm the cost first. '
+        'To add one job by hand, use "Add a job" in the sidebar.'
+    )
+    free_col, paid_col = st.columns(2, gap="large")
+    with free_col:
+        with st.container(border=True):
+            st.header("Free, local")
+            st.markdown(":green-badge[:material/home: No API cost]")
+            _archive_section()
+            st.divider()
+            _html_cleanup_section()
+            st.divider()
+            _taxonomy_section()
+    with paid_col:
+        with st.container(border=True):
+            st.header("Paid API")
+            st.markdown(":orange-badge[:material/payments: Uses API credit · asks first]")
+            _ingestion_section()
+            st.divider()
+            _extraction_section()

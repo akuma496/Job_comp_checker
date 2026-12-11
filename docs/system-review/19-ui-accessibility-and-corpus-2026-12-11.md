@@ -15,7 +15,7 @@ and the chat audit that came with it. Overrides [09](09-dashboard-and-cli.md) wh
 | Radar chart (orange vs green, no text) | Replaced by a table with progress bars per category | `single_job.py` |
 | Requirement-count bar chart | Replaced by three numbers (`st.metric`) | `jobs_browser.py` |
 | Charts had no text alternative | Every chart has a "Show as a table" expander; long labels shortened with the full text on hover | `portfolio.py`, `charts.py` |
-| No per-page title or URL, no h1 | `st.navigation` + `st.Page`: each page has a URL (`/job`, `/jobs`, `/keywords`, `/resumes`, `/pipeline`; Portfolio is `/`), a browser-tab title and one h1; sections are h2/h3 | `navigation.py`, `app.py` |
+| No per-page title or URL, no h1 | `st.navigation` + `st.Page`: each page has a URL (`/jobs`, `/keywords`, `/resumes`, `/pipeline`, ...; the home page is `/`), a browser-tab title and one h1; sections are h2/h3 | `navigation.py`, `app.py` |
 | Gap, proof and resume lists were loose paragraphs (fake bullets, bold-as-heading) | One markdown list per group, nested lists for resume bullets, real headings | views |
 | 113 identical "Open" links in Best Matches | Column removed; the selected row gets "Open match details: <job>" and "Open posting: <job>" | `portfolio.py` |
 | Eligibility shown as emoji only in the table | Words: "⛔ Dealbreaker", "✅ OK" … | `portfolio.py` |
@@ -58,3 +58,32 @@ with one resume:
   asked (`matching/experience.py`, shared with the tab watcher).
 - Posting text is passed through `strip_html` first, since some older Greenhouse rows
   still hold HTML. Results are cached for 10 minutes and cleared when jobs are archived.
+
+## Apply queue and the UI draft's ideas (later the same day)
+
+Built from Antigravity's UI draft (a static HTML mockup with sample data), inside
+Streamlit rather than as a separate frontend.
+
+- **Apply queue** (`views/apply_queue.py`, home page `/`) replaces Portfolio's table
+  and the Single Job Match page: the ranked list and the selected job's card side by
+  side. The selection is kept by job id, so a status change that drops a job from the
+  list never silently shows another job's card in its place. Summary line: ready to
+  apply, dealbreakers hidden, applied, not scored yet.
+- **Job card** (`dashboard/job_card.py`): header with "Open <company> posting" and a
+  status segmented control; 1) eligibility, 2) best resume (fit, stated gaps and
+  matched count per resume, best pick named), 3) coverage table, 4) tabs for stated
+  gaps, what matched, implied and often paired, resume credibility, posting text.
+- **Gap insights** (`views/gap_insights.py`, was Portfolio): the gap chart and heatmap,
+  across every scored job by default, archived ones included.
+- **Sidebar**: "Add a job" dialog (moved from Pipeline Controls) and a summary of your
+  eligibility facts with an "Edit eligibility" dialog.
+- **Pipeline Controls**: "Free, local" and "Paid API" columns. New free action: clean
+  HTML left in older postings (`ingestion/cleanup.py`), which keeps requirements and
+  scores and stores the clean text's hash so the next ingestion doesn't treat the
+  posting as changed.
+- Success messages are toasts (they don't push the page under the cursor); warnings
+  and errors stay on the page.
+
+Not built: the draft's must-have vs nice-to-have split. Extraction only records stated
+vs implied, so the card says "Stated gaps", not "Must-have gaps". Adding it means a
+prompt change and re-extraction (Claude calls).

@@ -47,22 +47,28 @@ streamlit run dashboard/app.py
 ```
 
 Opens at `http://localhost:8501` (this computer only; see `.streamlit/config.toml`)
-with five pages, plus a **My eligibility** panel in the sidebar (citizenship,
-clearance, sponsorship, countries) used to flag jobs you can't take:
+with six pages. The sidebar has an **Add a job** button (paste a posting from LinkedIn,
+Workday or a company site) and a **My eligibility** summary (citizenship, clearance,
+sponsorship, on-site, countries) used to flag jobs you can't take.
 
-- **Single Job Match** — one job against one resume: open-posting link, Applied /
-  Shortlist / Skip status, eligibility strip (dealbreakers), match score, which of
-  your resumes fits best, gaps stated in the posting, what matched (proof points),
-  and collapsed details (implied gaps, co-occurring hints, radar, credibility, posting text)
-- **Portfolio** — every tracked job ranked by fit, filterable by status, match %,
-  search, dealbreakers and jobs that still need extraction; most frequent gaps
-  (grouped by skill) and a coverage heatmap
-- **Jobs Browser** — browse/filter ingested jobs, inspect their explicit /
-  context-inferred / co-occurring requirements, extract individually
+- **Apply queue** (home) — jobs ranked by fit for one resume, filterable by status,
+  fit, search, dealbreakers and jobs that still need extraction, with a summary line
+  (ready to apply, dealbreakers hidden, applied). Selecting a job shows its card next
+  to the list: open-posting link and status (new / shortlisted / applied / skipped /
+  rejected / archived), 1) eligibility, 2) which of your resumes fits best, 3) coverage
+  by category, 4) tabs for stated gaps, what matched (proof points), implied and
+  often-paired requirements, resume credibility and the posting text
+- **Gap insights** — most frequent gaps (grouped by skill) and a coverage heatmap
+  across many jobs, archived ones included; bulk scoring (local, free)
+- **Jobs Browser** — browse/filter ingested jobs, inspect their stated / implied /
+  often-paired requirements, extract individually
+- **Keyword Scanner** — skills, recruiter phrases, action verbs and posting format
+  across archived or all postings, next to what one resume says (local, free)
 - **Resumes** — upload PDF/DOCX/TXT/MD/TEX (multiple at once), parse into structured
   data (experience, education, projects, skills), re-parse or delete versions
-- **Pipeline Controls** — pull new jobs, add a job by hand, extract incomplete jobs,
-  rebuild skill links
+- **Pipeline Controls** — free, local actions (archive old jobs, clean HTML left in
+  older postings, rebuild skill links) next to paid ones (pull new jobs, extract
+  requirements), which confirm their cost first
 
 Everything is idempotent and safe to re-run.
 

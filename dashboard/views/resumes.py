@@ -70,7 +70,7 @@ def _structure(version: dict) -> None:
         except Exception as exc:
             st.error(f"Structuring failed: {exc}")
         else:
-            flash(f'Structured "{version["display_name"]} / {version["version_label"]}". Recompute its matches on Portfolio.')
+            flash(f'Structured "{version["display_name"]} / {version["version_label"]}". Rescore its jobs on Gap insights (local, free).')
             st.rerun()
 
 
