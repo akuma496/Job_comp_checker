@@ -4,6 +4,7 @@ __pycache__/
 .venv/
 venv/
 data/*.db
+data/tab_watch_*
 data/reference/
 data/resumes/
 *.egg-info/
