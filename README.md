@@ -27,12 +27,13 @@ Runs entirely local (Windows), Python end-to-end, SQLite for storage.
    ```powershell
    python -m venv .venv
    .venv\Scripts\Activate.ps1
-   pip install -e .
+   pip install -e ".[dev]"
    ```
 2. Copy `.env.example` to `.env` and fill in:
    - `ANTHROPIC_API_KEY` — used for requirement extraction and resume structuring
    - `SERPER_API_KEY` — used to discover company ATS boards (Greenhouse/Lever/Ashby/Workable/SmartRecruiters)
-3. One-time: seed the skills taxonomy and download the O*NET reference data:
+3. One-time: seed the skills taxonomy (from `reference/skills_seed.csv`) and download
+   the O*NET reference data:
    ```powershell
    python scripts/load_taxonomy.py
    python scripts/fetch_reference_data.py
@@ -45,17 +46,23 @@ Runs entirely local (Windows), Python end-to-end, SQLite for storage.
 streamlit run dashboard/app.py
 ```
 
-Opens at `http://localhost:8501` with five pages:
+Opens at `http://localhost:8501` (this computer only; see `.streamlit/config.toml`)
+with five pages, plus a **My eligibility** panel in the sidebar (citizenship,
+clearance, sponsorship, countries) used to flag jobs you can't take:
 
-- **Single Job Match** — pick a job + resume version → match score, radar chart
-  (job requirements vs. resume coverage by category), ranked gap list, credibility
-  report
-- **Portfolio** — every tracked job ranked by fit ("Best Matches"), a coverage
-  heatmap, and a "most frequent gaps" chart across everything you're tracking
+- **Single Job Match** — one job against one resume: open-posting link, Applied /
+  Shortlist / Skip status, eligibility strip (dealbreakers), match score, which of
+  your resumes fits best, gaps stated in the posting, what matched (proof points),
+  and collapsed details (implied gaps, co-occurring hints, radar, credibility, posting text)
+- **Portfolio** — every tracked job ranked by fit, filterable by status, match %,
+  search, dealbreakers and jobs that still need extraction; most frequent gaps
+  (grouped by skill) and a coverage heatmap
 - **Jobs Browser** — browse/filter ingested jobs, inspect their explicit /
-  context-inferred / co-occurring requirements, re-extract individually
-- **Resumes** — upload PDF/DOCX/TXT (multiple at once), parse into structured data
-- **Pipeline Controls** — pull new jobs, bulk re-extract, reload the skills taxonomy
+  context-inferred / co-occurring requirements, extract individually
+- **Resumes** — upload PDF/DOCX/TXT/MD/TEX (multiple at once), parse into structured
+  data (experience, education, projects, skills), re-parse or delete versions
+- **Pipeline Controls** — pull new jobs, add a job by hand, extract incomplete jobs,
+  rebuild skill links
 
 Everything is idempotent and safe to re-run.
 
@@ -68,7 +75,20 @@ python scripts/paste_job.py --company "Acme" --title "AI Engineer" --file postin
 python scripts/list_jobs.py
 python scripts/show_requirements.py --job-id 49
 python scripts/load_taxonomy.py                            # local only, no API cost
+python scripts/watch_tabs.py                               # Firefox tab watcher
+python -m pytest                                           # tests
 ```
+
+### How matching works (short version)
+
+Each requirement earns credit 0–1: keyword matches against the curated skills
+taxonomy (partial credit when a requirement names several skills), degree
+requirements compared by level (a Master's covers "Bachelor's required"), and local
+embedding similarity for paraphrases (credit grows from 0 at 0.45 to 1 at 0.70).
+Explicit requirements weigh 1.0, implied ones 0.6 × Claude's confidence;
+co-occurring suggestions are shown but not scored. Eligibility rules (citizenship,
+clearance, sponsorship, start-by dates) are left out of the score and judged against
+your profile instead. Jobs with no extracted requirements get no score.
 
 ## Project structure
 
@@ -80,5 +100,7 @@ matching/                Local embedding model + hybrid keyword/embedding matchi
 dashboard/               Streamlit app and views
 db/                      SQLite schema, connection helper, shared queries
 scripts/                 CLI entry points
-data/reference/          Skills taxonomy seed CSV, O*NET reference data (gitignored)
+reference/               Curated skills taxonomy seed CSV (tracked)
+tests/                   pytest suite (python -m pytest)
+data/                    Database, resumes, O*NET data, backups (gitignored)
 ```

@@ -1,5 +1,9 @@
 # 13 · Known issues
 
+> **Update 2026-12-11:** most of these are now fixed. See
+> [17-fixes-2026-12-11.md](17-fixes-2026-12-11.md) for the status of each item.
+> This file is kept as written for the review record.
+
 Found while writing this pack (2026-12-11) by reading all the code and querying the
 live database, plus open items carried over from earlier project sessions
 (see [15-history-and-decisions.md](15-history-and-decisions.md)).

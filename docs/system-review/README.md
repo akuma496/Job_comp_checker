@@ -37,6 +37,7 @@ checked.
 | 14 | [14-review-checklist.md](14-review-checklist.md) | What the reviewer should verify, and how |
 | 15 | [15-history-and-decisions.md](15-history-and-decisions.md) | Timeline, the user's original requirements, design decisions and their reasons, plan vs. reality |
 | 16 | [16-roadmap-jobhub.md](16-roadmap-jobhub.md) | The planned (unbuilt) MCP "jobhub" server and its agreed guardrails |
+| 17 | [17-fixes-2026-12-11.md](17-fixes-2026-12-11.md) | **Read first if reviewing current code:** status of every finding after the external reviews, and the new behavior. Overrides 04–13 where they differ. |
 | — | [diagrams/](diagrams/) | Every diagram as a standalone Mermaid `.mmd` file |
 
 Docs 13, 15 and 16 also draw on the project's earlier Claude Code sessions: the
