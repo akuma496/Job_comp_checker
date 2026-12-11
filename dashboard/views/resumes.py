@@ -74,33 +74,48 @@ def _structure(version: dict) -> None:
             st.rerun()
 
 
+def _nested_list(entries: list[tuple[str, list[str]]]) -> str:
+    """Markdown for a list whose items have sub-bullets: real nested lists, not
+    indented paragraphs, so screen readers announce the structure."""
+    lines = []
+    for heading, bullets in entries:
+        lines.append(f"- {md_escape(heading)}")
+        lines.extend(f"    - {md_escape(b)}" for b in bullets)
+    return "\n".join(lines)
+
+
 def _render_structured(data: dict) -> None:
     experience = data.get("experience") or []
-    st.write(f"**Experience** ({len(experience)})")
-    for exp in experience:
-        end = exp.get("end_date") or "present"
-        st.write(md_escape(f"- {exp.get('title', '')} @ {exp.get('company', '')} ({exp.get('start_date')} → {end})"))
-        for bullet in exp.get("bullets") or []:
-            st.caption(md_escape(f"· {bullet}"))
+    st.markdown(f"#### Experience ({len(experience)})")
+    st.markdown(_nested_list([
+        (
+            f"{exp.get('title', '')} @ {exp.get('company', '')} "
+            f"({exp.get('start_date')} → {exp.get('end_date') or 'present'})",
+            exp.get("bullets") or [],
+        )
+        for exp in experience
+    ]))
     projects = data.get("projects") or []
     if projects:
-        st.write(f"**Projects** ({len(projects)})")
-        for project in projects:
-            st.write(md_escape(f"- {project.get('name', '')}"))
-            for bullet in project.get("bullets") or []:
-                st.caption(md_escape(f"· {bullet}"))
+        st.markdown(f"#### Projects ({len(projects)})")
+        st.markdown(_nested_list([(p.get("name", ""), p.get("bullets") or []) for p in projects]))
     education = data.get("education") or []
-    st.write(f"**Education** ({len(education)})")
-    for edu in education:
-        field = f" in {edu['field_of_study']}" if edu.get("field_of_study") else ""
-        st.write(md_escape(f"- {edu.get('degree', '')}{field}, {edu.get('institution', '')}"))
-    st.write("**Skills claimed**: " + md_escape(", ".join(data.get("skills_claimed") or [])))
+    st.markdown(f"#### Education ({len(education)})")
+    st.markdown(_nested_list([
+        (
+            f"{edu.get('degree', '')}{' in ' + edu['field_of_study'] if edu.get('field_of_study') else ''}, "
+            f"{edu.get('institution', '')}",
+            [],
+        )
+        for edu in education
+    ]))
+    st.markdown("#### Skills claimed")
+    st.markdown(md_escape(", ".join(data.get("skills_claimed") or [])) or "None listed.")
     if "projects" not in data:
         st.caption("Parsed before projects were supported. Re-parse to include them.")
 
 
 def render() -> None:
-    st.header("Resumes")
     st.caption(
         "Upload a resume file per tailored version (e.g. \"backend-focused\", \"data-focused\"). "
         "Raw text is extracted on upload; \"Parse structure\" (1 Claude call) adds experience, "
@@ -109,11 +124,20 @@ def render() -> None:
 
     existing_names = sorted({r["display_name"] for r in _load_resumes()})
 
-    with st.form("upload_resume_form", clear_on_submit=True):
-        name_choice = st.selectbox(
-            "Resume", options=["<new resume>"] + existing_names, help="Pick an existing resume to add version(s) to, or create a new one."
+    st.header("Add a resume version")
+    # Outside the form, so the "New resume name" box below enables and disables as
+    # soon as the choice changes (widgets inside a form only update on submit).
+    name_choice = st.selectbox(
+        "Resume", options=["<new resume>"] + existing_names, help="Pick an existing resume to add version(s) to, or create a new one."
+    )
+    # The form's key changes after a successful upload, which empties it. After an
+    # error it keeps what you typed, so you only fix the field the message names.
+    form_round = st.session_state.setdefault("_resume_form_round", 0)
+    with st.form(f"upload_resume_form_{form_round}"):
+        new_name = st.text_input(
+            "New resume name", disabled=name_choice != "<new resume>", placeholder='e.g. "backend-focused"',
+            help="Only used when \"Resume\" is set to <new resume>.",
         )
-        new_name = st.text_input("New resume name", disabled=name_choice != "<new resume>", placeholder='e.g. "backend-focused"')
         version_label = st.text_input(
             "Version label",
             placeholder='e.g. "v1"',
@@ -125,11 +149,11 @@ def render() -> None:
     if submitted:
         display_name = new_name.strip() if name_choice == "<new resume>" else name_choice
         if not display_name:
-            st.error("Give the resume a name.")
+            st.error('"New resume name" is empty. Type a name for the new resume, then submit again.')
         elif not uploaded_files:
-            st.error("Choose at least one file to upload.")
+            st.error('"Resume file(s)" is empty. Choose at least one file, then submit again.')
         elif len(uploaded_files) == 1 and not version_label.strip():
-            st.error("Give this version a label.")
+            st.error('"Version label" is empty. Give this version a label (e.g. "v2"), then submit again.')
         else:
             RESUME_DIR.mkdir(parents=True, exist_ok=True)
             used_labels: set[str] = set()
@@ -177,10 +201,11 @@ def render() -> None:
             if added:
                 summary = ", ".join(f'"{label}" ({chars} chars)' for label, chars in added)
                 flash(f'Added to "{display_name}": {summary}')
+                st.session_state["_resume_form_round"] = form_round + 1
             st.rerun()
 
     st.divider()
-    st.subheader("Uploaded resume versions")
+    st.header("Uploaded resume versions")
     versions = _load_resumes()
     if not versions:
         st.info("No resumes uploaded yet.")
@@ -188,7 +213,7 @@ def render() -> None:
 
     for version in versions:
         with st.expander(f"{version['display_name']} — {version['version_label']}"):
-            st.caption(Path(version["file_path"] or "").name)
+            st.caption(md_escape(Path(version["file_path"] or "").name))
 
             actions = st.columns([2, 2, 3])
             parse_label = "Re-parse structure (1 Claude call)" if version["parsed_json"] else "Parse structure (1 Claude call)"

@@ -4,10 +4,10 @@ from collections import Counter
 import pandas as pd
 import streamlit as st
 
-from dashboard.charts import build_gap_bar_figure, build_heatmap_figure
-from dashboard.ui import STATUS_ICONS, flash
+from dashboard.charts import build_gap_bar_figure, build_heatmap_figure, category_label
+from dashboard.ui import eligibility_label, flash
 from db.connection import get_conn
-from db.queries import JOB_STATUSES, job_statuses, load_profile, load_resume_versions
+from db.queries import JOB_STATUSES, NOT_ARCHIVED_SQL, job_statuses, load_profile, load_resume_versions
 from matching.eligibility import assess_job
 from matching.engine import compute_match_batch
 from requirements_extraction.models import CATEGORIES
@@ -17,8 +17,9 @@ HEATMAP_MAX_ROWS = 40
 
 
 def _active_job_ids() -> list[int]:
+    """Live jobs you might apply to (archived ones are reference text only)."""
     with get_conn() as conn:
-        rows = conn.execute("SELECT id FROM jobs WHERE status = 'active'").fetchall()
+        rows = conn.execute(f"SELECT id FROM jobs WHERE status = 'active' AND {NOT_ARCHIVED_SQL}").fetchall()
     return [r["id"] for r in rows]
 
 
@@ -53,7 +54,6 @@ def _skill_names() -> dict[int, str]:
 
 
 def render() -> None:
-    st.header("Portfolio")
     st.caption("Every tracked job for one resume version: what to apply to next, and your most common gaps.")
 
     resume_versions = load_resume_versions()
@@ -85,11 +85,11 @@ def render() -> None:
 
     col1, col2 = st.columns(2)
     with col1:
-        if missing_ids and st.button(f"Compute matches for {len(missing_ids)} job(s) missing one (local, no API cost)"):
+        if missing_ids and st.button(f"Score {len(missing_ids)} unscored job(s) (local, no API cost)"):
             _run_matches(sorted(missing_ids))
     with col2:
         if active_ids and st.button(
-            f"Recompute ALL {len(active_ids)} matches (local, no API cost)",
+            f"Rescore all {len(active_ids)} job(s) (local, no API cost)",
             help="Force-redo every match, not just missing ones — useful after tuning changes (thresholds, taxonomy, etc.)",
         ):
             _run_matches(sorted(active_ids))
@@ -131,7 +131,7 @@ def render() -> None:
     if not profile:
         st.caption('Tip: fill in "My eligibility" in the sidebar so jobs you can\'t take are flagged.')
 
-    st.subheader("Best Matches")
+    st.header("Best matches")
     best_matches_df = pd.DataFrame(
         [
             {
@@ -140,9 +140,8 @@ def render() -> None:
                 "Company": m["company"],
                 "Location": m["location"] or "",
                 "Match %": round(m["overall_score"] * 100) if m["overall_score"] is not None else None,
-                "Eligible": STATUS_ICONS[m["eligibility"]],
+                "Eligible": eligibility_label(m["eligibility"]),
                 "Status": m["job_status"],
-                "Posting": m["posting_url"],
             }
             for i, m in enumerate(shown)
         ]
@@ -151,25 +150,34 @@ def render() -> None:
         selection = st.dataframe(
             best_matches_df,
             hide_index=True,
-            use_container_width=True,
+            width="stretch",
             on_select="rerun",
             selection_mode="single-row",
             column_config={
-                "Posting": st.column_config.LinkColumn(display_text="Open"),
-                "Match %": st.column_config.NumberColumn(help="Blank means this job still needs requirement extraction"),
-                "Eligible": st.column_config.TextColumn(help="⛔ dealbreaker · ⚠️ check · ❔ unknown · ✅ ok"),
+                "Match %": st.column_config.ProgressColumn(
+                    format="%d%%", min_value=0, max_value=100,
+                    help="Blank means this job still needs requirement extraction",
+                ),
+                "Eligible": st.column_config.TextColumn(help='Set your facts under "My eligibility" in the sidebar'),
             },
         )
         selected_rows = selection.selection.rows if selection and selection.selection else []
         if selected_rows:
             selected_match = shown[selected_rows[0]]
-            if st.button(f"Open: {selected_match['title']} — {selected_match['company']}"):
+            name = f"{selected_match['title']} — {selected_match['company']}"
+            open_col, posting_col = st.columns(2)
+            if open_col.button(f"Open match details: {name}", icon=":material/arrow_forward:", width="stretch"):
+                from dashboard.navigation import SINGLE_JOB  # imported here: navigation imports this module
+
                 st.session_state["_jump_to_job_id"] = selected_match["job_id"]
                 st.session_state["_jump_to_resume_version_id"] = resume_version_id
-                st.session_state["nav_view"] = "Single Job Match"
-                st.rerun()
+                st.switch_page(SINGLE_JOB)
+            if selected_match["posting_url"]:
+                posting_col.link_button(
+                    f"Open posting: {name}", selected_match["posting_url"], icon=":material/open_in_new:", width="stretch"
+                )
         else:
-            st.caption("Select a row to open its Single Job Match view.")
+            st.caption("Select a row to open its match details or its posting.")
 
     scored = [m for m in shown if m["overall_score"] is not None]
     if not scored:
@@ -189,10 +197,14 @@ def render() -> None:
                 seen_in_job.add(key)
                 gap_counter[key] += 1
 
-    st.subheader(f"Most frequent gaps (top {TOP_N_GAPS})")
+    st.header(f"Most frequent gaps (top {TOP_N_GAPS})")
     if gap_counter:
         top_gaps = gap_counter.most_common(TOP_N_GAPS)
-        st.plotly_chart(build_gap_bar_figure([g[0] for g in top_gaps], [g[1] for g in top_gaps]), use_container_width=True)
+        st.plotly_chart(build_gap_bar_figure([g[0] for g in top_gaps], [g[1] for g in top_gaps]), width="stretch")
+        with st.expander("Show as a table"):
+            st.dataframe(
+                pd.DataFrame(top_gaps, columns=["Requirement", "Jobs missing it"]), hide_index=True, width="stretch"
+            )
     else:
         st.success("No missing requirements across the jobs shown.")
 
@@ -207,6 +219,16 @@ def render() -> None:
             (cat_scores[c]["resume_weighted"] / cat_scores[c]["job_weighted"]) if cat_scores[c]["job_weighted"] > 0 else None
             for c in categories
         ])
-    st.subheader("Coverage heatmap")
-    st.caption(f"Weakest {len(heatmap_matches)} of the jobs shown, by category.")
-    st.plotly_chart(build_heatmap_figure(row_labels, categories, heatmap_z), use_container_width=True)
+    st.header("Coverage heatmap")
+    st.caption(f"Weakest {len(heatmap_matches)} of the jobs shown: how much of each category this resume covers.")
+    st.plotly_chart(build_heatmap_figure(row_labels, categories, heatmap_z), width="stretch")
+    with st.expander("Show as a table"):
+        table = pd.DataFrame(
+            [[label] + [round(v * 100) if v is not None else None for v in row] for label, row in zip(row_labels, heatmap_z)],
+            columns=["Job"] + [category_label(c) for c in categories],
+        )
+        percent = st.column_config.ProgressColumn(format="%d%%", min_value=0, max_value=100)
+        st.dataframe(
+            table, hide_index=True, width="stretch",
+            column_config={category_label(c): percent for c in categories},
+        )

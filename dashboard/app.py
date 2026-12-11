@@ -5,22 +5,16 @@ import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from dashboard.navigation import SECTIONS  # noqa: E402
 from dashboard.ui import render_profile_sidebar, show_flashes  # noqa: E402
-from dashboard.views import jobs_browser, pipeline, portfolio, resumes, single_job  # noqa: E402
 from db.connection import init_db  # noqa: E402
 
-st.set_page_config(page_title="Job Comp Checker", layout="wide")
+# No page_title here: each page's own title becomes the browser-tab title.
+st.set_page_config(layout="wide")
 init_db()  # runs once per server process; later reruns return immediately
 
-PAGES = {
-    "Single Job Match": single_job.render,
-    "Portfolio": portfolio.render,
-    "Jobs Browser": jobs_browser.render,
-    "Resumes": resumes.render,
-    "Pipeline Controls": pipeline.render,
-}
-
-page = st.sidebar.radio("View", list(PAGES.keys()), key="nav_view")
+page = st.navigation(SECTIONS, position="sidebar")
 render_profile_sidebar()
+st.title(page.title)  # the page's one h1; the pages start at h2
 show_flashes()
-PAGES[page]()
+page.run()

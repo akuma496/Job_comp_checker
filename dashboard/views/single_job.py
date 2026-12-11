@@ -1,12 +1,10 @@
-import html
-
 import pandas as pd
 import streamlit as st
 
-from dashboard.charts import build_radar_figure, render_req_type_badge
+from dashboard.charts import category_label, req_type_badge
 from dashboard.ui import flash, md_escape, render_eligibility
 from db.connection import get_conn
-from db.queries import JOB_STATUSES, job_statuses, load_profile, load_resume_versions, set_job_status
+from db.queries import job_statuses, load_profile, load_resume_versions, set_job_status
 from matching.eligibility import assess_job
 from matching.engine import compute_match, compute_match_batch, result_from_row
 from requirements_extraction.models import CATEGORIES
@@ -18,8 +16,11 @@ def _load_jobs() -> list[dict]:
     with get_conn() as conn:
         rows = conn.execute(
             """
-            SELECT jobs.id, jobs.title, companies.name AS company FROM jobs
+            SELECT jobs.id, jobs.title, companies.name AS company,
+                   COALESCE(job_status.status, 'new') AS triage
+            FROM jobs
             JOIN companies ON companies.id = jobs.company_id
+            LEFT JOIN job_status ON job_status.job_id = jobs.id
             WHERE jobs.status = 'active'
             ORDER BY jobs.last_seen_at DESC
             """
@@ -45,13 +46,13 @@ def _stored_matches(job_id: int) -> dict[int, dict]:
     return {r["resume_version_id"]: dict(r) for r in rows}
 
 
-def _gap_line(gap: dict) -> None:
-    credit = gap.get("credit", 0)
-    status = "Partial" if credit > 0 else "Missing"
-    st.markdown(
-        f"{render_req_type_badge(gap['req_type'])} · **{status}** · "
-        f"[{html.escape(gap['category'])}] {html.escape(gap['raw_text'])}",
-        unsafe_allow_html=True,
+def _gap_item(gap: dict) -> str:
+    """One markdown list item: type badge, status word, category, requirement, and
+    the details on a second line."""
+    status = "Partial" if gap.get("credit", 0) > 0 else "Missing"
+    line = (
+        f"- {req_type_badge(gap['req_type'])} **{status}** · {md_escape(category_label(gap['category']))} · "
+        f"{md_escape(gap['raw_text'])}"
     )
     details = []
     if gap.get("missing_skills"):
@@ -63,24 +64,33 @@ def _gap_line(gap: dict) -> None:
     if gap.get("source_detail"):
         details.append(f"why: {gap['source_detail']}")
     if details:
-        st.caption(md_escape(" · ".join(details)))
+        line += "  \n  :small[" + md_escape(" · ".join(details)) + "]"
+    return line
 
 
-def _proof_line(item: dict) -> None:
+def _proof_item(item: dict) -> str:
     evidence = item.get("evidence") or ""
     how = {"keyword": "keyword", "embedding": "similar wording", "degree": "degree"}.get(item.get("how"), "")
-    st.markdown(f"✅ {md_escape(item['raw_text'])}")
+    line = f"- {md_escape(item['raw_text'])}"
     if evidence:
-        st.caption(md_escape(f"{how}: {evidence}"))
+        line += "  \n  :small[" + md_escape(f"{how}: {evidence}") + "]"
+    return line
+
+
+def _markdown_list(items: list[str]) -> None:
+    """One st.markdown call per list, so it is a real list (screen readers announce
+    "list, 12 items") rather than 12 separate paragraphs."""
+    if items:
+        st.markdown("\n".join(items))
 
 
 def _status_buttons(job_id: int, resume_version_id: int, current: str, posting_url: str | None) -> None:
     cols = st.columns(5)
     if posting_url:
-        cols[0].link_button("Open posting", posting_url, use_container_width=True)
-    actions = [("Applied", "applied"), ("Shortlist", "shortlisted"), ("Skip", "skipped"), ("Reset", "new")]
+        cols[0].link_button("Open posting", posting_url, icon=":material/open_in_new:", width="stretch")
+    actions = [("Mark applied", "applied"), ("Shortlist", "shortlisted"), ("Skip", "skipped"), ("Reset to new", "new")]
     for col, (label, status) in zip(cols[1:], actions):
-        if col.button(label, key=f"status_{status}_{job_id}", disabled=current == status, use_container_width=True):
+        if col.button(label, key=f"status_{status}_{job_id}", disabled=current == status, width="stretch"):
             set_job_status(job_id, status, resume_version_id=resume_version_id if status == "applied" else None)
             flash(f"Marked {status}.")
             st.rerun()
@@ -97,8 +107,12 @@ def _resume_comparison(job_id: int, resume_versions: list[dict]) -> None:
             "Match %": round(score * 100) if score is not None else None,
             "Computed": "yes" if m else "no",
         })
-    st.dataframe(pd.DataFrame(rows).sort_values("Match %", ascending=False, na_position="last"),
-                 hide_index=True, use_container_width=True)
+    st.dataframe(
+        pd.DataFrame(rows).sort_values("Match %", ascending=False, na_position="last"),
+        hide_index=True,
+        width="stretch",
+        column_config={"Match %": st.column_config.ProgressColumn(format="%d%%", min_value=0, max_value=100)},
+    )
     missing = [r["id"] for r in resume_versions if r["id"] not in stored]
     if missing and st.button(f"Score the other {len(missing)} resume(s) for this job (local, free)"):
         with st.spinner("Scoring..."):
@@ -108,11 +122,9 @@ def _resume_comparison(job_id: int, resume_versions: list[dict]) -> None:
 
 
 def render() -> None:
-    st.header("Single Job Match")
-
-    jobs = _load_jobs()
+    all_jobs = _load_jobs()
     resume_versions = load_resume_versions()
-    if not jobs:
+    if not all_jobs:
         st.info("No jobs ingested yet.")
         return
     if not resume_versions:
@@ -124,9 +136,15 @@ def render() -> None:
     if jump_job_id is not None:
         st.session_state["single_job_search"] = ""
 
-    search_term = st.text_input(
+    search_col, archived_col = st.columns([3, 1], vertical_alignment="bottom")
+    search_term = search_col.text_input(
         "Search jobs (title or company)", placeholder='e.g. "AI Engineer" or "mistral"', key="single_job_search"
     )
+    show_archived = archived_col.checkbox("Include archived jobs", key="single_job_archived")
+    jobs = [j for j in all_jobs if show_archived or j["triage"] != "archived" or j["id"] == jump_job_id]
+    if not jobs:
+        st.info('Every job is archived. Tick "Include archived jobs" to see them.')
+        return
     filtered_jobs = [
         j for j in jobs if search_term.lower() in j["title"].lower() or search_term.lower() in j["company"].lower()
     ]
@@ -149,11 +167,11 @@ def render() -> None:
     status = job_statuses().get(job_id, {}).get("status", "new")
 
     # --- Decision card ---------------------------------------------------------------
-    st.subheader(f"{job['title']} — {job['company']}")
+    st.header(md_escape(f"{job['title']} — {job['company']}"))
     where = job["location"] or "location not listed"
     if job["remote_flag"]:
         where += " · remote"
-    st.caption(md_escape(where) + f" · status: **{status}**")
+    st.markdown(md_escape(where) + f" · status: **{status}**")
     _status_buttons(job_id, resume_version_id, status, job["posting_url"])
 
     _, gate_results = assess_job(job["raw_text"], job["location"], job["remote_flag"], load_profile())
@@ -189,46 +207,54 @@ def render() -> None:
 
     gaps_col, proof_col = st.columns(2)
     with gaps_col:
-        st.markdown(f"**Gaps stated in the posting ({len(explicit_gaps)})**")
+        st.subheader(f"Gaps stated in the posting ({len(explicit_gaps)})")
         if not explicit_gaps:
             st.success("Every stated requirement is covered.")
-        for gap in explicit_gaps:
-            _gap_line(gap)
+        _markdown_list([_gap_item(g) for g in explicit_gaps])
     with proof_col:
         matched = result.get("matched_list", [])
-        st.markdown(f"**What matched ({len(matched)})**")
+        st.subheader(f"What matched ({len(matched)})")
         st.caption("Proof points to echo in screening answers.")
-        for item in matched[:MAX_PROOF_POINTS]:
-            _proof_line(item)
+        _markdown_list([_proof_item(i) for i in matched[:MAX_PROOF_POINTS]])
         if len(matched) > MAX_PROOF_POINTS:
             with st.expander(f"{len(matched) - MAX_PROOF_POINTS} more"):
-                for item in matched[MAX_PROOF_POINTS:]:
-                    _proof_line(item)
+                _markdown_list([_proof_item(i) for i in matched[MAX_PROOF_POINTS:]])
 
     with st.expander(f"Implied requirements not covered ({len(inferred_gaps)})"):
-        for gap in inferred_gaps:
-            _gap_line(gap)
+        _markdown_list([_gap_item(g) for g in inferred_gaps])
     if result.get("eligibility_requirements"):
         with st.expander(f"Eligibility lines left out of the score ({len(result['eligibility_requirements'])})"):
-            for text in result["eligibility_requirements"]:
-                st.caption(md_escape(text))
+            _markdown_list([f"- {md_escape(text)}" for text in result["eligibility_requirements"]])
     with st.expander(f"Often paired with these skills, not scored ({len(hints)})"):
-        for gap in hints:
-            _gap_line(gap)
+        _markdown_list([_gap_item(g) for g in hints])
 
     with st.expander("Coverage by category and resume credibility"):
-        categories = list(CATEGORIES)
         cat_scores = result["category_scores"]
-        max_job_weighted = max((cat_scores[c]["job_weighted"] for c in categories), default=1) or 1
-        job_values = [cat_scores[c]["job_weighted"] / max_job_weighted for c in categories]
-        resume_values = [cat_scores[c]["resume_weighted"] / max_job_weighted for c in categories]
-        st.plotly_chart(build_radar_figure(categories, job_values, resume_values), use_container_width=True)
+        total_ask = sum(cat_scores[c]["job_weighted"] for c in CATEGORIES) or 1
+        coverage_rows = [
+            {
+                "Category": category_label(c),
+                "Share of the job's asks": round(100 * cat_scores[c]["job_weighted"] / total_ask),
+                "Covered by this resume": (
+                    round(100 * cat_scores[c]["resume_weighted"] / cat_scores[c]["job_weighted"])
+                    if cat_scores[c]["job_weighted"] > 0 else None
+                ),
+            }
+            for c in CATEGORIES
+        ]
+        percent = st.column_config.ProgressColumn(format="%d%%", min_value=0, max_value=100)
+        st.dataframe(
+            pd.DataFrame(coverage_rows),
+            hide_index=True,
+            width="stretch",
+            column_config={"Share of the job's asks": percent, "Covered by this resume": percent},
+        )
         if result["credibility_score"] is not None:
             detail = result["credibility_detail"]
             st.metric("Credibility score", f"{result['credibility_score']:.0f}/100")
             st.caption(f"Total experience: {detail['total_experience_years']} years")
             for flag in detail["flags"]:
-                st.warning(md_escape(f"[{flag['severity']}] {flag['kind']}: {flag['detail']}"))
+                st.warning(md_escape(f"{flag['severity']} · {flag['kind']}: {flag['detail']}"))
         else:
             st.caption('Credibility needs a structured resume ("Resumes" page → "Parse structure").')
 

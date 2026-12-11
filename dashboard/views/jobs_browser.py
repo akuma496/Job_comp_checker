@@ -1,9 +1,7 @@
-import html
-
 import pandas as pd
 import streamlit as st
 
-from dashboard.charts import REQ_TYPE_LABELS, build_requirement_count_bar, render_req_type_badge
+from dashboard.charts import REQ_TYPE_LABELS, category_label, req_type_badge
 from dashboard.ui import flash, md_escape, render_eligibility
 from db.connection import get_conn
 from db.queries import load_profile
@@ -18,8 +16,10 @@ def _load_jobs_df() -> pd.DataFrame:
         rows = conn.execute(
             """
             SELECT jobs.id, companies.name AS company, jobs.title, jobs.location,
-                   jobs.source_type, jobs.status, jobs.last_seen_at
+                   jobs.source_type, jobs.status, COALESCE(job_status.status, 'new') AS triage,
+                   jobs.last_seen_at
             FROM jobs JOIN companies ON companies.id = jobs.company_id
+            LEFT JOIN job_status ON job_status.job_id = jobs.id
             ORDER BY jobs.last_seen_at DESC
             """
         ).fetchall()
@@ -45,7 +45,6 @@ def _load_job_detail(job_id: int) -> dict:
 
 
 def render() -> None:
-    st.header("Jobs & Requirements Browser")
     st.caption(
         "Browse ingested jobs and their explicit, context-inferred and co-occurring requirements. "
         "Match scores are on the Single Job Match and Portfolio pages."
@@ -56,17 +55,24 @@ def render() -> None:
         st.info("No jobs ingested yet. Run `scripts/run_ingestion.py --role \"...\"` first.")
         return
 
-    col1, col2 = st.columns(2)
+    col1, col2, col3 = st.columns(3)
     with col1:
         company_filter = st.multiselect("Company", sorted(df["company"].unique()))
     with col2:
-        status_filter = st.multiselect("Status", sorted(df["status"].unique()), default=["active"])
+        status_filter = st.multiselect(
+            "Posting status", sorted(df["status"].unique()), default=["active"],
+            help="active: still on the company's board · closed or removed: taken down",
+        )
+    with col3:
+        triage_filter = st.multiselect("Your status", sorted(df["triage"].unique()), help="archived: kept as reference only")
 
     filtered = df
     if company_filter:
         filtered = filtered[filtered["company"].isin(company_filter)]
     if status_filter:
         filtered = filtered[filtered["status"].isin(status_filter)]
+    if triage_filter:
+        filtered = filtered[filtered["triage"].isin(triage_filter)]
 
     st.write(f"{len(filtered)} job(s)")
 
@@ -75,8 +81,9 @@ def render() -> None:
         hide_index=True,
         on_select="rerun",
         selection_mode="single-row",
-        use_container_width=True,
-        column_order=["id", "company", "title", "location", "source_type", "status", "last_seen_at"],
+        width="stretch",
+        column_order=["id", "company", "title", "location", "source_type", "status", "triage", "last_seen_at"],
+        column_config={"status": "posting status", "triage": "your status", "source_type": "source"},
     )
 
     selected_rows = selection.selection.rows if selection and selection.selection else []
@@ -88,14 +95,14 @@ def render() -> None:
     detail = _load_job_detail(job_id)
     job = detail["job"]
 
-    st.subheader(f"{job['title']} — {job['company_name']}")
+    st.header(md_escape(f"{job['title']} — {job['company_name']}"))
     meta_cols = st.columns(4)
     meta_cols[0].metric("Location", job["location"] or "—")
     meta_cols[1].metric("Department", job["department"] or "—")
     meta_cols[2].metric("Source", job["source_type"])
     meta_cols[3].metric("Status", job["status"])
     if job["posting_url"]:
-        st.link_button("Open posting", job["posting_url"])
+        st.link_button("Open posting", job["posting_url"], icon=":material/open_in_new:")
     _, gate_results = assess_job(job["raw_text"], job["location"], job["remote_flag"], load_profile())
     render_eligibility(gate_results)
     with st.expander("Posting text"):
@@ -120,19 +127,23 @@ def render() -> None:
         st.warning("This job hasn't been through requirement extraction yet.")
         return
 
-    st.plotly_chart(build_requirement_count_bar(counts), use_container_width=True)
+    st.subheader("Requirements found")
+    for col, req_type in zip(st.columns(len(REQ_TYPE_ORDER)), REQ_TYPE_ORDER):
+        col.metric(REQ_TYPE_LABELS[req_type], counts[req_type])
 
     for req_type in REQ_TYPE_ORDER:
         items = reqs_by_type.get(req_type, [])
         with st.expander(f"{REQ_TYPE_LABELS[req_type]} ({len(items)})", expanded=(req_type == "explicit")):
             if not items:
-                st.write("(none)")
+                st.write("None.")
                 continue
+            lines = []
             for item in items:
-                st.markdown(
-                    f"{render_req_type_badge(req_type)} **[{html.escape(item['category'])}]** {html.escape(item['raw_text'])} "
-                    f"&nbsp;·&nbsp; confidence {item['confidence']:.2f}",
-                    unsafe_allow_html=True,
+                line = (
+                    f"- {req_type_badge(req_type)} **{md_escape(category_label(item['category']))}** · "
+                    f"{md_escape(item['raw_text'])} · confidence {item['confidence']:.2f}"
                 )
                 if item["source_detail"]:
-                    st.caption(md_escape(f"why: {item['source_detail']}"))
+                    line += "  \n  :small[" + md_escape(f"why: {item['source_detail']}") + "]"
+                lines.append(line)
+            st.markdown("\n".join(lines))

@@ -6,3 +6,29 @@ headless = true
 
 [browser]
 gatherUsageStats = false
+
+# Colours chosen for WCAG 2.2 AA contrast. Streamlit fades captions and placeholder
+# text to 60% opacity, so the light theme's text colour is near-black to keep that
+# faded text at 4.5:1 or more on white. Primary is blue in both modes: white button
+# text on Streamlit's default red is only about 3.3:1. Defining both modes keeps the
+# light/dark switch in the app's settings menu.
+[theme.light]
+primaryColor = "#0B63CE"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F0F2F6"
+textColor = "#111318"
+# Text colours for badges, coloured text and alerts. Streamlit's default orange
+# badge text is about 3.2:1 on its tint; these keep every one above 4.5:1.
+redTextColor = "#A40E26"
+orangeTextColor = "#953800"
+yellowTextColor = "#7D4E00"
+greenTextColor = "#116329"
+blueTextColor = "#0550AE"
+violetTextColor = "#6639BA"
+grayTextColor = "#424A53"
+
+[theme.dark]
+primaryColor = "#1F6FEB"
+backgroundColor = "#0E1117"
+secondaryBackgroundColor = "#262730"
+textColor = "#FAFAFA"
