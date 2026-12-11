@@ -1,0 +1,35 @@
+sequenceDiagram
+    autonumber
+    participant C as Caller<br/>(dashboard / CLI)
+    participant RP as requirements_extraction/pipeline.py
+    participant CB as combined.py
+    participant CC as claude_client.py
+    participant AN as Anthropic API
+    participant CO as cooccurrence.py
+    participant DB as SQLite
+
+    C->>RP: process_job(job_id, recompute_cooccurrence)
+    RP->>DB: SELECT * FROM jobs WHERE id = ?
+    RP->>CB: extract_requirements(job)
+    CB->>CC: call_claude_tool(system, user, tool "record_job_requirements", schema, max_tokens 8192)
+    CC->>AN: messages.create(tool_choice = forced tool)
+    alt 429 or 5xx
+        AN-->>CC: error
+        CC->>CC: sleep 2^attempt s, retry once
+    end
+    AN-->>CC: tool_use block (input JSON)
+    CC-->>CB: dict
+    CB->>CB: coerce_items() repairs malformed arrays
+    CB-->>RP: explicit drafts, inferred drafts
+    RP->>DB: DELETE this job's requirements (all 3 types)
+    RP->>DB: INSERT explicit + context_inferred (normalized_skill_id NULL)
+    alt recompute_cooccurrence = True (single job)
+        RP->>CO: recompute_cooccurrence_matrix()
+        CO->>DB: DELETE skill_cooccurrence
+        CO->>DB: give every explicit requirement with no skill a naive skill (lowercased text)
+        CO->>DB: INSERT pair counts over all jobs
+        RP->>CO: generate_cooccurring_requirements(job_id, threshold 0.4)
+        RP->>DB: replace this job's cooccurring rows
+    else batch (recompute_cooccurrence = False)
+        Note over C,RP: caller later runs finalize_cooccurrence_for_batch(job_ids):<br/>one matrix rebuild, then cooccurring rows for each job
+    end

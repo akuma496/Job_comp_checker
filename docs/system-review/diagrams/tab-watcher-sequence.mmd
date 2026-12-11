@@ -1,0 +1,32 @@
+sequenceDiagram
+    autonumber
+    participant W as scripts/watch_tabs.py
+    participant FF as ingestion/firefox_tabs.py
+    participant FX as Firefox recovery.jsonlz4
+    participant A as ATS adapter
+    participant API as ATS public API
+    participant PS as powershell.exe (toast)
+    participant FS as data/tab_watch_*
+
+    W->>W: Resume(): newest parsed resume -> skills, total years
+    loop every 5 s
+        W->>FF: find_session_file() (newest across profiles)
+        alt file changed OR 600 s since last pass
+            W->>FF: read_open_tabs(path)
+            FF->>FX: read bytes, check magic, LZ4-decompress, parse JSON
+            FF-->>W: (url, title) of each tab's current page
+            W->>FF: classify(url, title)
+            Note over W,FF: Greenhouse / Lever / Ashby -> fetchable<br/>LinkedIn / Indeed / Workday -> title only
+            loop each unseen job tab
+                alt fetchable ATS tab
+                    W->>A: fetch_postings(board) (10 min cache per board)
+                    A->>API: GET board
+                    W->>W: skills overlap, years asked, title rules
+                else title-only tab
+                    W->>W: title regex only
+                end
+            end
+            W->>PS: up to 3 toasts (untrusted text passed as env vars)
+            W->>FS: append matches log, save seen keys
+        end
+    end

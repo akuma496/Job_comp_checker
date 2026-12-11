@@ -1,0 +1,108 @@
+erDiagram
+    users ||--o{ resumes : "user_id (default 1)"
+    users ||--o{ matches : "user_id (default 1)"
+    companies ||--o{ jobs : company_id
+    jobs ||--o{ requirements : job_id
+    skills ||--o{ requirements : normalized_skill_id
+    skills ||--o{ skill_aliases : skill_id
+    skills ||--o{ skill_cooccurrence : "skill_a_id / skill_b_id"
+    resumes ||--o{ resume_versions : resume_id
+    resume_versions ||--o{ matches : resume_version_id
+    jobs ||--o{ matches : job_id
+
+    users {
+        int id PK
+        text email UK
+        text created_at
+    }
+    companies {
+        int id PK
+        text name
+        text ats_type "greenhouse|lever|ashby|workable|smartrecruiters|manual"
+        text ats_board_token "UNIQUE with ats_type"
+        text discovered_via
+        text created_at
+    }
+    jobs {
+        int id PK
+        int company_id FK
+        text external_id "UNIQUE with company_id"
+        text title
+        text role_query
+        text location
+        int remote_flag
+        text seniority_raw
+        text department
+        text posting_url
+        text raw_text
+        text source_type "ats|manual"
+        text first_seen_at
+        text last_seen_at
+        text status "active|closed|removed"
+    }
+    requirements {
+        int id PK
+        int job_id FK
+        text req_type "explicit|context_inferred|cooccurring"
+        text category "core_skill|tool|domain_knowledge|seniority_leadership"
+        text raw_text
+        int normalized_skill_id FK
+        real confidence
+        text source_detail
+        text created_at
+    }
+    skills {
+        int id PK
+        text canonical_name UK
+        text category
+    }
+    skill_aliases {
+        int id PK
+        text alias_text UK
+        int skill_id FK
+    }
+    skill_cooccurrence {
+        int skill_a_id PK
+        int skill_b_id PK
+        int cooccurrence_count
+    }
+    resumes {
+        int id PK
+        int user_id FK
+        text display_name
+        text created_at
+    }
+    resume_versions {
+        int id PK
+        int resume_id FK
+        text version_label
+        text file_path
+        text raw_text
+        text parsed_json
+        text parsed_at
+    }
+    matches {
+        int id PK
+        int user_id FK
+        int resume_version_id FK "UNIQUE with job_id"
+        int job_id FK
+        text computed_at
+        real overall_score
+        text category_scores_json
+        text gap_list_json
+        real credibility_score
+        text credibility_detail_json
+    }
+    onet_job_zones {
+        int zone PK
+        text name
+        text typical_experience_text
+        text typical_education_text
+        real min_years_estimate
+    }
+    embedding_cache {
+        text text_hash PK
+        text text
+        blob embedding
+        text created_at
+    }

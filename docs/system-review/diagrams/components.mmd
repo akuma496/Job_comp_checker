@@ -1,0 +1,82 @@
+flowchart TB
+    subgraph ui["Entry points"]
+        app["dashboard/app.py"]
+        views["dashboard/views/*"]
+        scripts["scripts/*"]
+        watch["scripts/watch_tabs.py"]
+    end
+    subgraph ing["ingestion/"]
+        pipe["pipeline.py<br/>run_pipeline"]
+        disc["discovery.py<br/>SearchSpec, build_query,<br/>SerperSearchProvider"]
+        reg["registry.py<br/>ATS_REGISTRY"]
+        adapters["greenhouse / lever / ashby /<br/>workable / smartrecruiters"]
+        base["base.py<br/>RawPosting, AtsIngestor"]
+        http["http.py<br/>polite_get"]
+        manual["manual.py"]
+        ff["firefox_tabs.py"]
+    end
+    subgraph rx["requirements_extraction/"]
+        rxpipe["pipeline.py<br/>process_job"]
+        comb["combined.py<br/>extract_requirements"]
+        cc["claude_client.py<br/>call_claude_tool"]
+        cooc["cooccurrence.py"]
+        models["models.py<br/>coerce_items"]
+    end
+    subgraph res["resume/"]
+        parser["parser.py"]
+        tax["taxonomy.py"]
+        cred["credibility.py"]
+    end
+    subgraph m["matching/"]
+        eng["engine.py<br/>compute_match(_batch)"]
+        emb["embeddings.py"]
+    end
+    subgraph dbp["db/"]
+        conn["connection.py<br/>init_db, get_conn, get_or_create"]
+        schema["schema.sql"]
+        q["queries.py"]
+    end
+    cfg["config.py<br/>settings"]
+
+    app --> views
+    views --> pipe
+    views --> rxpipe
+    views --> eng
+    views --> parser
+    views --> tax
+    scripts --> pipe
+    scripts --> rxpipe
+    scripts --> tax
+    scripts --> manual
+    watch --> ff
+    watch --> reg
+    watch --> tax
+    watch --> cred
+    pipe --> disc
+    pipe --> reg
+    reg --> adapters
+    adapters --> base
+    adapters --> http
+    rxpipe --> comb
+    rxpipe --> cooc
+    comb --> cc
+    comb --> models
+    parser --> cc
+    parser --> models
+    eng --> emb
+    eng --> tax
+    eng --> cred
+    eng --> parser
+    cred --> parser
+    disc --> conn
+    pipe --> conn
+    rxpipe --> conn
+    cooc --> conn
+    tax --> conn
+    eng --> conn
+    emb --> conn
+    conn --> schema
+    conn --> cfg
+    cc --> cfg
+    emb --> cfg
+    disc --> cfg

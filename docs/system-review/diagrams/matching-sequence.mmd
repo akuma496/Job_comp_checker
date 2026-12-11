@@ -1,0 +1,25 @@
+sequenceDiagram
+    autonumber
+    participant V as Dashboard view
+    participant E as matching/engine.py
+    participant T as resume/taxonomy.py
+    participant EM as matching/embeddings.py
+    participant CR as resume/credibility.py
+    participant DB as SQLite
+
+    V->>E: compute_match_batch(resume_version_id, job_ids)
+    E->>DB: SELECT resume_version
+    E->>T: _load_candidates() (seed CSV terms -> skill ids, longest first)
+    E->>E: phrases = skills_claimed + bullets (or raw text lines)
+    E->>T: find_all_skills(phrases) -> resume_skill_ids
+    E->>EM: embed_texts(phrases) (SQLite cache by SHA-256)
+    E->>CR: check_internal_consistency(parsed) -> flags -> credibility score
+    loop each job
+        E->>DB: SELECT requirements for job
+        E->>E: keyword pass: normalized_skill_id in resume_skill_ids
+        E->>EM: embed_texts(uncovered requirement texts) (one batch)
+        E->>E: max cosine vs phrases, >= 0.50 counts as covered (weak match)
+        E->>E: weighted totals per category, gap list
+        E->>DB: UPSERT matches
+    end
+    E-->>V: {job_id: result or Exception}

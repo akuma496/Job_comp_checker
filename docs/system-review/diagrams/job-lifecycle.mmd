@@ -1,0 +1,10 @@
+stateDiagram-v2
+    [*] --> active: first seen by run_pipeline (title, location and text checks pass)<br/>or pasted via manual.py
+    active --> active: seen again (last_seen_at, title, raw_text updated)
+    active --> removed: a later run fetched the company's board (non-empty) and the job is<br/>either gone from the board or its title doesn't match that run's search
+    removed --> active: seen again in a later run
+    note right of removed
+        'closed' is allowed by the schema
+        but nothing in the code sets it.
+        Manual jobs are never marked removed.
+    end note

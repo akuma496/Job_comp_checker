@@ -1,0 +1,37 @@
+flowchart LR
+    user([User])
+    subgraph local["User's Windows PC"]
+        dash["Streamlit dashboard<br/>dashboard/app.py :8501"]
+        cli["CLI scripts<br/>scripts/*.py"]
+        watcher["Tab watcher<br/>scripts/watch_tabs.py"]
+        db[("SQLite<br/>data/job_comp_checker.db")]
+        files[/"data/resumes/*<br/>data/reference/*"/]
+        model["all-MiniLM-L6-v2<br/>(local embeddings)"]
+        firefox[/"Firefox session file<br/>recovery.jsonlz4"/]
+        toast["Windows toast<br/>notifications"]
+    end
+    serper["Serper.dev<br/>Google Search API"]
+    claude["Anthropic API<br/>(Claude)"]
+    ats["ATS public job APIs<br/>Greenhouse, Lever, Ashby,<br/>Workable, SmartRecruiters"]
+    onet["O*NET Center<br/>(reference zip)"]
+    hf["Hugging Face Hub<br/>(model download, first run)"]
+
+    user --> dash
+    user --> cli
+    user --> firefox
+    dash --> db
+    cli --> db
+    watcher --> db
+    dash --> files
+    watcher --> firefox
+    watcher --> toast
+    dash --> model
+    model -.first run.-> hf
+    dash -- "board discovery" --> serper
+    cli -- "board discovery" --> serper
+    dash -- "extraction, resume structuring" --> claude
+    cli -- "extraction" --> claude
+    dash -- "fetch postings" --> ats
+    cli -- "fetch postings" --> ats
+    watcher -- "fetch postings" --> ats
+    cli -- "fetch_reference_data.py" --> onet

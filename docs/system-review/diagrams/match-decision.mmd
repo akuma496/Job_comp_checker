@@ -1,0 +1,15 @@
+flowchart TD
+    start([Requirement r of job]) --> w["weight = 1.0 explicit / 0.6 context_inferred / 0.3 cooccurring<br/>job_weighted[category] += weight"]
+    w --> kw{"r.normalized_skill_id is set<br/>AND in resume_skill_ids?"}
+    kw -- yes --> keyword["covered, match_type = keyword<br/>not listed in gap list"]
+    kw -- no --> hasp{"resume has any phrases?"}
+    hasp -- no --> missing["not covered, status = missing"]
+    hasp -- yes --> emb["cosine = max over phrases of<br/>embed(r.raw_text) · embed(phrase)"]
+    emb --> th{"cosine >= 0.50?"}
+    th -- yes --> weak["covered, status = weak_match<br/>(counts fully toward the score)"]
+    th -- no --> missing
+    keyword --> add["resume_weighted[category] += weight"]
+    weak --> add
+    add --> gap["weak and missing rows go to the gap list,<br/>sorted by req type, then requirement confidence (high first)"]
+    missing --> gap
+    gap --> score(["overall = Σ resume_weighted / Σ job_weighted"])

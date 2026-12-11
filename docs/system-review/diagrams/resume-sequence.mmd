@@ -1,0 +1,23 @@
+sequenceDiagram
+    autonumber
+    actor U as User
+    participant R as dashboard/views/resumes.py
+    participant FS as data/resumes/
+    participant P as resume/parser.py
+    participant AN as Anthropic API
+    participant DB as SQLite
+
+    U->>R: upload PDF / DOCX / TXT (+ name, version label)
+    R->>R: _safe_path_component() on name, label, filename
+    R->>FS: write bytes to {name}_{label}_{file}
+    R->>P: extract_raw_text(path)
+    P-->>R: raw text (pdfplumber / python-docx / utf-8)
+    R->>DB: get_or_create resumes(display_name)
+    R->>DB: INSERT resume_versions(raw_text, file_path)
+    U->>R: "Parse structure (uses 1 Claude call)"
+    R->>P: structure_resume(raw_text)
+    P->>AN: forced tool "record_resume_structure" (max_tokens 4096)
+    AN-->>P: experience[], education[], skills_claimed[]
+    P->>P: coerce_items + parse YYYY / YYYY-MM dates
+    P-->>R: ParsedResume
+    R->>DB: UPDATE resume_versions SET parsed_json, parsed_at

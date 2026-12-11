@@ -1,0 +1,41 @@
+sequenceDiagram
+    autonumber
+    actor U as User
+    participant P as ingestion/pipeline.py<br/>run_pipeline(spec)
+    participant D as discovery.py<br/>discover_boards
+    participant S as Serper.dev
+    participant DB as SQLite
+    participant A as ATS adapter<br/>(per company)
+    participant API as ATS public API
+
+    U->>P: SearchSpec(titles, keywords, location, pages)
+    P->>DB: init_db() (schema + migration)
+    loop each ats_type in ATS_REGISTRY (5)
+        P->>D: discover_boards(spec, ats_type)
+        D->>D: build_query(spec, ats_type)
+        loop page 1..spec.pages (stop on empty page)
+            D->>S: POST /search {q, page}
+            S-->>D: organic results (title, link, snippet)
+        end
+        D->>D: extract_tokens(links): regex + reserved-token filter
+        D->>DB: get_or_create companies(ats_type, token)
+        D-->>P: newly created tokens
+    end
+    P->>DB: SELECT every non-manual company (all runs, not just this one)
+    loop each company
+        P->>A: fetch_postings(token, wanted=title matcher)
+        A->>API: GET board (1 s per-host delay, 1 retry on 5xx)
+        opt SmartRecruiters only
+            A->>API: GET each posting detail where wanted(title)
+        end
+        A-->>P: list[RawPosting] ([] on any non-200)
+        P->>P: title_matches = wanted(title)
+        P->>P: matching = title_matches AND location ok AND raw_text not empty
+        P->>DB: UPSERT jobs (status = active)
+        alt fetch returned postings
+            P->>DB: mark this company's other ats jobs 'removed'
+        else empty fetch (failure or empty board)
+            P->>P: leave existing jobs alone
+        end
+    end
+    P-->>U: stats (new_companies, jobs_seen, jobs_matched, search_queries)

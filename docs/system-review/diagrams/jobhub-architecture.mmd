@@ -1,0 +1,12 @@
+flowchart LR
+    U([User<br/>orchestrator]) --> C[Claude Desktop / Code]
+    U --> G[Gemini CLI]
+    C -- stdio --> S1["jobhub server process #1"]
+    G -- stdio --> S2["jobhub server process #2"]
+    S1 --> Q["db/queries.py<br/>(shared data layer)"]
+    S2 --> Q
+    ST[Streamlit dashboard] --> Q
+    Q --> DB[("SQLite (WAL)")]
+    N["With stdio each app starts its own server process,<br/>so conflict checks must live in the database, not in memory."]
+    S1 -.- N
+    S2 -.- N
