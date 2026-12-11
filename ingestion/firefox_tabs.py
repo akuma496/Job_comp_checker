@@ -77,7 +77,7 @@ def find_session_file() -> Path:
 def read_open_tabs(path: Path) -> list[tuple[str, str]]:
     """(url, title) of the page each open tab is currently showing."""
     blob = path.read_bytes()
-    if blob[:8] != _MAGIC:
+    if len(blob) < 12 or blob[:8] != _MAGIC:
         raise ValueError(f"{path} is not a Firefox session file")
     size = int.from_bytes(blob[8:12], "little")
     session = json.loads(_lz4_block_decompress(blob[12:], size))
@@ -108,7 +108,10 @@ def classify(url: str, title: str) -> JobTab | None:
     def title_only(key: str) -> JobTab:
         return JobTab(key, url, title)
 
-    safe = re.compile(r"[\w.\-]+")  # token goes into an API URL path
+    # The token goes into an API URL path: word characters, dots and dashes, but
+    # not a dots-only segment like "..".
+    safe = re.compile(r"(?!\.+$)[\w.\-]+")
+    query = parse_qs(parts.query)
 
     if host in ("boards.greenhouse.io", "job-boards.greenhouse.io"):
         if len(segments) >= 3 and segments[1] == "jobs" and safe.fullmatch(segments[0]) and segments[2].isdigit():
@@ -117,13 +120,27 @@ def classify(url: str, title: str) -> JobTab | None:
         ats_type = "lever" if host == "jobs.lever.co" else "ashby"
         if len(segments) >= 2 and safe.fullmatch(segments[0]) and re.fullmatch(r"[0-9a-fA-F\-]{36}", segments[1]):
             return ats(ats_type, segments[0], segments[1].lower())
+    elif host == "apply.workable.com":
+        # apply.workable.com/<account>/j/<SHORTCODE>/
+        if len(segments) >= 3 and segments[1] == "j" and safe.fullmatch(segments[0]) and re.fullmatch(r"[0-9A-Za-z]{6,}", segments[2]):
+            return ats("workable", segments[0], segments[2].lower())
+    elif host == "jobs.smartrecruiters.com":
+        # jobs.smartrecruiters.com/<Company>/<id>-<slug>
+        if len(segments) >= 2 and safe.fullmatch(segments[0]):
+            posting_id = re.match(r"(\d{6,})", segments[1])
+            if posting_id:
+                return ats("smartrecruiters", segments[0], posting_id.group(1))
     elif host == "linkedin.com" or host.endswith(".linkedin.com"):
         if len(segments) >= 3 and segments[:2] == ["jobs", "view"]:
             job_id = re.search(r"(\d+)$", segments[2])
             if job_id:
                 return title_only(f"linkedin:{job_id.group(1)}")
+        # Jobs opened from search results or collections: /jobs/search/?currentJobId=...
+        current = query.get("currentJobId")
+        if segments[:1] == ["jobs"] and current and current[0].isdigit():
+            return title_only(f"linkedin:{current[0]}")
     elif host == "indeed.com" or host.endswith(".indeed.com"):
-        job_id = parse_qs(parts.query).get("jk")
+        job_id = query.get("jk")
         if parts.path == "/viewjob" and job_id:
             return title_only(f"indeed:{job_id[0]}")
     elif host.endswith(".myworkdayjobs.com") and "job" in segments:

@@ -21,11 +21,12 @@ import requests
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-import ingestion.http  # noqa: E402
 from config import BASE_DIR  # noqa: E402
-from db.connection import get_conn, init_db  # noqa: E402
+from db.connection import get_conn, get_or_create, init_db  # noqa: E402
 from ingestion.firefox_tabs import JobTab, classify, find_session_file, read_open_tabs  # noqa: E402
+from ingestion.pipeline import upsert_job  # noqa: E402
 from ingestion.registry import ATS_REGISTRY  # noqa: E402
+from matching.engine import resume_phrases  # noqa: E402
 from resume.credibility import check_internal_consistency  # noqa: E402
 from resume.parser import parsed_resume_from_json  # noqa: E402
 from resume.taxonomy import _load_candidates, find_all_skills  # noqa: E402
@@ -34,6 +35,12 @@ from resume.taxonomy import _load_candidates, find_all_skills  # noqa: E402
 TITLE_WANTED = re.compile(
     r"\b(ai|ml|llm|genai|machine learning|software|backend|back[- ]end|full[- ]?stack|forward deployed)\b"
     r".*\b(engineer|developer)\b",
+    re.IGNORECASE,
+)
+# Research-lab and applied-science titles that don't say "engineer".
+TITLE_WANTED_EXTRA = re.compile(
+    r"\b(member of technical staff|applied scientist|research scientist|research engineer|"
+    r"ml scientist|machine learning scientist|ai architect|ai/ml engineer)\b",
     re.IGNORECASE,
 )
 TITLE_UNWANTED = re.compile(r"\b(intern|staff|principal|director|manager|head of|vp)\b", re.IGNORECASE)
@@ -48,10 +55,23 @@ BOARD_CACHE_SECONDS = 600
 MAX_TOASTS_PER_PASS = 3
 _YEARS_RE = re.compile(r"\b(\d{1,2})\s*(?:\+|(?:-|–|to)\s*\d{1,2})?\s*\+?\s*years?\b[^.\n]{0,60}?\bexperience", re.IGNORECASE)
 
-_board_cache: dict[tuple[str, str], tuple[float, dict]] = {}
+_board_cache: dict[tuple[str, str], tuple[float, bool, dict]] = {}
+NOTIFY_TIMEOUT_SECONDS = 30
 
-# Keep the personal contact address out of requests made while watching tabs.
-ingestion.http.USER_AGENT = "job-comp-checker/0.1 (personal research tool)"
+
+def title_wanted(title: str) -> bool:
+    if not (TITLE_WANTED.search(title) or TITLE_WANTED_EXTRA.search(title)):
+        return False
+    # "Member of Technical Staff" is an IC title at AI labs, not a Staff-level role.
+    return not TITLE_UNWANTED.search(re.sub(r"member of technical staff", "", title, flags=re.IGNORECASE))
+
+
+def years_asked(text: str) -> int | None:
+    """The smallest years-of-experience figure in the posting. Postings often add
+    larger numbers that aren't the bar ("3+ years ... or 8 years without a degree",
+    "a company with 15 years of experience"), so the largest is the wrong pick."""
+    values = [int(n) for n in _YEARS_RE.findall(text) if 0 < int(n) <= 20]
+    return min(values) if values else None
 
 _TOAST_SCRIPT = r"""
 $ErrorActionPreference = 'Stop'
@@ -72,13 +92,18 @@ def _clean(text: str) -> str:
 def notify(title: str, body: str, url: str) -> None:
     # Page titles are untrusted, so they travel as environment variables, never as script text.
     env = {**os.environ, "TOAST_TITLE": _clean(title), "TOAST_BODY": _clean(body), "TOAST_URL": url}
-    result = subprocess.run(
-        ["powershell.exe", "-NoProfile", "-NonInteractive", "-Command", _TOAST_SCRIPT],
-        env=env,
-        capture_output=True,
-        text=True,
-        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
-    )
+    try:
+        result = subprocess.run(
+            ["powershell.exe", "-NoProfile", "-NonInteractive", "-Command", _TOAST_SCRIPT],
+            env=env,
+            capture_output=True,
+            text=True,
+            timeout=NOTIFY_TIMEOUT_SECONDS,
+            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+        )
+    except subprocess.TimeoutExpired:
+        print("  notification timed out")
+        return
     if result.returncode != 0:
         print(f"  notification failed: {result.stderr.strip()[:300]}")
 
@@ -97,44 +122,65 @@ class Resume:
                 raise SystemExit("No resume found. Upload one on the dashboard's Resumes page first.")
             self.candidates = _load_candidates(conn)
         self.id = row["id"]
-        self.skills = find_all_skills(row["raw_text"], candidates=self.candidates)
+        # Same evidence the dashboard's matching uses (structured phrases when parsed).
+        self.skills = find_all_skills("\n".join(resume_phrases(dict(row))), candidates=self.candidates)
         self.years = None
         if row["parsed_json"]:
             self.years = check_internal_consistency(parsed_resume_from_json(row["parsed_json"])).total_experience_years
 
 
 def fetch_posting(tab: JobTab):
+    """(board_was_read, posting or None). A posting missing from a board that was
+    read has been closed."""
+    ingestor = ATS_REGISTRY[tab.ats_type]()
+    if tab.ats_type == "smartrecruiters":  # one request instead of the whole board
+        return ingestor.fetch_posting(tab.board_token, tab.external_id)
     cache_key = (tab.ats_type, tab.board_token)
-    fetched_at, postings = _board_cache.get(cache_key, (0.0, {}))
-    if time.monotonic() - fetched_at > BOARD_CACHE_SECONDS or not fetched_at:
-        found = ATS_REGISTRY[tab.ats_type]().fetch_postings(tab.board_token)
-        postings = {p.external_id.lower(): p for p in found}
-        _board_cache[cache_key] = (time.monotonic(), postings)
-    return postings.get(tab.external_id)
+    fetched_at, board_read, postings = _board_cache.get(cache_key, (0.0, False, {}))
+    if not fetched_at or time.monotonic() - fetched_at > BOARD_CACHE_SECONDS:
+        found = ingestor.fetch_postings(tab.board_token)
+        board_read, postings = bool(found), {p.external_id.lower(): p for p in found}
+        _board_cache[cache_key] = (time.monotonic(), board_read, postings)
+    return board_read, postings.get(tab.external_id.lower())
+
+
+def save_job(tab: JobTab, posting) -> int:
+    """Put a fitting posting in the database so it appears on the dashboard."""
+    with get_conn() as conn:
+        company_id, _ = get_or_create(
+            conn, "companies",
+            {"ats_type": tab.ats_type, "ats_board_token": tab.board_token},
+            {"name": tab.board_token, "discovered_via": "tab watcher"},
+        )
+        return upsert_job(conn, company_id, posting, "tab watcher")
 
 
 def evaluate(tab: JobTab, resume: Resume) -> dict | None:
-    """None means the posting could not be fetched, so try again later."""
+    """None means the board could not be read, so try again later. A posting that
+    is gone from a board that was read comes back with "closed": True."""
     if tab.ats_type is None:
         title = re.sub(r"^\(\d+\)\s*", "", tab.tab_title)
         title = re.sub(r"\s*[|\-]\s*(LinkedIn|Indeed(\.com)?)\s*$", "", title)
-        fits = bool(TITLE_WANTED.search(title)) and not TITLE_UNWANTED.search(title)
+        fits = title_wanted(title)
         reason = "title match only, open it to check" if fits else "title not wanted"
-        return {"fits": fits, "score": 0.0, "title": title, "reason": reason}
+        return {"fits": fits, "score": 0.0, "title": title, "reason": reason, "posting": None}
 
-    posting = fetch_posting(tab)
+    board_read, posting = fetch_posting(tab)
     if posting is None:
+        if board_read:
+            return {"fits": False, "score": 0.0, "title": tab.tab_title, "reason": "closed or unlisted",
+                    "posting": None, "closed": True}
         return None
 
     wanted_skills = find_all_skills(posting.raw_text, candidates=resume.candidates)
     overlap = len(wanted_skills & resume.skills) / len(wanted_skills) if wanted_skills else 0.0
-    years_asked = max((int(n) for n in _YEARS_RE.findall(posting.raw_text) if int(n) <= 20), default=None)
+    asked = years_asked(posting.raw_text)
 
     problem = None
-    if not TITLE_WANTED.search(posting.title) or TITLE_UNWANTED.search(posting.title):
+    if not title_wanted(posting.title):
         problem = "title not wanted"
-    elif years_asked and resume.years is not None and years_asked > resume.years + MAX_EXTRA_YEARS:
-        problem = f"asks {years_asked}+ years"
+    elif asked and resume.years is not None and asked > resume.years + MAX_EXTRA_YEARS:
+        problem = f"asks {asked}+ years"
     elif len(wanted_skills) < MIN_SKILLS_IN_POSTING:
         problem = "too few recognised skills to judge"
     elif overlap < MIN_SKILL_OVERLAP:
@@ -148,6 +194,7 @@ def evaluate(tab: JobTab, resume: Resume) -> dict | None:
         "score": overlap,
         "title": f"{posting.title} ({tab.board_token})",
         "reason": detail if problem is None else f"{problem}; {detail}",
+        "posting": posting,
     }
 
 
@@ -175,7 +222,7 @@ def check_tabs(session_file: Path, resume: Resume, seen: set[str], dry_run: bool
             print(f"  could not fetch {tab.url}: {exc}")
             continue
         if result is None:
-            continue  # closed, unlisted or fetch failed; retried after the cache expires
+            continue  # board couldn't be read; retried after the cache expires
         seen.add(key)
         print(f"{'FIT ' if result['fits'] else 'skip'} {_clean(result['title'])} - {result['reason']}\n     {tab.url}")
         if result["fits"]:
@@ -184,11 +231,19 @@ def check_tabs(session_file: Path, resume: Resume, seen: set[str], dry_run: bool
     if dry_run:
         return
 
+    for result, tab in matches:
+        if result.get("posting") is not None:
+            try:
+                job_id = save_job(tab, result["posting"])
+                result["reason"] += f" (job #{job_id} on the dashboard)"
+            except Exception as exc:  # saving is a convenience; never stop the watcher
+                print(f"  could not save {tab.url}: {exc}")
+
     matches.sort(key=lambda m: m[0]["score"], reverse=True)
     for result, tab in matches[:MAX_TOASTS_PER_PASS]:
         notify(f"Job fit: {result['title']}", result["reason"], tab.url)
     if len(matches) > MAX_TOASTS_PER_PASS:
-        notify(f"{len(matches) - MAX_TOASTS_PER_PASS} more job fits", f"See {MATCHES_PATH.name}", matches[0][1].url)
+        notify(f"{len(matches) - MAX_TOASTS_PER_PASS} more job fits", f"See {MATCHES_PATH.name}", MATCHES_PATH.as_uri())
 
     SEEN_PATH.parent.mkdir(parents=True, exist_ok=True)
     with MATCHES_PATH.open("a", encoding="utf-8") as log:
