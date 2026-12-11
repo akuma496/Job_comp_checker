@@ -31,7 +31,7 @@ Runs entirely local (Windows), Python end-to-end, SQLite for storage.
    ```
 2. Copy `.env.example` to `.env` and fill in:
    - `ANTHROPIC_API_KEY` — used for requirement extraction and resume structuring
-   - `SERPER_API_KEY` — used to discover company ATS boards (Greenhouse/Lever/Ashby)
+   - `SERPER_API_KEY` — used to discover company ATS boards (Greenhouse/Lever/Ashby/Workable/SmartRecruiters)
 3. One-time: seed the skills taxonomy and download the O*NET reference data:
    ```powershell
    python scripts/load_taxonomy.py
@@ -73,7 +73,7 @@ python scripts/load_taxonomy.py                            # local only, no API 
 ## Project structure
 
 ```
-ingestion/               ATS scrapers (Greenhouse/Lever/Ashby), board discovery via Serper.dev, manual paste
+ingestion/               ATS scrapers (Greenhouse/Lever/Ashby/Workable/SmartRecruiters), board discovery via Serper.dev, manual paste
 requirements_extraction/ Claude-based requirement extraction (explicit + context-inferred in one call), co-occurrence matrix
 resume/                  Resume parsing (Claude), skills taxonomy/normalization, credibility scoring
 matching/                Local embedding model + hybrid keyword/embedding matching engine

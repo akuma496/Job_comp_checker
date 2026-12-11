@@ -5,7 +5,7 @@ from ingestion.http import polite_get
 class AshbyIngestor(AtsIngestor):
     ats_type = "ashby"
 
-    def fetch_postings(self, board_token: str) -> list[RawPosting]:
+    def fetch_postings(self, board_token: str, wanted=None) -> list[RawPosting]:
         url = f"https://api.ashbyhq.com/posting-api/job-board/{board_token}"
         response = polite_get(url)
         if response.status_code != 200:

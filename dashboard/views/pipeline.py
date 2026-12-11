@@ -1,7 +1,9 @@
 import streamlit as st
 
 from db.connection import get_conn
+from ingestion.discovery import MAX_PAGES, SearchSpec, build_query
 from ingestion.pipeline import run_pipeline
+from ingestion.registry import ATS_REGISTRY
 from requirements_extraction.cooccurrence import recompute_cooccurrence_matrix
 from requirements_extraction.pipeline import finalize_cooccurrence_for_batch, process_job
 from resume.taxonomy import backfill_normalized_skills, load_seed_taxonomy
@@ -27,15 +29,35 @@ def render() -> None:
     st.caption("Trigger ingestion and requirement extraction without leaving the browser.")
 
     st.subheader("1. Pull jobs (Serper.dev search + ATS boards)")
-    st.caption("Costs Serper.dev search queries — a handful per run, not per job.")
-    role_title = st.text_input("Role title", value="AI Engineer")
-    if st.button("Run Ingestion"):
-        with st.spinner(f'Searching and pulling postings for "{role_title}"...'):
-            stats = run_pipeline(role_title)
+    st.caption(
+        f"Searches Greenhouse, Lever, Ashby, Workable and SmartRecruiters. Costs one Serper.dev "
+        f"search per ATS per results page ({len(ATS_REGISTRY)} × pages per run), not per job."
+    )
+    titles_text = st.text_area(
+        "Role titles (one per line, any of them can match)",
+        value="AI Engineer",
+        height=90,
+    )
+    col_kw, col_loc, col_pages = st.columns([3, 2, 1])
+    keywords_text = col_kw.text_input("Required keywords (comma-separated)", placeholder="remote, LLM")
+    location = col_loc.text_input(
+        "Location", placeholder="San Francisco",
+        help="Added to the search, and postings elsewhere are skipped. Remote postings always pass.",
+    )
+    pages = col_pages.number_input("Result pages", min_value=1, max_value=MAX_PAGES, value=1)
+
+    titles = [t.strip() for t in titles_text.splitlines() if t.strip()]
+    keywords = [k.strip() for k in keywords_text.split(",") if k.strip()]
+    if st.button("Run Ingestion", disabled=not titles):
+        spec = SearchSpec(titles=titles, keywords=keywords, location=location, pages=int(pages))
+        st.caption(f"Example query: `{build_query(spec, 'ashby')}`")
+        with st.spinner(f'Searching and pulling postings for "{spec.label}"...'):
+            stats = run_pipeline(spec)
         st.success(
             f"New companies discovered: {stats['new_companies']} · "
             f"Postings seen: {stats['jobs_seen']} · "
-            f"Postings matching '{role_title}': {stats['jobs_matched']}"
+            f"Postings matching: {stats['jobs_matched']} · "
+            f"Serper searches used: up to {stats['search_queries']}"
         )
 
     st.divider()

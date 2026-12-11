@@ -5,7 +5,7 @@ from ingestion.http import polite_get
 class LeverIngestor(AtsIngestor):
     ats_type = "lever"
 
-    def fetch_postings(self, board_token: str) -> list[RawPosting]:
+    def fetch_postings(self, board_token: str, wanted=None) -> list[RawPosting]:
         url = f"https://api.lever.co/v0/postings/{board_token}?mode=json"
         response = polite_get(url)
         if response.status_code != 200:

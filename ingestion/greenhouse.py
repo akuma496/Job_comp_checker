@@ -5,7 +5,7 @@ from ingestion.http import polite_get
 class GreenhouseIngestor(AtsIngestor):
     ats_type = "greenhouse"
 
-    def fetch_postings(self, board_token: str) -> list[RawPosting]:
+    def fetch_postings(self, board_token: str, wanted=None) -> list[RawPosting]:
         url = f"https://boards-api.greenhouse.io/v1/boards/{board_token}/jobs?content=true"
         response = polite_get(url)
         if response.status_code != 200:
