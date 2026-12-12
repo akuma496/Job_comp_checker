@@ -23,36 +23,109 @@ PROFILE_FIELDS = {
 
 # --- Detection ----------------------------------------------------------------------
 
+# Citizenship, clearance and sponsorship are read one sentence at a time, on text from
+# _normalize() ("U.S." becomes "US", curly apostrophes become straight), so a "not" only
+# affects its own sentence: "U.S. citizenship is not required" is not a dealbreaker.
+_US_CITIZEN = r"(?:US|United States|American)\s+citizen(?:s|ship)?"
 _CITIZENSHIP_RE = re.compile(
-    r"\b(?:U\.?S\.?|United States|American)\s+citizen(?:ship)?\b[^\n]{0,60}?\b(?:required|requirement|must|only|mandatory)\b"
-    r"|\bmust\s+be\s+(?:a\s+)?(?:U\.?S\.?|United States)\s+citizen"
-    r"|\b(?:requires?|required)\s+(?:U\.?S\.?|United States)\s+citizenship"
+    rf"\b{_US_CITIZEN}\b[^;]{{0,60}}?\b(?:required|requirement|must|only|mandatory)\b"
+    rf"|\b(?:must|required\s+to)\s+(?:be|hold|have|possess)\b[^;]{{0,30}}?\b(?:{_US_CITIZEN}|US\s+persons?)\b"
+    rf"|\b(?:requires?|required:?|only|(?:limited|restricted|open\s+only)\s+to)\s+(?:an?\s+)?(?:{_US_CITIZEN}|US\s+persons?)\b"
+    r"|\bUS\s+persons?\s+(?:only|required)\b"
     r"|\bcitizenship\s+(?:is\s+)?required\b",
     re.IGNORECASE,
 )
+# The posting also takes permanent residents, so "not a citizen" alone doesn't rule you out.
+_PERMANENT_RESIDENT_RE = re.compile(r"\bpermanent\s+residen\w+|\bgreen\s+card|\bUS\s+persons?\b", re.IGNORECASE)
+
+_CLEARANCE_TERM = r"(?:security\s+clearance|secret\s+clearance|top\s+secret|TS/SCI|public\s+trust|clearance)"
 _CLEARANCE_RE = re.compile(
-    # [^\n], not [^.\n]: "U.S." has periods inside the phrase.
-    r"\b(?:active|current|existing|possess(?:ion of)?|obtain|maintain|eligib\w*\s+(?:for|to\s+obtain))\b[^\n]{0,60}?"
-    r"\b(?:security\s+clearance|top\s+secret|TS/SCI|secret\s+clearance)\b"
-    r"|\b(?:security\s+clearance|top\s+secret|TS/SCI)\b[^\n]{0,40}?\b(?:required|must)\b",
+    rf"\b(?:active|current|existing|possess(?:ion\s+of)?|obtain|maintain|eligib\w*\s+(?:for|to\s+obtain))\b[^;]{{0,60}}?"
+    rf"\b(?:security\s+clearance|top\s+secret|TS/SCI|secret\s+clearance|public\s+trust\s+clearance)\b"
+    rf"|\b(?:security\s+clearance|top\s+secret|TS/SCI)\b[^;]{{0,40}}?\b(?:required|must|obtain)\b"
+    rf"|\b(?:must|requires?)\b[^;]{{0,40}}?\b(?:security\s+clearance|top\s+secret|TS/SCI|secret\s+clearance)\b",
     re.IGNORECASE,
 )
+_CAN_OBTAIN_RE = re.compile(r"\b(?:obtain|eligib)", re.IGNORECASE)
+
+# "... is not required", "we don't require ...", "no clearance needed"
+_NOT_NEEDED_RE = re.compile(
+    r"\b(?:not|never|isn't|aren't|don't|doesn't)\s+(?:\w+\s+){0,2}?(?:require[ds]?|requirement|necessary|needed|need|mandatory)\b"
+    rf"|\bno\s+(?:\w+\s+){{0,3}}?(?:citizenship|{_CLEARANCE_TERM})\b",
+    re.IGNORECASE,
+)
+# "... is a plus", unless the sentence also requires something ("TS/SCI required, polygraph preferred")
+_OPTIONAL_RE = re.compile(r"^(?!.*\b(?:required|must)\b).*\b(?:preferred|a\s+plus|nice[- ]to[- ]have|bonus)\b", re.IGNORECASE)
+# Equal-opportunity text mentions citizenship without asking for it.
+_EQUAL_OPPORTUNITY_RE = re.compile(
+    r"\b(?:regardless|without\s+regard|discriminat\w+|equal\s+opportunity|protected\s+(?:class|status|characteristic)\w*)\b",
+    re.IGNORECASE,
+)
+
+# Business uses of the word that have nothing to do with visas.
+_OTHER_SPONSOR_RE = re.compile(
+    r"\b(?:executive|exec|c-level|senior|leadership|business|project|program|stakeholder|event|community|clinical|study|"
+    r"corporate|financial|customer|client)\s+sponsor\w*",
+    re.IGNORECASE,
+)
+# The refusal and "sponsor" have to belong together: nothing between them may start a new
+# thought ("if you don't have a visa, we will sponsor one").
 _NO_SPONSORSHIP_RE = re.compile(
-    r"\b(?:unable|not\s+able|cannot|can't|can\s+not|do(?:es)?\s+not|don't|doesn't|will\s+not|won't|not)\s+"
-    r"(?:to\s+)?(?:currently\s+)?(?:provide|offer|support|sponsor)\w*\s*(?:any\s+)?(?:employment\s+)?(?:visa\s+|work\s+)?sponsor"
-    r"|\b(?:unable|not\s+able|cannot|can't|can\s+not|will\s+not|won't|do(?:es)?\s+not|don't|doesn't)\s+"
-    r"(?:to\s+)?(?:currently\s+)?sponsor"
-    r"|\bsponsorship\s+(?:is\s+)?(?:not|un)\s*available\b"
-    r"|\bno\s+(?:visa\s+)?sponsorship\b"
-    r"|\bwithout\s+(?:the\s+need\s+for\s+)?(?:current\s+or\s+future\s+|future\s+)?(?:visa\s+|employer\s+)?sponsorship\b"
-    r"|\bnot\s+(?:able\s+to\s+)?sponsor\b",
+    r"\b(?:unable|not|cannot|can't|won't|don't|doesn't|isn't|aren't|never|no|without|nor|neither)\b"
+    r"(?:(?!\b(?:but|however|will|can|only|we|if|please)\b)[^;]){0,200}?\bsponsor\w*"
+    r"|\bsponsor\w*\b[^;]{0,60}?\b(?:unavailable|cannot|can't|won't|isn't|not\s+(?:\w+\s+)?"
+    r"(?:available|offered|provided|be|considered|possible|supported|eligible|something))\b"
+    r"|\bsponsorship\s*[:-]\s*no\b",
     re.IGNORECASE,
 )
+# "We may not be able to support H-1B sponsorship": ask, don't rule the job out.
+_HEDGED_RE = re.compile(r"\b(?:may|might)\s+not\b|\bnot\s+(?:all|every|always)\b|\bcase[- ]by[- ]case\b", re.IGNORECASE)
 _SPONSORSHIP_OFFERED_RE = re.compile(
-    r"\b(?:will|can|able\s+to|happy\s+to|we)\s+(?:provide\s+)?sponsor\w*\b(?!\s+(?:is|are)\s+not)"
-    r"|\bvisa\s+sponsorship\s+(?:is\s+)?(?:available|provided|offered)\b",
+    r"\b(?:will|can|do|we|also|able\s+to|happy\s+to|glad\s+to|open\s+to|willing\s+to)\s+(?:provide\s+|offer\s+|consider\s+)?"
+    r"(?:visa\s+|H-?1B\s+|immigration\s+)?sponsor(?:s|ing|ship)?\b"
+    r"|\b(?:visa|H-?1B|immigration)\s+sponsorship\s+(?:is\s+)?(?:available|provided|offered|possible)\b"
+    r"|\b(?:offers?|provides?)\s+(?:visa|H-?1B|immigration)\s+sponsorship\b"
+    r"|^\W*visa\s+sponsorship[^\w:]*$",  # a line in a benefits list
     re.IGNORECASE,
 )
+_VISA_CONTEXT_RE = re.compile(r"\b(?:visas?|H-?1B|immigration|work\s+(?:permit|authori[sz]ation)|sponsorship|candidates?)\b", re.IGNORECASE)
+
+_SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?;])\s+|\s*\n\s*")
+
+
+def _normalize(text: str) -> str:
+    text = text.replace("’", "'").replace("‘", "'")
+    return re.sub(r"\bU\.\s?S\.(?:\s?A\.)?|\bUSA\b", "US", text)
+
+
+def _sentences(text: str) -> list[str]:
+    return [s for s in _SENTENCE_SPLIT_RE.split(_normalize(text)) if s]
+
+
+def _requires_citizenship(sentence: str) -> re.Match | None:
+    if _NOT_NEEDED_RE.search(sentence) or _OPTIONAL_RE.search(sentence) or _EQUAL_OPPORTUNITY_RE.search(sentence):
+        return None
+    return _CITIZENSHIP_RE.search(sentence)
+
+
+def _requires_clearance(sentence: str) -> re.Match | None:
+    # "Not required to start, but you must be able to obtain one" still rules people out.
+    if _NOT_NEEDED_RE.search(sentence) and not _CAN_OBTAIN_RE.search(sentence) or _OPTIONAL_RE.search(sentence):
+        return None
+    return _CLEARANCE_RE.search(sentence)
+
+
+def _refuses_sponsorship(sentence: str) -> re.Match | None:
+    return _NO_SPONSORSHIP_RE.search(_OTHER_SPONSOR_RE.sub(" ", sentence))
+
+
+def _offers_sponsorship(sentence: str) -> re.Match | None:
+    sentence = _OTHER_SPONSOR_RE.sub(" ", sentence)
+    if _refuses_sponsorship(sentence) or not _VISA_CONTEXT_RE.search(sentence):
+        return None
+    return _SPONSORSHIP_OFFERED_RE.search(sentence)
+
+
 _ONSITE_RE = re.compile(
     r"\b(?:on-?site|in[- ]office|in[- ]person)\b[^.\n]{0,50}?\b(?:required|must|days?\s+(?:a|per)\s+week|full[- ]time)\b"
     r"|\b(?:must|required\s+to|expected\s+to)\s+(?:work|be)\s+(?:on-?site|in\s+(?:the\s+|our\s+)?office|in[- ]person)\b"
@@ -68,16 +141,20 @@ _START_BY_RE = re.compile(
     re.IGNORECASE,
 )
 
-US_MARKERS = re.compile(
-    r"\b(united states|usa|u\.s\.a?\.?|us|namer|north america|remote[- ]us|us[- ]remote|"
+_US_STATE_CODES = (
+    "AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|"
+    "RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC"
+)
+_US_STATE_CODE_RE = re.compile(rf",\s*({_US_STATE_CODES})\b")  # case-sensitive: "Portland, OR", not "this, or that"
+_US_PLACE_RE = re.compile(
+    r"\b(united states|usa|u\.s\.a?\.?|us|namer|north america|"
     r"alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|"
     r"illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|"
     r"mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|"
     r"north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|"
     r"utah|vermont|virginia|washington|west virginia|wisconsin|wyoming|district of columbia|"
     r"san francisco|bay area|los angeles|seattle|boston|austin|chicago|denver|atlanta|miami|pittsburgh|"
-    r"phoenix|tempe|scottsdale|san diego|san jose|palo alto|mountain view|nyc|sf|"
-    r"[A-Z][a-z]+,\s*(?:AL|AK|AZ|AR|CA|CO|CT|DE|FL|GA|HI|ID|IL|IN|IA|KS|KY|LA|ME|MD|MA|MI|MN|MS|MO|MT|NE|NV|NH|NJ|NM|NY|NC|ND|OH|OK|OR|PA|RI|SC|SD|TN|TX|UT|VT|VA|WA|WV|WI|WY|DC))\b",
+    r"phoenix|tempe|scottsdale|san diego|san jose|palo alto|mountain view|nyc|sf)\b",
     re.IGNORECASE,
 )
 # country -> pattern; checked when a job's location doesn't look like the U.S.
@@ -90,25 +167,67 @@ FOREIGN_MARKERS = {
     "Ireland": r"\b(ireland|dublin)\b",
     "Netherlands": r"\b(netherlands|amsterdam)\b",
     "Spain": r"\b(spain|madrid|barcelona)\b",
+    "Italy": r"\b(italy|milan|rome)\b",
+    "Portugal": r"\b(portugal|lisbon|porto)\b",
+    "Switzerland": r"\b(switzerland|zurich|zürich|geneva|lausanne)\b",
+    "Austria": r"\b(austria|vienna)\b",
+    "Belgium": r"\b(belgium|brussels)\b",
+    "Sweden": r"\b(sweden|stockholm)\b",
+    "Denmark": r"\b(denmark|copenhagen)\b",
+    "Norway": r"\b(norway|oslo)\b",
+    "Finland": r"\b(finland|helsinki)\b",
     "Poland": r"\b(poland|warsaw|krakow)\b",
+    "Czechia": r"\b(czechia|czech republic|prague)\b",
+    "Romania": r"\b(romania|bucharest)\b",
     "Israel": r"\b(israel|tel aviv)\b",
+    "United Arab Emirates": r"\b(united arab emirates|uae|dubai|abu dhabi)\b",
+    "Saudi Arabia": r"\b(saudi arabia|riyadh)\b",
+    "Morocco": r"\b(morocco|casablanca)\b",
     "Singapore": r"\bsingapore\b",
-    "Australia": r"\b(australia|sydney|melbourne)\b",
+    "South Korea": r"\b(south korea|korea|seoul)\b",
     "Japan": r"\b(japan|tokyo)\b",
+    "China": r"\b(china|beijing|shanghai|shenzhen|hong kong)\b",
+    "Taiwan": r"\b(taiwan|taipei)\b",
+    "Philippines": r"\b(philippines|manila)\b",
+    "Australia": r"\b(australia|sydney|melbourne)\b",
     "Brazil": r"\b(brazil|são paulo|sao paulo)\b",
     "Mexico": r"\b(mexico|ciudad de méxico|guadalajara)\b",
+    "Argentina": r"\b(argentina|buenos aires)\b",
+    "Colombia": r"\b(colombia|bogot[aá])\b",
     "Europe": r"\b(emea|europe|eu remote|remote[- ]eu)\b",
     "Asia-Pacific": r"\b(apac|asia)\b",
     "Latin America": r"\b(latam|latin america)\b",
 }
 _FOREIGN_RES = {name: re.compile(p, re.IGNORECASE) for name, p in FOREIGN_MARKERS.items()}
+# Two-letter country codes that are also U.S. state codes: "Berlin, DE" is not Delaware.
+_CODE_COUNTRIES = {"DE": "Germany", "IN": "India", "CA": "Canada", "IL": "Israel", "CO": "Colombia", "AR": "Argentina", "MA": "Morocco"}
+_REGION_COUNTRIES = {
+    "Europe": {
+        "united kingdom", "germany", "france", "ireland", "netherlands", "spain", "italy", "portugal", "switzerland",
+        "austria", "belgium", "sweden", "denmark", "norway", "finland", "poland", "czechia", "romania",
+    },
+    "Asia-Pacific": {"india", "singapore", "south korea", "japan", "china", "taiwan", "philippines", "australia"},
+    "Latin America": {"brazil", "mexico", "argentina", "colombia"},
+}
+_COUNTRY_ALIASES = {
+    "us": "united states", "usa": "united states", "america": "united states", "united states of america": "united states",
+    "uk": "united kingdom", "great britain": "united kingdom", "britain": "united kingdom", "england": "united kingdom",
+    "uae": "united arab emirates", "czech republic": "czechia", "korea": "south korea",
+}
+
+
+def _country_key(name: str) -> str:
+    key = " ".join(name.lower().replace(".", "").split())
+    return _COUNTRY_ALIASES.get(key, key)
 
 
 @dataclass
 class Gate:
-    kind: str  # citizenship | clearance | no_sponsorship | sponsorship_offered | location | onsite | start_date
+    # citizenship | clearance | no_sponsorship | sponsorship_mixed | sponsorship_offered | location | onsite | start_date
+    kind: str
     evidence: str
     deadline: date | None = None
+    places: tuple[str, ...] = ()  # countries or regions, for "location"
 
 
 @dataclass
@@ -124,11 +243,20 @@ def _evidence(match: re.Match, text: str, width: int = 70) -> str:
     return ("…" if start else "") + snippet[: width + 60]
 
 
+def _sentence_evidence(match: re.Match, sentence: str) -> str:
+    if len(sentence) <= 200:
+        return " ".join(sentence.split())
+    start = max(0, match.start() - 20)
+    return ("…" if start else "") + " ".join(sentence[start : match.end() + 40].split())
+
+
 def job_countries(location: str | None) -> tuple[bool, list[str]]:
     """(looks like the U.S., foreign countries/regions named) for a location string."""
     location = location or ""
-    us = bool(US_MARKERS.search(location))
     foreign = [name for name, pattern in _FOREIGN_RES.items() if pattern.search(location)]
+    us = bool(_US_PLACE_RE.search(location))
+    if not us:
+        us = any(_CODE_COUNTRIES.get(code) not in foreign for code in _US_STATE_CODE_RE.findall(location))
     return us, foreign
 
 
@@ -137,19 +265,33 @@ def detect_gates(raw_text: str | None, location: str | None, remote_flag: bool =
     if "<" in text:  # rows saved before the HTML-stripping fix still hold markup
         text = strip_html(text)
     gates: list[Gate] = []
-    for kind, pattern in (
-        ("citizenship", _CITIZENSHIP_RE),
-        ("clearance", _CLEARANCE_RE),
-        ("no_sponsorship", _NO_SPONSORSHIP_RE),
-        ("onsite", _ONSITE_RE),
-    ):
-        match = pattern.search(text)
-        if match:
-            gates.append(Gate(kind, _evidence(match, text)))
-    if not any(g.kind == "no_sponsorship" for g in gates):
-        match = _SPONSORSHIP_OFFERED_RE.search(text)
-        if match:
-            gates.append(Gate("sponsorship_offered", _evidence(match, text)))
+
+    found: dict[str, str] = {}  # kind -> evidence from the first sentence that shows it
+    for sentence in _sentences(text):
+        for kind, detect in (
+            ("citizenship", _requires_citizenship),
+            ("clearance", _requires_clearance),
+            ("no_sponsorship", _refuses_sponsorship),
+            ("sponsorship_offered", _offers_sponsorship),
+        ):
+            if kind not in found:
+                match = detect(sentence)
+                if match:
+                    if kind == "no_sponsorship" and _HEDGED_RE.search(sentence):
+                        kind = "sponsorship_mixed"
+                    found.setdefault(kind, _sentence_evidence(match, sentence))
+    if "no_sponsorship" in found and "sponsorship_offered" in found:
+        # "We sponsor visas, but not for every role": worth a look, not a dealbreaker.
+        found["sponsorship_mixed"] = f"{found.pop('sponsorship_offered')} / {found.pop('no_sponsorship')}"
+    elif "sponsorship_mixed" in found:
+        if "no_sponsorship" in found:
+            del found["sponsorship_mixed"]  # a flat refusal elsewhere settles it
+        found.pop("sponsorship_offered", None)
+    gates.extend(Gate(kind, evidence) for kind, evidence in found.items())
+
+    match = _ONSITE_RE.search(text)
+    if match:
+        gates.append(Gate("onsite", _evidence(match, text)))
 
     match = _START_BY_RE.search(text)
     if match:
@@ -164,7 +306,7 @@ def detect_gates(raw_text: str | None, location: str | None, remote_flag: bool =
 
     us, foreign = job_countries(location)
     if foreign and not us:
-        gates.append(Gate("location", f"{location} ({', '.join(foreign)})"))
+        gates.append(Gate("location", f"{location} ({', '.join(foreign)})", places=tuple(foreign)))
     if remote_flag or "remote" in (location or "").lower():
         gates = [g for g in gates if g.kind != "onsite"]
     return gates
@@ -175,9 +317,9 @@ def is_gate_text(text: str) -> bool:
     sponsorship, a start-by date). These are judged as gates, not scored as skills."""
     return bool(
         _START_BY_RE.search(text)
-        or _CITIZENSHIP_RE.search(text)
-        or _CLEARANCE_RE.search(text)
-        or _NO_SPONSORSHIP_RE.search(text)
+        or any(
+            _requires_citizenship(s) or _requires_clearance(s) or _refuses_sponsorship(s) for s in _sentences(text)
+        )
         or re.search(r"\b(security clearance|work authori[sz]ation|authori[sz]ed to work|visa sponsorship)\b", text, re.I)
     )
 
@@ -185,11 +327,18 @@ def is_gate_text(text: str) -> bool:
 def evaluate_gates(gates: list[Gate], profile: dict, today: date | None = None) -> list[GateResult]:
     today = today or date.today()
     results = []
-    countries = [c.lower() for c in profile.get("work_countries") or []]
+    countries = {_country_key(c) for c in profile.get("work_countries") or []}
     for gate in gates:
         if gate.kind == "citizenship":
             value = profile.get("us_citizen")
-            status = "unknown" if value is None else ("ok" if value else "blocker")
+            if value is None:
+                status = "unknown"
+            elif value:
+                status = "ok"
+            elif _PERMANENT_RESIDENT_RE.search(gate.evidence) and not profile.get("needs_sponsorship"):
+                status = "warning"  # you may be a permanent resident; the profile doesn't record it
+            else:
+                status = "blocker"
             results.append(GateResult("citizenship", status, f"U.S. citizenship required: {gate.evidence}"))
         elif gate.kind == "clearance":
             value = profile.get("has_clearance")
@@ -206,15 +355,19 @@ def evaluate_gates(gates: list[Gate], profile: dict, today: date | None = None) 
             value = profile.get("needs_sponsorship")
             status = "unknown" if value is None else ("blocker" if value else "ok")
             results.append(GateResult("sponsorship", status, f"No visa sponsorship: {gate.evidence}"))
+        elif gate.kind == "sponsorship_mixed":
+            value = profile.get("needs_sponsorship")
+            status = "unknown" if value is None else ("warning" if value else "ok")
+            results.append(GateResult("sponsorship", status, f"Sponsorship may not be available, ask: {gate.evidence}"))
         elif gate.kind == "sponsorship_offered":
             results.append(GateResult("sponsorship", "ok", f"Sponsorship mentioned: {gate.evidence}"))
         elif gate.kind == "location":
-            if not countries:
-                status = "unknown"
-            else:
-                named = gate.evidence.lower()
-                status = "ok" if any(c in named for c in countries) else "blocker"
-            results.append(GateResult("location", status, f"Location outside your countries: {gate.evidence}"))
+            allowed = any(
+                _country_key(place) in countries or _REGION_COUNTRIES.get(place, set()) & countries for place in gate.places
+            )
+            status = "unknown" if not countries else ("ok" if allowed else "blocker")
+            label = "Location outside your countries" if status == "blocker" else "Location outside the U.S."
+            results.append(GateResult("location", status, f"{label}: {gate.evidence}"))
         elif gate.kind == "start_date":
             if gate.deadline < today:
                 results.append(GateResult("start_date", "blocker", f"Start date has passed ({gate.deadline:%b %d, %Y}): {gate.evidence}"))
