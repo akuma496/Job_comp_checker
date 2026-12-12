@@ -15,7 +15,7 @@ class WorkableIngestor(AtsIngestor):
             return []
 
         postings = []
-        for job in response.json().get("jobs", []):
+        for job in response.json().get("jobs") or []:
             shortcode = job.get("shortcode")
             if not shortcode:
                 continue
@@ -23,7 +23,7 @@ class WorkableIngestor(AtsIngestor):
             postings.append(
                 RawPosting(
                     external_id=str(shortcode),
-                    title=job.get("title", ""),
+                    title=job.get("title") or "",
                     raw_text=strip_html(job.get("description")),
                     posting_url=job.get("url") or job.get("shortlink"),
                     location=location,

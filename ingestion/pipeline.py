@@ -10,6 +10,10 @@ from ingestion.registry import ATS_REGISTRY
 
 logger = logging.getLogger(__name__)
 
+# What reading one board can raise: network trouble, invalid JSON, or JSON in a shape the
+# adapter doesn't expect. Any of them skips that board, not the rest of the run.
+_BOARD_ERRORS = (requests.RequestException, ValueError, KeyError, TypeError, AttributeError)
+
 
 def _whole_word(term: str, text_lower: str) -> bool:
     """Lookarounds instead of \\b so terms like "C++" still work."""
@@ -101,8 +105,8 @@ def run_pipeline(
     found (every known board when refresh_all), upsert matching jobs, and mark
     postings that are gone from their board as removed.
 
-    A board that can't be read is logged in stats["errors"] and skipped; the run
-    carries on. A plain string spec is treated as a single role title."""
+    A board that fails (network, invalid or unexpected JSON) is listed in
+    stats["errors"] and skipped; the run carries on. A plain string spec is treated as a single role title."""
     if isinstance(spec, str):
         spec = SearchSpec(titles=[spec])
     init_db()
@@ -141,10 +145,12 @@ def run_pipeline(
 
         try:
             postings = ingestor.fetch_postings(company["ats_board_token"], wanted=wanted)
-        except (requests.RequestException, ValueError) as exc:
-            stats["errors"].append(f"{company['ats_type']}:{company['ats_board_token']}: {exc}")
+        except _BOARD_ERRORS as exc:
+            stats["errors"].append(f"{company['ats_type']}:{company['ats_board_token']}: {type(exc).__name__}: {exc}")
             logger.warning("could not read %s board %s: %s", company["ats_type"], company["ats_board_token"], exc)
             continue
+        if not postings:  # an empty board, or one that answered with an error status
+            logger.warning("%s board %s returned no postings", company["ats_type"], company["ats_board_token"])
         stats["jobs_seen"] += len(postings)
         matching = [
             p for p in postings
@@ -158,10 +164,10 @@ def run_pipeline(
 
             # A job is removed only when it is gone from its board. Jobs that are
             # still listed but don't match this search (another role, location,
-            # keyword) stay as they are. An empty fetch can mean a failed request,
-            # so it never removes anything.
+            # keyword) stay as they are. An empty fetch can mean a failed request, and
+            # a partial one misses live jobs, so neither removes anything.
             live_ids = {p.external_id for p in postings}
-            if live_ids:
+            if live_ids and ingestor.complete:
                 placeholders = ",".join("?" * len(live_ids))
                 conn.execute(
                     f"""

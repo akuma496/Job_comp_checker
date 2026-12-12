@@ -1,6 +1,7 @@
 import re
 from dataclasses import dataclass, field
 from typing import Protocol
+from urllib.parse import unquote
 
 import requests
 
@@ -26,8 +27,9 @@ ATS_SITES: dict[str, AtsSite] = {
         frozenset({"embed"}),
     ),
     "lever": AtsSite(("jobs.lever.co",), re.compile(r"jobs\.lever\.co/([\w.-]+)")),
-    # Ashby board names can contain dots (jobs.ashbyhq.com/mistral.ai/...).
-    "ashby": AtsSite(("jobs.ashbyhq.com",), re.compile(r"jobs\.ashbyhq\.com/([\w.-]+)")),
+    # Ashby board names can contain dots and spaces (/mistral.ai/..., /Acme%20Labs/...).
+    # Tokens stay percent-encoded, because that's how they go into the API URL.
+    "ashby": AtsSite(("jobs.ashbyhq.com",), re.compile(r"jobs\.ashbyhq\.com/((?:[\w.-]|%20)+)")),
     "workable": AtsSite(
         ("apply.workable.com",),
         re.compile(r"apply\.workable\.com/([\w-]+)"),
@@ -166,7 +168,7 @@ def discover_boards(spec: SearchSpec, ats_type: str, provider: SearchProvider | 
                 conn,
                 "companies",
                 {"ats_type": ats_type, "ats_board_token": token},
-                {"name": token, "discovered_via": f"search:{query}"},
+                {"name": unquote(token), "discovered_via": f"search:{query}"},
             )
             company_ids.append(company_id)
             if created:

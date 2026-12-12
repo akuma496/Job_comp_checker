@@ -108,9 +108,9 @@ def classify(url: str, title: str) -> JobTab | None:
     def title_only(key: str) -> JobTab:
         return JobTab(key, url, title)
 
-    # The token goes into an API URL path: word characters, dots and dashes, but
-    # not a dots-only segment like "..".
-    safe = re.compile(r"(?!\.+$)[\w.\-]+")
+    # The token goes into an API URL path: word characters, dots, dashes and encoded
+    # spaces, but not a dots-only segment like "..".
+    safe = re.compile(r"(?!\.+$)(?:[\w.\-]|%20)+")
     query = parse_qs(parts.query)
 
     if host in ("boards.greenhouse.io", "job-boards.greenhouse.io"):

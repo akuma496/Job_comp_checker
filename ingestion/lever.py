@@ -13,14 +13,14 @@ class LeverIngestor(AtsIngestor):
 
         postings = []
         for job in response.json():
-            categories = job.get("categories", {})
+            categories = job.get("categories") or {}
             sections = [strip_html(job.get("descriptionPlain") or job.get("description"))]
-            for section in job.get("lists", []):
+            for section in job.get("lists") or []:
                 sections.append(f"{section.get('text', '')}\n{strip_html(section.get('content'))}")
             postings.append(
                 RawPosting(
                     external_id=str(job["id"]),
-                    title=job.get("text", ""),
+                    title=job.get("text") or "",
                     raw_text="\n\n".join(s for s in sections if s),
                     posting_url=job.get("hostedUrl"),
                     location=categories.get("location"),

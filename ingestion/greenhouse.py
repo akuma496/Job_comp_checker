@@ -12,19 +12,19 @@ class GreenhouseIngestor(AtsIngestor):
             return []
 
         postings = []
-        for job in response.json().get("jobs", []):
+        for job in response.json().get("jobs") or []:
             location = (job.get("location") or {}).get("name")
             postings.append(
                 RawPosting(
                     external_id=str(job["id"]),
-                    title=job.get("title", ""),
+                    title=job.get("title") or "",
                     raw_text=strip_html(job.get("content")),
                     posting_url=job.get("absolute_url"),
                     location=location,
                     # Greenhouse has no remote field; boards put it in the location.
                     remote_flag="remote" in (location or "").lower(),
                     department=", ".join(
-                        d.get("name", "") for d in job.get("departments", [])
+                        d.get("name", "") for d in job.get("departments") or []
                     )
                     or None,
                 )

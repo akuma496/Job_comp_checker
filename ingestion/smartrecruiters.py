@@ -16,6 +16,7 @@ class SmartRecruitersIngestor(AtsIngestor):
 
     def _list(self, board_token: str) -> list[dict] | None:
         jobs: list[dict] = []
+        self.complete = False
         for page in range(_MAX_LIST_PAGES):
             response = polite_get(
                 f"{_API}/{board_token}/postings",
@@ -29,6 +30,7 @@ class SmartRecruitersIngestor(AtsIngestor):
             batch = data.get("content", [])
             jobs.extend(batch)
             if len(batch) < _PAGE_SIZE or len(jobs) >= data.get("totalFound", 0):
+                self.complete = True
                 break
         return jobs
 
@@ -61,7 +63,7 @@ class SmartRecruitersIngestor(AtsIngestor):
         location = job.get("location") or {}
         return True, RawPosting(
             external_id=str(job.get("id", external_id)),
-            title=job.get("name", ""),
+            title=job.get("name") or "",
             raw_text=raw_text,
             posting_url=posting_url or f"https://jobs.smartrecruiters.com/{board_token}/{external_id}",
             location=location.get("fullLocation") or location.get("city"),
@@ -80,7 +82,7 @@ class SmartRecruitersIngestor(AtsIngestor):
             posting_id = str(job.get("id", ""))
             if not posting_id:
                 continue
-            title = job.get("name", "")
+            title = job.get("name") or ""
             raw_text, posting_url = "", None
             if wanted is None or wanted(title):
                 raw_text, posting_url = self._description(board_token, posting_id)

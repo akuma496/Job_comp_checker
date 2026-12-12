@@ -12,11 +12,11 @@ class AshbyIngestor(AtsIngestor):
             return []
 
         postings = []
-        for job in response.json().get("jobs", []):
+        for job in response.json().get("jobs") or []:
             postings.append(
                 RawPosting(
                     external_id=str(job["id"]),
-                    title=job.get("title", ""),
+                    title=job.get("title") or "",
                     raw_text=strip_html(job.get("descriptionHtml")),
                     posting_url=job.get("jobUrl"),
                     location=job.get("location"),
