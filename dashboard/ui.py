@@ -1,5 +1,7 @@
 """Small UI pieces shared by several dashboard pages."""
 
+from urllib.parse import urlsplit
+
 import streamlit as st
 
 from db.queries import load_profile, save_profile
@@ -19,9 +21,19 @@ def md_escape(text: str | None) -> str:
     return (text or "").translate(_MD_SPECIAL)
 
 
+def web_url(url: str | None) -> str | None:
+    """The URL when it is a plain http(s) link, else None. Posting links come from job
+    boards and pasted text, so a "javascript:" or "file:" one must not become a button."""
+    try:
+        parts = urlsplit((url or "").strip())
+    except ValueError:
+        return None
+    return url.strip() if parts.scheme in ("http", "https") and parts.netloc else None
+
+
 def flash(message: str, kind: str = "success") -> None:
-    """Show a message after the next st.rerun(). Messages written right before a
-    rerun are otherwise wiped before anyone can read them."""
+    """Show a plain-text message after the next st.rerun(). Messages written right
+    before a rerun are otherwise wiped before anyone can read them."""
     st.session_state.setdefault(_FLASH_KEY, []).append((kind, message))
 
 
@@ -29,6 +41,7 @@ def show_flashes() -> None:
     """Successes show as a toast, which doesn't push the page down under your cursor.
     Warnings and errors stay on the page as alerts until the next action."""
     for kind, message in st.session_state.pop(_FLASH_KEY, []):
+        message = md_escape(message)  # may quote job titles, file names or error text
         if kind == "success":
             st.toast(message, icon=":material/check_circle:")
         else:

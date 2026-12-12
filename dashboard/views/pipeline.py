@@ -2,7 +2,7 @@ from datetime import date, timedelta
 
 import streamlit as st
 
-from dashboard.ui import flash
+from dashboard.ui import flash, md_escape
 from dashboard.views.keywords import clear_report_cache
 from db.queries import archive_jobs_first_seen_before, count_archivable, unarchive_all
 from ingestion.discovery import MAX_PAGES, SearchSpec, build_query
@@ -33,7 +33,7 @@ def _confirm_ingestion(spec: SearchSpec, refresh_all: bool) -> None:
             try:
                 stats = run_pipeline(spec, refresh_all=refresh_all)
             except Exception as exc:
-                st.error(f"Ingestion failed: {exc}")
+                st.error(md_escape(f"Ingestion failed: {exc}"))
                 return
         flash(
             f"New companies: {stats['new_companies']} · Postings seen: {stats['jobs_seen']} · "

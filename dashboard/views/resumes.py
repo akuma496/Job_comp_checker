@@ -22,6 +22,18 @@ def _safe_path_component(value: str, fallback: str = "file") -> str:
     return value or fallback
 
 
+def _new_file_path(*parts: str) -> Path:
+    """A path in RESUME_DIR that isn't taken. Reusing one would overwrite another
+    version's file, or delete it when the new upload can't be read."""
+    name = Path("_".join(_safe_path_component(p) for p in parts))
+    path = RESUME_DIR / name
+    number = 2
+    while path.exists():
+        path = RESUME_DIR / f"{name.stem}_{number}{name.suffix}"
+        number += 1
+    return path
+
+
 def _load_resumes() -> list[dict]:
     with get_conn() as conn:
         rows = conn.execute(
@@ -68,7 +80,7 @@ def _structure(version: dict) -> None:
                 # Matches were computed from the old structure.
                 conn.execute("DELETE FROM matches WHERE resume_version_id = ?", (version["id"],))
         except Exception as exc:
-            st.error(f"Structuring failed: {exc}")
+            st.error(md_escape(f"Structuring failed: {exc}"))
         else:
             flash(f'Structured "{version["display_name"]} / {version["version_label"]}". Rescore its jobs on Gap insights (local, free).')
             st.rerun()
@@ -148,15 +160,20 @@ def render() -> None:
 
     if submitted:
         display_name = new_name.strip() if name_choice == "<new resume>" else name_choice
+        existing_labels = {r["version_label"] for r in _load_resumes() if r["display_name"] == display_name}
         if not display_name:
             st.error('"New resume name" is empty. Type a name for the new resume, then submit again.')
         elif not uploaded_files:
             st.error('"Resume file(s)" is empty. Choose at least one file, then submit again.')
         elif len(uploaded_files) == 1 and not version_label.strip():
             st.error('"Version label" is empty. Give this version a label (e.g. "v2"), then submit again.')
+        elif len(uploaded_files) == 1 and version_label.strip() in existing_labels:
+            st.error(md_escape(
+                f'"{display_name}" already has a version labelled "{version_label.strip()}". Pick another label, then submit again.'
+            ))
         else:
             RESUME_DIR.mkdir(parents=True, exist_ok=True)
-            used_labels: set[str] = set()
+            used_labels = set(existing_labels)
             added = []
             for uploaded_file in uploaded_files:
                 if len(uploaded_files) == 1:
@@ -170,10 +187,7 @@ def render() -> None:
                         suffix += 1
                 used_labels.add(label)
 
-                safe_display_name = _safe_path_component(display_name)
-                safe_label = _safe_path_component(label)
-                safe_upload_name = _safe_path_component(Path(uploaded_file.name).name)
-                dest_path = RESUME_DIR / f"{safe_display_name}_{safe_label}_{safe_upload_name}"
+                dest_path = _new_file_path(display_name, label, Path(uploaded_file.name).name)
                 dest_path.write_bytes(uploaded_file.getvalue())
 
                 try:

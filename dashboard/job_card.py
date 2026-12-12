@@ -6,7 +6,7 @@ import pandas as pd
 import streamlit as st
 
 from dashboard.charts import category_label, req_type_badge
-from dashboard.ui import eligibility_label, flash, md_escape, render_eligibility
+from dashboard.ui import eligibility_label, flash, md_escape, render_eligibility, web_url
 from db.connection import get_conn
 from db.queries import JOB_STATUSES, job_statuses, load_profile, set_job_status
 from matching.eligibility import assess_job
@@ -14,6 +14,9 @@ from matching.engine import compute_match, compute_match_batch, result_from_row
 from requirements_extraction.models import CATEGORIES
 
 MAX_PROOF_POINTS = 12
+# The job whose status you just set. The Apply queue keeps showing it even when its new
+# status drops it from the list.
+TRIAGED_KEY = "triaged_job_id"
 
 
 def load_job(job_id: int) -> dict:
@@ -82,14 +85,16 @@ def _on_status_change(job_id: int, resume_version_id: int, key: str, previous: s
         st.session_state[key] = previous
         return
     set_job_status(job_id, status, resume_version_id=resume_version_id if status == "applied" else None)
+    st.session_state[TRIAGED_KEY] = job_id
     flash(f"Marked {status}.")
 
 
 def _actions(job: dict, resume_version_id: int, current: str) -> None:
     link_col, status_col = st.columns([1, 3], vertical_alignment="bottom")
-    if job["posting_url"]:
+    url = web_url(job["posting_url"])
+    if url:
         link_col.link_button(
-            f"Open {job['company']} posting", job["posting_url"], icon=":material/open_in_new:", width="stretch"
+            f"Open {md_escape(job['company'])} posting", url, icon=":material/open_in_new:", width="stretch"
         )
     else:
         link_col.caption("No posting link stored.")

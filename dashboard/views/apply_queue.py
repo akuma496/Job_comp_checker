@@ -4,7 +4,7 @@ card next to it, so triage happens on one page."""
 import pandas as pd
 import streamlit as st
 
-from dashboard.job_card import render_job_card
+from dashboard.job_card import TRIAGED_KEY, render_job_card
 from dashboard.ui import eligibility_label, flash
 from db.connection import get_conn
 from db.queries import JOB_STATUSES, load_profile, load_resume_versions
@@ -155,8 +155,17 @@ def render() -> None:
         st.caption("Select a row to show that job on the right.")
 
     selected = st.session_state.get(_SELECTED_KEY)
-    if selected not in shown_ids:
+    just_triaged = next((j for j in jobs if j["job_id"] == selected == st.session_state.get(TRIAGED_KEY)), None)
+    if selected not in shown_ids and not just_triaged:
         selected = shown_ids[0]
         st.session_state[_SELECTED_KEY] = selected
     with card_col:
+        if selected not in shown_ids:
+            # Its new status took it off the list. Keep its card up, so another job's status
+            # buttons don't appear under your cursor.
+            note_col, next_col = st.columns([3, 1], vertical_alignment="center")
+            note_col.info(f"Marked {just_triaged['status']}, so this job is no longer in the list.")
+            if next_col.button("Next job", icon=":material/arrow_forward:", width="stretch"):
+                st.session_state[_SELECTED_KEY] = shown_ids[0]
+                st.rerun()
         render_job_card(selected, resume_version_id, resume_versions)
