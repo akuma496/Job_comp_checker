@@ -1,0 +1,300 @@
+{
+ "company": "implicit",
+ "ats_type": "greenhouse",
+ "board_token": "implicit",
+ "jobs": [
+  {
+   "external_id": "8039713",
+   "title": "AI Engineer (US-Based / Part-Time)",
+   "location": "Remote / US-Based",
+   "remote": false,
+   "department": "Engineering",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/implicit/jobs/8039713",
+   "collected": "2026-07-06",
+   "description": "Applied AI Engineer (Part-Time, Remote – U.S.)\n\nInnovation is at the heart of what we do.\n\nAt Implicit, we’re building the leading AI Knowledge Engine for Maintenance and Support. Our secure, no-code platform transforms complex technical documents, manuals, procedures, and operational data into trusted, structured knowledge that powers both human experts and AI agents.\n\nWe’re looking for a part-time Applied AI Engineer to help build the next generation of enterprise AI. You’ll work alongside experienced engineers, product leaders, and AI researchers to develop production-grade AI capabilities that solve real-world problems across defense, manufacturing, customer support, and other knowledge-intensive industries.\n\nWhat You’ll Do\n\nDesign and build AI applications powered by LLMs, RAG, semantic search, and AI agents.\n\nDevelop intelligent pipelines for document ingestion, knowledge extraction, and retrieval.\n\nImprove answer quality through prompt engineering, evaluation frameworks, and retrieval optimization.\n\nBuild and optimize production AI services using Python and modern AI frameworks.\n\nWork with agentic development tools including Claude Code, Cursor, and AI-assisted coding workflows.\n\nWrite clean, maintainable, well-tested code with a strong focus on quality and reliability.\n\nCollaborate closely with product, engineering, and data science teams to rapidly prototype and ship new capabilities.\n\nEvaluate emerging AI models, tools, and techniques to continuously improve the platform.\n\nRequired Qualifications\n\n3+ years of experience building AI, machine learning, or NLP applications through industry, open-source, or research.\n\nStrong experience with Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), embeddings, and semantic search.\n\nSolid understanding of NLP, machine learning, and modern deep learning techniques.\n\nHands-on experience with PyTorch, TensorFlow, or similar ML frameworks.\n\nStrong Python development skills and experience building production software.\n\nExperience working with APIs, vector databases, and AI application frameworks.\n\nBachelor’s degree in Computer Science or a related field, or equivalent practical experience.\n\nPreferred Qualifications\n\nExperience building AI systems for enterprise knowledge management or technical documentation.\n\nExperience with AI agents, tool calling, and agentic workflows.\n\nFamiliarity with knowledge graphs, OCR, document parsing, or multimodal AI.\n\nExperience deploying AI applications using modern MLOps practices.\n\nExperience evaluating and benchmarking LLM performance.\n\nWhat We Offer\n\nCompetitive compensation.\n\nFlexible part-time schedule.\n\nRemote work within the United States.\n\nFlexible vacation policy.\n\nOpportunity to build cutting-edge AI products with a small, experienced, and highly technical team tackling challenging real-world problems.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "LLMs",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "RAG",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "semantic search",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "AI agents",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "document ingestion pipelines",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "knowledge extraction",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "retrieval optimization",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "prompt engineering",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "evaluation frameworks",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "NLP",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "machine learning",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "modern deep learning techniques",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "embeddings",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "vector databases",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "APIs",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "AI application frameworks",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "PyTorch",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "TensorFlow",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Python",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Claude Code",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Cursor",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "AI-assisted coding workflows",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "knowledge graphs",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "OCR",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "document parsing",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "multimodal AI",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "MLOps practices",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "AI agents, tool calling, and agentic workflows",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "evaluating and benchmarking LLM performance",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "enterprise knowledge management or technical documentation",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "defense, manufacturing, customer support",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "3+ years of experience building AI, machine learning, or NLP applications",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Bachelor’s degree in Computer Science or a related field, or equivalent practical experience",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to hold or obtain security clearance or pass defense-related background checks",
+     "confidence": 0.35,
+     "why": "The platform serves defense industry customers, which often requires handling controlled or sensitive information even for contractors."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with data security and compliance practices for handling sensitive technical/operational documents",
+     "confidence": 0.5,
+     "why": "Company describes itself as a 'secure' platform serving defense and manufacturing, implying need for careful handling of sensitive proprietary data."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work independently with minimal supervision and manage own priorities",
+     "confidence": 0.6,
+     "why": "Part-time remote role on a 'small, experienced team' implies limited oversight and need for self-direction."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort operating with high autonomy and ownership akin to a startup environment",
+     "confidence": 0.55,
+     "why": "Small team size and part-time flexible structure suggest a startup-like culture requiring broad ownership beyond narrow tasks."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Availability to overlap with US business hours for synchronous collaboration despite part-time status",
+     "confidence": 0.4,
+     "why": "Requirement to be 'US-Based' and collaborate closely with product/engineering teams implies some real-time overlap despite remote/part-time flexibility."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or working with less experienced engineers on AI best practices",
+     "confidence": 0.3,
+     "why": "3+ years experience combined with working 'alongside experienced engineers' on a small team could imply informal knowledge-sharing responsibilities."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with using AI coding assistants as part of daily development workflow (not just building AI products)",
+     "confidence": 0.7,
+     "why": "Explicit mention of Claude Code and Cursor implies the candidate is expected to already be comfortable using these tools productively, not just aware of them."
+    }
+   ]
+  }
+ ]
+}

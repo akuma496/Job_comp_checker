@@ -1,0 +1,1386 @@
+{
+ "company": "AIFund",
+ "ats_type": "lever",
+ "board_token": "AIFund",
+ "jobs": [
+  {
+   "external_id": "01654e18-7b7f-4f0d-84b4-9e090fbc73be",
+   "title": "Customer-facing Applied AI Engineer",
+   "location": "Mountain View, CA",
+   "remote": false,
+   "department": "GTM",
+   "seniority": "Full time",
+   "url": "https://jobs.lever.co/AIFund/01654e18-7b7f-4f0d-84b4-9e090fbc73be",
+   "collected": "2026-07-06",
+   "description": "About LandingAI\n\nLandingAI is building the infrastructure to make the world’s documents computable. We are an AI-native company transforming PDFs, PowerPoints, JPGs and other unstructured or semi-structured documents and images into structured data that software can understand and act on. Our focus is on the hardest document understanding problems with complex layouts, tables, images, handwriting, charts, photographs and mixed modalities.\nFounded by Andrew Ng, LandingAI has brought together some of the strongest AI Engineers and Machine Learning Engineers in the industry, with deep expertise in visual AI, agentic systems, foundation models, and production ML infrastructure. We build from the ground up where it matters, move fast with the latest AI coding tools and agentic developer workflows, and invest in the compute and technical environment needed to do exceptional work.\n\nOur work is grounded in three core strengths:\nAgentic systems built for production. We have been early builders of agentic AI systems and have applied that work in the real world through Agentic Document Extraction (ADE), our platform for parsing, understanding, and extracting information from complex documents with traceability, control, and production-grade reliability.\nA data-centric mindset. We bring a rigorous, practical approach to model quality, edge cases, evaluation, and real customer data, because solving document understanding in production requires far more than strong benchmark performance.\nA vision-first approach to foundation models. We build from the ground up where it matters, including specialized document models and agentic systems, because solving real document understanding problems requires more than stitching together generic components.\nSince launching Agentic Document Extraction in early 2025, LandingAI has grown quickly by bringing a modern, AI-native approach to a legacy intelligent document processing market ready for disruption.\n\nThis is a place for builders. If you want to work on real technical depth, move quickly, take ownership, and help define the future of document intelligence, LandingAI is the place to do it.\n\nAbout the Role\nWe are looking for a passionate Applied AI Engineer with strong expertise in document processing, LLMs, NLP, and multimodal AI. This role sits at the intersection of engineering, product, customer success, and sales, contributing both to technical innovation and to strategic, customer-facing engagements.\nYou'll join a team that blends cutting-edge AI research with the grit and speed of a fast-moving startup. As an Applied AI Engineer , you will design and implement state-of-the-art document AI solutions, lead pre-sales technical efforts, and ensure successful deployments that drive measurable business outcomes for customers. You’ll work cross-functionally with product, engineering, GTM, and partners to help shape the future of the Agentic Document Extraction platform.\n\nKey Responsibilities\nTake ownership of LandingAI's pre-sales technical engagements and help develop technical champions at prospects, customers, and partners.\n\nEngage directly with customers to understand their business challenges and technical needs; designing custom demos and POCs leveraging Agentic Document Extraction.\n\nLead client presentations , whiteboard sessions, and technical workshops, clearly communicating the value, differentiators, and capabilities of Agentic Document Extraction compared to hyperscaler tools or competitors.\n\nLead the design, development, and deployment of document AI and multimodal pipelines (OCR, LLM-based reasoning, extraction validation, workflow integration).\n\nDeploy models and connectors across Snowflake, AWS, and enterprise VPCs , using containerization (Docker/Kubernetes) and APIs to ensure scalability and security.\n\nCollaborate with sales to articulate technical and business value, supporting executive briefings, proposals, and ROI analyses.\n\nProvide structured customer feedback to Product and Engineering, shaping the Product roadmap.\n\nPartner with ISVs, OEMs, and SIs to extend ADE into verticalized solutions (e.g., invoice reconciliation, legal contract parsing, financial reporting).\n\nStay current on the latest in LLMs, agentic AI, and document processing frameworks .\n\nContribute to white papers, case studies, and technical blogs showcasing art-of-the-possible workflows and customer success stories.\n\nMentor teammates and foster a culture of excellence in agentic workflows and document AI best practices.\n\nWhat You’ll Need to Succeed:\nBe based in the San Francisco Bay Area — and able to work in a hybrid/in-office environment in Mountain View.\n\nBachelor's or Master's degree in Computer Science, Engineering, or quantitative field, with a strong focus on ML/AI (LLMs, NLP, multimodal AI).\n\n5+ years of experience designing AI/ML solutions, with a proven track record in document processing, NLP, or LLM-driven workflows in a pre-sales or customer-facing role.\n\n2+ years of experience with cloud data platforms, preferably Snowflake .\n\nStrong Python skills to guide coding agents and debug AI-written code.\n\nAbility to use Claude CLI to develop prototype pipelines for customers. Ability to use Claude CLI to build apps and tools to automate recurring internal work.\n\nHands-on experience with Cloud computing (AWS, GCP, Azure) and enterprise VPC deployments in these environments.\n\nDemonstrated understanding of enterprise sales (MEDDIC) and experience supporting sales teams in technical deal cycles.\n\nOutstanding communication skills ; able to explain complex AI workflows ( RAG, schema validation, grounding ) to both technical and business stakeholders.\n\nStrong problem-solving skills with a passion for applied AI and customer impact.\n\nSelf-directed and able to manage multiple projects in a dynamic environment.\n\nNice-to-Have\nPrior work with OCR, NLP, and multimodal AI for unstructured documents (PDFs, scanned images, photographed documents).\n\nDeep understanding of LLMs , RAG systems, schema-based extraction, and agentic AI frameworks .\n\nFamiliarity with document AI competitors (e.g., Reducto, LlamaParse, Instabase, Hyperscaler Doc AI, KVP extraction systems)\n\nProgramming languages other than Python primarily JavaScript or C#\n\nDeep understanding of ML algorithms and deep learning frameworks ( TensorFlow, PyTorch ), including computer vision techniques (image recognition, OCR, object detection, segmentation).\n\nBanking, Insurance, Healthcare or Legal industry experience.\n\nLandingAI Benefits\nStock Awards – We want you to share in our success with equity grants.\n\nComprehensive Healthcare – Medical, dental, and vision coverage for you and your dependents.*\n\nWellness Stipend – Support for your health and well-being, whether it’s fitness programs or self-care.*\n\nLifelong Learning – An education stipend to help you grow and keep learning.\n\nRetirement – We offer a 401k matching plan to help you plan for your future!\n\n*Benefits may vary based on your country of employment.",
+   "requirements": []
+  },
+  {
+   "external_id": "2058ebf8-8edf-4e07-97a9-41ace9899eb1",
+   "title": "Engineer in Residence - Generative AI",
+   "location": "Mountain View, CA",
+   "remote": false,
+   "department": "AI Fund",
+   "seniority": "Contract",
+   "url": "https://jobs.lever.co/AIFund/2058ebf8-8edf-4e07-97a9-41ace9899eb1",
+   "collected": "2026-07-06",
+   "description": "Who we are:\n\nAI is the new electricity: Just as electricity transformed numerous industries starting 100 years ago, AI is now poised to do the same. AI Fund is a venture studio founded by Dr. Andrew Ng in 2017. Our portfolio companies use AI technology to build applications across numerous industry sectors. The AI Fund team combines their experiences as AI pioneers, entrepreneurs, venture capitalists, investors, and operators. We are backed by a $390-million dollar fund from top-tier global corporations and VC firms. Our purpose is to build AI companies that move humanity forward\n\nWhat We’re Looking For:\n\nFor the Engineer in Residence role, we are seeking an AI Full-Stack Engineer with fluency in software development and proficient in rapid prototyping. You should possess intense curiosity and leverage modern Generative AI frameworks. The ideal candidate thrives in fast-paced environments where the goal is to quickly build and iterate on full-stack applications leveraging cutting-edge AI techniques, as well as guiding technical vision and defining architectural patterns.\n\nYou're passionate about staying ahead of the curve in AI constantly exploring new tools, frameworks, and best practices. You’ll collaborate closely with Andrew Ng to bring experimental ideas to life through functional prototypes.\n\nThis role puts you in the front row of where AI is heading, working with technologies that are helping shape the future. If you’re driven by ambition, innovation, and the thrill of building what’s next this is the role for you.\n\nWhat you will do:\nDrive rapid engineering efforts to build full-stack applications using GenAI tools, enabling deep exploration of product ideas, user experiences, and technical feasibility\nApply GenAI building blocks (prompt engineering, graphDBs, vectorDBs, agentic frameworks, evals, and guardrails) to real-world development\nMake key decisions around infrastructure and platform choices, balancing short-term prototyping needs with long-term scalability\nCollaborate cross-functionally with product, design, and AI experts to create, test, and iterate on new concepts\nUse AI-assisted coding tools (e.g., Cursor, Windsurf, GitHub Copilot, Claude Code) to enhance productivity and speed of iteration\nGather user feedback and iterate quickly based on insights to improve usability and effectiveness\nDeploy and manage applications on cloud infrastructure (e.g., AWS, GCP, Supabase)\nBuild and integrate APIs and third-party services\nParticipate in architecture discussions and technical planning\nIdentify and troubleshoot issues across the stack\nContribute to improving development processes, tools, and team practices\nStay current with industry trends and emerging technologies\n\nWhat you must bring:\nDemonstrated experience building applications that incorporate Generative AI\nProficiency with GenAI tools and frameworks: prompt engineering, Retrieval-Augmented Generation (RAG), vector databases (e.g., Pinecone, Weaviate), agentic platforms (e.g., LangGraph, CrewAI), LLM evals, and guardrails\nExperience with front-end technologies like JavaScript, HTML, CSS, and modern frameworks\nStrong back-end skills, particularly with Python\nFamiliarity with SQL and NoSQL databases (PostgreSQL, MongoDB, etc.)\nHands-on experience using AI-assisted coding tools (e.g., Cursor, Claude Code) and understanding of best practices for effective use\nProven track record of architecting, implementing, and deploying scalable and maintainable AI-powered systems\nExpertise in designing end-to-end system architectures involving front-end, back-end, APIs, and AI/ML components\nDeep curiosity and a fast-learning mindset especially around emerging trends in AI\nAbility to write scrappy, disposable code for fast prototyping, and clean code for scalable products\nStrong communication skills and ability to work collaboratively across disciplines\n\nNice to have:\nExperience gathering user feedback directly and iterating based on insights\nExposure to rapid prototyping methodologies and shipping MVPs\nInterest or experience in product design and product thinking\nContributions to open-source GenAI projects or tools\nFamiliarity with serverless architectures or edge computing\nPrior experience as a technical lead or architect on teams delivering AI-driven products\nKnowledge of advanced architecture patterns (microservices, event-driven architectures, datastore design)\nExperience with large-scale system design and high-performance cloud infrastructures\nFamiliarity with governance, compliance, and security aspects in AI application architecture",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Full-Stack Engineer with fluency in software development",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "proficient in rapid prototyping",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "leverage modern Generative AI frameworks",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "guiding technical vision and defining architectural patterns",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "prompt engineering",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "graphDBs",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "vectorDBs",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "agentic frameworks",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "evals",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "guardrails",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Make key decisions around infrastructure and platform choices",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Cursor",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Windsurf",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "GitHub Copilot",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Claude Code",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "AWS",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "GCP",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Supabase",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Build and integrate APIs and third-party services",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Participate in architecture discussions and technical planning",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Demonstrated experience building applications that incorporate Generative AI",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Retrieval-Augmented Generation (RAG)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Pinecone",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Weaviate",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LangGraph",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "CrewAI",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "LLM evals",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "JavaScript",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "HTML",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "CSS",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "modern frameworks",
+     "confidence": 0.8,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Python",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "SQL and NoSQL databases",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "PostgreSQL",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "MongoDB",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Proven track record of architecting, implementing, and deploying scalable and maintainable AI-powered systems",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Expertise in designing end-to-end system architectures",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Ability to write scrappy, disposable code for fast prototyping, and clean code for scalable products",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong communication skills and ability to work collaboratively across disciplines",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience gathering user feedback directly and iterating based on insights",
+     "confidence": 0.8,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Exposure to rapid prototyping methodologies and shipping MVPs",
+     "confidence": 0.8,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Interest or experience in product design and product thinking",
+     "confidence": 0.8,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Contributions to open-source GenAI projects or tools",
+     "confidence": 0.75,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Familiarity with serverless architectures or edge computing",
+     "confidence": 0.8,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Prior experience as a technical lead or architect on teams delivering AI-driven products",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Knowledge of advanced architecture patterns (microservices, event-driven architectures, datastore design)",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Experience with large-scale system design and high-performance cloud infrastructures",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Familiarity with governance, compliance, and security aspects in AI application architecture",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfortable working directly with and reporting to a high-profile founder/executive with minimal oversight or established process",
+     "confidence": 0.75,
+     "why": "Role explicitly collaborates closely with Andrew Ng at a small venture studio, implying direct executive interaction and autonomy typical of early-stage/contract engineering roles."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work independently as a contractor without extensive onboarding or long-term team support structures",
+     "confidence": 0.6,
+     "why": "Contract seniority level combined with venture studio context implies self-directed work with limited institutional support."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Willingness to work across multiple portfolio companies or shifting projects rather than a single stable product",
+     "confidence": 0.55,
+     "why": "AI Fund is a venture studio managing multiple portfolio companies, implying the role may span varied projects rather than one fixed product."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Startup/venture studio pace tolerance including ambiguous requirements and rapidly shifting priorities",
+     "confidence": 0.65,
+     "why": "Venture studio context and 'fast-paced environments' phrasing imply comfort with ambiguity typical of early-stage company incubation."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to mentor or influence engineering practices despite being an individual contractor",
+     "confidence": 0.5,
+     "why": "Responsibilities include 'guiding technical vision' and 'defining architectural patterns,' implying informal leadership expected even in a contract role."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Located in or willing to work on-site/hybrid in Mountain View, CA",
+     "confidence": 0.6,
+     "why": "Specific Mountain View location listed suggests in-person collaboration expectation, especially given close work with Andrew Ng."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with investor/startup ecosystem norms (e.g., building for pitch-ready prototypes, fundraising demos)",
+     "confidence": 0.5,
+     "why": "AI Fund's venture capital and portfolio company structure implies prototypes may be built to support fundraising or investor demonstrations."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Discretion and confidentiality when handling unreleased or experimental product ideas across portfolio companies",
+     "confidence": 0.45,
+     "why": "Venture studio incubating multiple confidential startup ideas implies need for discretion, though not explicitly stated."
+    }
+   ]
+  },
+  {
+   "external_id": "273af06c-9114-4b9c-83c9-a3627f4b875f",
+   "title": "AI Engineer",
+   "location": "Mountain View, CA",
+   "remote": false,
+   "department": "Learning Experience Lab",
+   "seniority": "Full time",
+   "url": "https://jobs.lever.co/AIFund/273af06c-9114-4b9c-83c9-a3627f4b875f",
+   "collected": "2026-07-06",
+   "description": "AI is the new electricity. Millions of AI engineers are needed to transform industries with AI, particularly in the realm of generative AI, and we’re building an education platform to train them. With a mission to empower everyone to build with AI, DeepLearning.AI is an education technology company that is empowering the global workforce to build an AI-powered future. We’re a small tech company with serious credentials, exciting challenges, and wonderful teammates.\nDeepLearning.AI is looking for an AI Engineer to work within our newly formed Learning Experience Lab. In this role, you will leverage your expertise in software and machine learning to help us build the future of education. A passion for education is a plus in this role. Your technical skills in software development and the AI space, and your ability to communicate and work well with a team will all be critical for this role. We are headquartered in Mountain View, California and this is an in-person in-office role.\nThis position is open to candidates based in the United States. For U.S.-based candidates, you must either already possess or be eligible to obtain authorization to work in the U.S.\nHere’s what you’ll do:\nDevelop new AI products and features to be incorporated into platform learning experiences and content creation workflows.\nWork with a small team to quickly iterate and ship new products and features.\nDrive rapid engineering efforts to build full-stack applications using GenAI tools, enabling deep exploration of product ideas, user experiences, and technical feasibility\nApply GenAI building blocks (prompt engineering, RAG, finetuning, agentic frameworks, evals, and guardrails) to real-world development.\nLearn quickly and proactively when it comes to new technologies in the AI space as well as technologies that are new to you.\nBe organized in your work, regularly communicate the status of your projects, and ask for help or feedback proactively.\nHere are the skills you should have:\nTechnical background in software development, scalable application deployment on cloud services, and the ability to independently develop new software components and integrate them into larger projects.\nThe ability to use AI coding tools (e.g., Claude Code, Codex, Gemini CLI) both for the purposes of writing scrappy, disposable code to get from idea to working prototype in hours or days, as well as to refine your prototype into a clean, robust codebase for scalable products.\nProficiency with GenAI tools and frameworks: prompt engineering, RAG, finetuning, agentic workflows, evals, guardrails. Experience with front-end technologies like JavaScript, HTML, CSS, and modern frameworks like React, Typescript, and Tailwind. Strong back-end skills, particularly with Python. Database skills for relational, noSQL, graph, and vector databases.\nTechnical familiarity with machine learning and AI, particularly using LLM APIs and frameworks for things like tool calling, agentic workflows, RAG, finetuning, and using popular frameworks / APIs for these things. While you may not be an expert in all these areas, you should be able to demonstrate deep technical understanding of at least a couple of these things and conceptual understanding of the rest.\nStrong early career experience in software development and AI / LLM projects. This could come from some combination of formal study, internships, previous work experience, and side projects.\nExcellent communicator and team player with strong English language skills if not a native speaker yourself.\nBonus if you have:\nBackground or expertise in education and / or development of educational technology.\nExperience in product management, user testing, and rapid iteration.\nWhat you get working with us:\nBeing part of a world-class team of education and AI experts trying to change the world.\nWork across cultural and geographical lines alongside our offices in different parts of the world.\nThe opportunity to be exceptionally creative with your high-impact ideas.\nOur defining values:\nWe care deeply about our learners: We let our learner's needs guide our actions and decisions and put our mission ahead of ourselves.\nWe are great at what we do: We strive for excellence in all dimensions, especially in the quality of the content we create and people we hire.\nWe default to action: We are comfortable acting with limited information and taking ownership of our decisions.\nWe ask why: We ask the hard questions, and are open to being in the wrong. We advocate for the best ideas, not our ideas.\nWe are honest and authentic: We are transparent as an organization, over-communicate to build trust and share our failures just as we do our successes.\nWe do this together: We help each other grow and succeed and have fun at work, even in a remote environment.\nAt DeepLearning.AI, we are committed to providing an environment of mutual respect where equal employment opportunities are available to all applicants without regard to race, color, religion, sex, pregnancy (including childbirth, lactation, and related medical conditions), national origin, age, physical and mental disability, marital status, sexual orientation, gender identity, gender expression, genetic information (including characteristics and testing), military and veteran status, and any other characteristic protected by applicable law. DeepLearning.AI believes that diversity and inclusion among our employees are critical to our success as a company. We seek to recruit, develop, and retain the most talented people from a diverse candidate pool. Selection for employment is decided based on qualifications, merit, and business needs.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "software development",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "scalable application deployment on cloud services",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "independently develop new software components and integrate them into larger projects",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "prompt engineering",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "RAG",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "finetuning",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "agentic frameworks",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "agentic workflows",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "evals",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "guardrails",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "tool calling",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "front-end technologies like JavaScript, HTML, CSS",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong back-end skills, particularly with Python",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Database skills for relational, noSQL, graph, and vector databases",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "machine learning and AI",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "LLM APIs and frameworks",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Claude Code",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Codex",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Gemini CLI",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "React",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Typescript",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Tailwind",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Strong early career experience in software development and AI / LLM projects",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Excellent communicator and team player",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "strong English language skills",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Background or expertise in education and / or development of educational technology",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience in product management, user testing, and rapid iteration",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work in-office daily with limited remote flexibility, adapting to a fast-paced small team culture",
+     "confidence": 0.6,
+     "why": "Explicit 'in-person in-office role' plus 'small tech company' and 'small team' context implies daily physical presence and adaptability to a startup-like pace, beyond just the stated location requirement."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work with minimal process/structure and self-manage priorities without heavy oversight",
+     "confidence": 0.65,
+     "why": "Company values 'default to action' and 'comfortable acting with limited information' combined with a small newly formed team implies employees must be self-directed rather than relying on established processes."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with CI/CD and version control workflows (e.g., Git) for collaborative full-stack development",
+     "confidence": 0.6,
+     "why": "Role requires building full-stack applications and integrating components into larger projects with a team, which in practice necessitates standard software engineering tooling like Git even though not explicitly mentioned."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with cloud provider consoles/services such as AWS, GCP, or Azure",
+     "confidence": 0.55,
+     "why": "Posting mentions 'scalable application deployment on cloud services' without naming a specific provider, implying hands-on familiarity with at least one major cloud platform."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Understanding of basic instructional design or adult learning principles",
+     "confidence": 0.4,
+     "why": "Department is 'Learning Experience Lab' at an education technology company, implying some baseline familiarity with how educational content and experiences are structured, even though only 'passion for education' is explicitly mentioned as a plus."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort working across time zones with international colleagues",
+     "confidence": 0.5,
+     "why": "The posting states the company has offices in different parts of the world and values cross-cultural collaboration, implying the role requires coordinating with globally distributed teammates despite being an in-office US role."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Bachelor's degree in Computer Science, Engineering, or related technical field (or equivalent practical experience)",
+     "confidence": 0.45,
+     "why": "The requirement for 'strong early career experience' via 'formal study, internships... or side projects' implies a typical technical degree is a common baseline expectation for entry-level engineering hires, though not explicitly required."
+    }
+   ]
+  },
+  {
+   "external_id": "33bd1d6c-5091-42f8-99c0-6e97292782be",
+   "title": "AI Engineer",
+   "location": "Mountain View, CA",
+   "remote": false,
+   "department": "AI Fund",
+   "seniority": "Full time",
+   "url": "https://jobs.lever.co/AIFund/33bd1d6c-5091-42f8-99c0-6e97292782be",
+   "collected": "2026-07-06",
+   "description": "Who We Are\nAI is the new electricity: Just as electricity transformed numerous industries starting 100 years ago, AI is now poised to do the same.\nAI Fund is a venture studio founded by Dr. Andrew Ng in 2017. Our portfolio companies use AI technology to build applications across numerous industry sectors. The AI Fund team combines their experiences as AI pioneers, entrepreneurs, venture capitalists, investors, and operators. We are backed by a $390-million dollar fund from top-tier global corporations and VC firms.\nOur purpose is to build AI companies that move humanity forward\nWhat We're Looking For\nWe are seeking an AI engineer with architecture judgment, product instincts, and fluency across the modern AI application stack.\nYou should be able to decompose AI products into composable building blocks: model selection, prompting, tool use, retrieval, structured outputs, memory and state, workflow orchestration, planning, reflection, evaluation, observability, and safety controls. You should understand the reason each component belongs in a system, the tradeoffs it introduces, and the evidence needed to know whether it is working.\nYou start with the simplest design that can answer the open question about an idea, and tighten the architecture only as evidence justifies it.\nYou follow where AI is heading and ground engineering decisions in product goals, user behavior, the data available for the problem, system constraints, and measured performance. You will collaborate closely with product thinkers, designers, AI experts, and engineers to validate or falsify venture ideas through functional prototypes.\n\nWhat You Will Do:\nBuild full-stack AI prototypes that pressure-test venture ideas before founder or entrepreneur-in-residence handoff.\nDesign AI systems from composable building blocks and make the tradeoffs visible to product and engineering partners.\nChoose retrieval and context strategies that fit the data and task, from structured queries and hybrid search to reranking, graph traversal, and long-context or human-curated context.\nBuild agentic and workflow-based systems with clear control flow, bounded autonomy, useful tool interfaces, state management, recovery paths, and human review where appropriate.\nMake architecture and platform choices that fit the stage of an idea, keeping prototypes cheap to change while leaving a credible path to production if the idea validates.\nBuild and integrate APIs, databases, third-party services, internal tools, and cloud infrastructure.\nDefine evaluation loops for AI behavior, including task success, retrieval quality, factuality, tool-call correctness, grounding, safety, latency, cost, and user-perceived quality.\nUse error analysis to decide whether to improve prompts, data, retrieval, tools, orchestration, model choice, UX, or product scope.\nCollaborate cross-functionally with product, design, and AI experts to create, test, and iterate on new concepts using direct user feedback.\nPresent build results to potential entrepreneurs-in-residence and founders: what worked, what failed, what they need to know to decide next steps.\nDirect frontier coding agents to turn clear product and technical intent into working software, while owning the architecture, review, debugging, and quality bar.\nIdentify and troubleshoot issues across the full stack, including frontend, backend, AI orchestration, data pipelines, deployment, and production behavior.\nContribute to better development processes, reusable engineering practices, and shared technical judgment across the team.\n\nWhat You Must Bring:\n3+ years of software engineering experience, including end-to-end ownership of at least one production AI application architecture spanning UI, backend, data, models, tools, and evaluation.\nDemonstrated experience building applications that use large language models, multimodal models, or other modern AI capabilities in product workflows.\nStrong technical fluency across frontend, backend, APIs, databases, and cloud deployment, with enough depth to review, debug, and steer implementation.\nExpert ability to work with frontier coding agents, including writing precise specs, decomposing work, inspecting generated code, catching architectural mistakes, and deciding when to intervene directly.\nAbility to justify retrieval choices against corpus structure, freshness, permissions, latency, precision, recall, and cost.\nExperience with SQL and NoSQL data systems, including the ability to model data for application use, retrieval, analytics, and operational reliability.\nStrong communication skills and the ability to work collaboratively across disciplines.\nHabit of reading papers, model cards, technical postmortems, and production writeups, then folding useful lessons into the next build.\n\nNice To Have:\nExperience shipping MVPs, prototypes, or early-stage products under ambiguity.\nExperience as a technical lead, architect, founding engineer, or senior builder on AI-driven products.\nContributions to open-source AI, developer tools, evals, retrieval, agents, or applied ML infrastructure.\nInterest or experience in product design, product strategy, or company creation.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "3+ years of software engineering experience",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "end-to-end ownership of at least one production AI application architecture",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "building applications that use large language models, multimodal models, or other modern AI capabilities",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong technical fluency across frontend, backend, APIs, databases, and cloud deployment",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Expert ability to work with frontier coding agents",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "writing precise specs, decomposing work, inspecting generated code",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "catching architectural mistakes",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "justify retrieval choices against corpus structure, freshness, permissions, latency, precision, recall, and cost",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Experience with SQL and NoSQL data systems",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "model data for application use, retrieval, analytics, and operational reliability",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong communication skills",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "ability to work collaboratively across disciplines",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "reading papers, model cards, technical postmortems, and production writeups",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "model selection, prompting, tool use, retrieval, structured outputs, memory and state, workflow orchestration, planning, reflection, evaluation, observability, and safety controls",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Build full-stack AI prototypes",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Design AI systems from composable building blocks",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "structured queries and hybrid search to reranking, graph traversal, and long-context or human-curated context",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Build agentic and workflow-based systems",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Build and integrate APIs, databases, third-party services, internal tools, and cloud infrastructure",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Define evaluation loops for AI behavior, including task success, retrieval quality, factuality, tool-call correctness, grounding, safety, latency, cost, and user-perceived quality",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Use error analysis to decide whether to improve prompts, data, retrieval, tools, orchestration, model choice, UX, or product scope",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Direct frontier coding agents to turn clear product and technical intent into working software",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Identify and troubleshoot issues across the full stack, including frontend, backend, AI orchestration, data pipelines, deployment, and production behavior",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Experience shipping MVPs, prototypes, or early-stage products under ambiguity",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Experience as a technical lead, architect, founding engineer, or senior builder on AI-driven products",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Contributions to open-source AI, developer tools, evals, retrieval, agents, or applied ML infrastructure",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Interest or experience in product design, product strategy, or company creation",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Comfortable working in a fast-paced startup/venture studio environment with high ambiguity and rapidly shifting priorities",
+     "confidence": 0.75,
+     "why": "Company is a venture studio building multiple portfolio companies, implying constant context-switching and startup pace not explicitly stated"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work independently with minimal process or established engineering scaffolding",
+     "confidence": 0.6,
+     "why": "Small venture studio team building prototypes from scratch implies lean processes and self-direction"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Willingness to work on-site or hybrid in Mountain View, CA and collaborate in-person with founders/EIRs",
+     "confidence": 0.55,
+     "why": "Specific physical location listed (Mountain View, CA) suggests an in-person or hybrid work expectation typical of Bay Area venture studios"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with startup fundraising/venture pitch dynamics to communicate technical results to non-technical founders and investors",
+     "confidence": 0.55,
+     "why": "Role requires presenting build results to potential entrepreneurs-in-residence and founders, implying business/investor communication skills beyond pure engineering"
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with cloud platforms such as AWS, GCP, or Azure for deployment",
+     "confidence": 0.6,
+     "why": "Posting mentions 'cloud infrastructure' and 'cloud deployment' generically, implying familiarity with a major cloud provider though none is named"
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with vector databases and embedding-based retrieval systems",
+     "confidence": 0.65,
+     "why": "Mentions of hybrid search, reranking, and retrieval strategies imply hands-on use of vector DB tooling (e.g., Pinecone, Weaviate) though not explicitly named"
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with LLM orchestration frameworks (e.g., LangChain, LlamaIndex, or similar agent frameworks)",
+     "confidence": 0.6,
+     "why": "Building 'agentic and workflow-based systems' strongly implies familiarity with popular orchestration tooling even though none is named explicitly"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to mentor or influence engineering practices across a small team despite being an individual contributor",
+     "confidence": 0.5,
+     "why": "Statement to 'contribute to better development processes... across the team' implies informal leadership expectations despite non-management title"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort with a high degree of role ambiguity spanning founder-like responsibilities (product, engineering, and strategy)",
+     "confidence": 0.55,
+     "why": "Venture studio context and 'nice to have: interest in company creation' imply broader founder-style ownership expected beyond typical engineering roles"
+    }
+   ]
+  },
+  {
+   "external_id": "3606216b-19c1-4a8d-8602-f830f5e75997",
+   "title": "Founding Engineer (AI-Native)",
+   "location": "San Francisco, California",
+   "remote": false,
+   "department": "AI Fund",
+   "seniority": "Full time",
+   "url": "https://jobs.lever.co/AIFund/3606216b-19c1-4a8d-8602-f830f5e75997",
+   "collected": "2026-07-06",
+   "description": "Who we are\nVidably is building the evidence layer for commerce: verified buyer video, structured with AI, and tied to outcomes. UGC video contains more product truth than specs, studio media, or text reviews because it shows fit, feel, use-case, and tradeoffs in real contexts. It is how people actually decide what to buy.\n\nToday, the most impactful buyer video lives on platforms like TikTok and Reels, disconnected from product pages, outcomes, and brand control. Vidably brings that content onto owned commerce surfaces, uses AI to turn it into structured, SKU-level evidence, and measures what actually drives conversion. We share incremental value with creators, which unlocks far more high-quality buyer video and a system that learns what matters for each product.\n\nThis is the missing input for shopping agents. The same signals humans use to buy confidently are the signals an agent needs to recommend, compare, and explain products with real evidence, not guesswork.\n\nVidably is backed and supported by AI Fund. Founded by Andrew Ng, AI Fund is backed by over $370 million. As a venture studio, AI Fund works alongside entrepreneurs, venture funds, and corporate partners to build new companies rapidly and increase their odds of success.\n\nAbout the role\nThis is a hands-on, jump-into-anything role on a small, talented team. You'll help build the AI-powered evidence layer for commerce, making Vidably self-serve and reliable across real Shopify storefronts. Candidates must currently be based in the Bay Area. Relocation will not be an option for this role.\n\nResponsibilities for the Role Include:\nBuild and ship across the full stack: Shopify app, storefront widget, AI extraction pipeline, internal tooling Harden a live Shopify app and storefront integration across OS 2.0 and legacy theme realities with safe rollouts and easy rollback Extend the mobile web creator upload flow with Mux: QR → prompt → record/upload → consent → submit Turn raw buyer video into structured product evidence at scale: AI extraction, review/approve/publish, and self-serve tooling\n\nWhat Success Looks Like:\nOnboarding new customers becomes boring and repeatable Founder minutes per merchant drops materially because workflows are productized We can scale customers without bespoke engineering per store\n\nRequired Qualifications Include:\nYou've shipped to production across the stack and you close loops fast — you design, build, debug, and operate Strong fundamentals: performance, reliability, security, and product/UX judgment (especially on conversion-sensitive surfaces) AI-native builder: you ship production code with agentic tools (Cursor, Claude Code, Codex CLI, similar). You use AI for speed, keep quality high with tests/CI/observability, and can debug when AI output is wrong Thrive in ambiguity and a very small-team environment. You're excited to learn new tools and domains fast, and you jump into whatever needs doing\n\nNice to Have Skills Include:\nShopify apps/theme integration experience, or embedded widget/SDK experience in hostile third-party environments Video pipeline familiarity (Mux or similar) Experimentation/analytics rigor: clean event design, integrity checks, debugging",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Build and ship across the full stack: Shopify app, storefront widget, AI extraction pipeline, internal tooling",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Harden a live Shopify app and storefront integration across OS 2.0 and legacy theme realities with safe rollouts and easy rollback",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Extend the mobile web creator upload flow with Mux",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "AI extraction, review/approve/publish, and self-serve tooling",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Shopify app",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Mux",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Cursor",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Claude Code",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Codex CLI",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "You've shipped to production across the stack and you close loops fast — you design, build, debug, and operate",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong fundamentals: performance, reliability, security, and product/UX judgment",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "product/UX judgment (especially on conversion-sensitive surfaces)",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "AI-native builder: you ship production code with agentic tools",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "keep quality high with tests/CI/observability",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "can debug when AI output is wrong",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Thrive in ambiguity and a very small-team environment",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "jump into whatever needs doing",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Shopify apps/theme integration experience",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "embedded widget/SDK experience in hostile third-party environments",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Video pipeline familiarity (Mux or similar)",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experimentation/analytics rigor: clean event design, integrity checks, debugging",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Candidates must currently be based in the Bay Area",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfortable with equity-heavy, below-market cash compensation typical of early-stage venture studio startups",
+     "confidence": 0.6,
+     "why": "'Founding Engineer' title plus venture studio backing (AI Fund) implies startup-stage compensation structure"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work long, irregular hours including nights/weekends to support live production incidents on a tiny team",
+     "confidence": 0.65,
+     "why": "Small talented team hardening a live Shopify app implies founding engineer will be de facto on-call with no dedicated ops staff"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to work in-person/on-site in San Francisco with the founding team",
+     "confidence": 0.5,
+     "why": "Location listed as San Francisco with explicit no-relocation and Bay-Area-only requirement implies in-office/co-located expectation typical of early venture-studio startups"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience owning end-to-end product decisions without dedicated PM or design support",
+     "confidence": 0.7,
+     "why": "Small team, 'jump into anything' responsibilities, and founder-minutes-per-merchant success metric imply engineer must act as de facto PM/designer"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with e-commerce/retail merchant operations and conversion optimization practices",
+     "confidence": 0.55,
+     "why": "Focus on Shopify storefronts and conversion-sensitive surfaces implies need to understand merchant business context beyond pure engineering"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to navigate ambiguity around company/product-market fit typical of pre-seed/seed-stage startups",
+     "confidence": 0.6,
+     "why": "Venture studio-backed, newly founded company (Vidably) with 'small talented team' implies very early stage with evolving product direction"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Basic understanding of data privacy/consent handling for user-generated video content",
+     "confidence": 0.55,
+     "why": "Mention of consent step in creator upload flow implies familiarity with content/privacy compliance even though not explicitly required as a qualification"
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience setting up CI/CD pipelines and observability tooling independently",
+     "confidence": 0.5,
+     "why": "Mention of 'tests/CI/observability' as a way to keep AI-generated code quality high implies hands-on ownership of these systems without a dedicated DevOps team"
+    }
+   ]
+  },
+  {
+   "external_id": "d2133572-7c98-4124-a4a3-43aff18383cb",
+   "title": "AI Engineer-Founding Team Member",
+   "location": "Southern California",
+   "remote": false,
+   "department": "ResolveGrid.ai",
+   "seniority": "Full time",
+   "url": "https://jobs.lever.co/AIFund/d2133572-7c98-4124-a4a3-43aff18383cb",
+   "collected": "2026-07-06",
+   "description": "ResolveGrid.ai is redefining how industrial companies manage complex field engineering operations. Our founders combine deep industry expertise with Silicon Valley experience. ResolveGrid.ai is backed by Andrew Ng’s AI Fund and other notable investors. ResolveGrid.ai leverages cutting-edge AI to bring unprecedented efficiency, intelligence, and adaptability to industrial workflows.\n\nResolvegrid is already trusted by over 20 enterprise customers. This is a rare chance to shape the technical DNA and product foundation of a platform that will transform how industries scale. You will work directly with our CEO and founding team to build next-generation AI systems for the industrial sector. This is a hybrid role that will be based in Southern California.\n\nResponsibilities for the Role Include:\nDefine and lead the company’s AI roadmap, from foundational research to applied innovation.\nDesign and implement scalable AI/ML infrastructure, including data pipelines, model training frameworks, and evaluation systems.\nIntegrate LLMs, multimodal models, RAG systems, and diffusion models into practical enterprise workflows.\nPartner with engineering and product teams to transform research into production-grade AI features.\nLead the development of internal tools and APIs that accelerate AI experimentation and deployment.\nChampion AI safety, ethics, and responsible model use within the company.\nCollaborate with customers to understand their domain challenges and translate them into AI-driven solutions.\nStay at the frontier of AI research—evaluating new architectures, foundation models, and trends in GenAI and MLOps.\nRepresent ResolveGrid.ai externally at conferences, in publications, and with strategic partners.\n\nRequirements for the Role Include:\nAdvanced degree (MS or PhD) in Computer Science, Artificial Intelligence, or related field.\n8+ years of hands-on experience in AI/ML research, development, and deployment.\nDeep expertise in LLMs, multimodal systems, retrieval-augmented generation (RAG), and AI agents.\nExperience leading technical teams and mentoring top-tier engineering and research talent.\nProven track record of building AI systems from concept to production in fast-paced environments.\nStrong command of MLOps and LLMOps, including CI/CD pipelines, monitoring, evaluation, and lifecycle management.\nEntrepreneurial mindset: thrives in early-stage startups and can balance vision with practical execution.\nExcellent communication skills with the ability to translate complex AI concepts to diverse audiences, from technical teams to executives and investors.\n\nNice to Haves for the Role Include:\nExperience in industrial automation, robotics, or enterprise SaaS.\nContributions to open-source AI projects or published research.\nFamiliarity with vector databases, multimodal embeddings, and orchestration frameworks (e.g., LangChain, LlamaIndex, Ray, or Hugging Face).\nExperience with AI compliance, safety, or model governance frameworks.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Advanced degree (MS or PhD) in Computer Science, Artificial Intelligence, or related field",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "8+ years of hands-on experience in AI/ML research, development, and deployment",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Deep expertise in LLMs, multimodal systems, retrieval-augmented generation (RAG), and AI agents",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Experience leading technical teams and mentoring top-tier engineering and research talent",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Proven track record of building AI systems from concept to production in fast-paced environments",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong command of MLOps and LLMOps, including CI/CD pipelines, monitoring, evaluation, and lifecycle management",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Entrepreneurial mindset: thrives in early-stage startups",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Excellent communication skills with the ability to translate complex AI concepts to diverse audiences",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Design and implement scalable AI/ML infrastructure",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "data pipelines, model training frameworks, and evaluation systems",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Integrate LLMs, multimodal models, RAG systems, and diffusion models",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Lead the development of internal tools and APIs",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Champion AI safety, ethics, and responsible model use",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Stay at the frontier of AI research—evaluating new architectures, foundation models, and trends in GenAI and MLOps",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Experience in industrial automation, robotics, or enterprise SaaS",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Contributions to open-source AI projects or published research",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Familiarity with vector databases, multimodal embeddings, and orchestration frameworks (e.g., LangChain, LlamaIndex, Ray, or Hugging Face)",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LangChain",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LlamaIndex",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Ray",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Hugging Face",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Experience with AI compliance, safety, or model governance frameworks",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfortable with significant equity-based compensation and startup financial risk",
+     "confidence": 0.75,
+     "why": "Founding Team Member title at an early-stage, investor-backed startup implies compensation structure heavily weighted toward equity rather than cash."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work outside standard hours and be highly available, including evenings/weekends as needed",
+     "confidence": 0.6,
+     "why": "Founding team role at a small startup with direct CEO collaboration implies startup-intensity work hours not explicitly stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to work in a hybrid setting requiring regular in-person presence in Southern California",
+     "confidence": 0.55,
+     "why": "Location listed as Southern California with 'hybrid role' implies candidate must already reside in or relocate to that region."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience wearing multiple hats beyond core AI engineering (e.g., recruiting, infra ops, customer support) typical of tiny founding teams",
+     "confidence": 0.6,
+     "why": "Being a 'Founding Team Member' at a company with only ~20 enterprise customers and a small founding team implies broad, non-specialized responsibilities beyond the listed job duties."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Cloud infrastructure experience (e.g., AWS/GCP/Azure) for deploying scalable ML systems",
+     "confidence": 0.7,
+     "why": "Building 'scalable AI/ML infrastructure' and production-grade deployment implies familiarity with a major cloud provider's ML tooling, though none is named explicitly."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Familiarity with fundraising narratives and ability to support investor relations/due diligence",
+     "confidence": 0.5,
+     "why": "Backing by Andrew Ng's AI Fund and direct work with CEO/founders implies exposure to investor communications beyond the stated 'communication with investors' responsibility, including technical due diligence support."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Understanding of industrial/field operations domain terminology and workflows",
+     "confidence": 0.55,
+     "why": "Company focus on 'industrial companies' and 'field engineering operations' implies needing domain context even though it's listed only as a 'nice to have' for robotics/automation specifically."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience establishing engineering hiring processes and building out an initial AI team from scratch",
+     "confidence": 0.55,
+     "why": "Mentoring 'top-tier engineering and research talent' combined with founding-team status implies responsibility for early hiring and team-building, not just mentoring existing staff."
+    }
+   ]
+  }
+ ]
+}

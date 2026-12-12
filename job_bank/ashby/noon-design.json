@@ -1,0 +1,439 @@
+{
+ "company": "noon-design",
+ "ats_type": "ashby",
+ "board_token": "noon-design",
+ "jobs": [
+  {
+   "external_id": "11ba73d8-6ea9-4bc5-8137-d48eca9342ee",
+   "title": "Lead AI Engineer",
+   "location": "Bangalore",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/noon-design/11ba73d8-6ea9-4bc5-8137-d48eca9342ee",
+   "collected": "2026-07-06",
+   "description": "About Noon We are on a mission to reinvent how designers work in the AI era. Backed by top investors from OpenAI, Google, and Dropbox, we’re building the next-generation AI design tool for product teams. The Role We’re looking for an AI Application Lead who lives at the intersection of AI and code. You’ll own and scale our AI-powered code generation, editing, and transformation capabilities—building production-grade systems that turn designs into working code and help developers ship faster. This is a hands-on technical leadership role: you’ll architect agentic coding systems, ship LLM-powered features end-to-end, and establish the technical direction for our AI initiatives. We need someone who understands code as a domain, not just a tool—someone who thinks in ASTs, diffs, and multi-file dependencies. Must-Have Requirements 8+ years in Backend Engineering; 2+ years hands-on experience with LLM APIs, prompt engineering, and production deployments for code-related tasks (code generation, editing, transformation, or developer tools). Demonstrated experience building code generation, code editing, or code transformation features Strong proficiency in TypeScript/Node.js Experience with agentic AI systems: tool calling, multi-step reasoning, error recovery in code generation contexts. Hands on experience in model evaluation and benchmarking Hands-on builder who can architect and code, not just provide direction Nice-to-Have Skills Fine-tuning LLMs for code tasks (LoRA, adapters, distillation) Code analysis tools: tree-sitter, LSP, AST manipulation Real-time streaming architectures (WebSocket), queue systems (BullMQ, Redis) Prior experience in design-to-code or developer tools domain What You’ll Build Agentic code generation system with multi-step tool-calling from design inputs Code editing pipelines that apply intelligent multi-file edits from natural language Design-to-code engine converting Figma designs to production React components Code quality infrastructure with automated benchmarking and production feedback loops Benefits Base Salary: Above market; among the top ~1% of Bengaluru compensation bands. Equity: Meaningful stock options. Health Insurance: Best-in-class coverage for you and your entire family. Location: Bengaluru. Work Style: In-office, full-time. We’re a small, high-ownership team that collaborates very closely from our WeWork Marathahalli office.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "8+ years in Backend Engineering",
+     "confidence": 0.99,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "2+ years hands-on experience with LLM APIs, prompt engineering, and production deployments for code-related tasks",
+     "confidence": 0.99,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Demonstrated experience building code generation, code editing, or code transformation features",
+     "confidence": 0.99,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Strong proficiency in TypeScript/Node.js",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience with agentic AI systems: tool calling, multi-step reasoning, error recovery in code generation contexts",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Hands on experience in model evaluation and benchmarking",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Hands-on builder who can architect and code, not just provide direction",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Fine-tuning LLMs for code tasks (LoRA, adapters, distillation)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Code analysis tools: tree-sitter, LSP, AST manipulation",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Real-time streaming architectures (WebSocket)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "queue systems (BullMQ, Redis)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Prior experience in design-to-code or developer tools domain",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "AI Application Lead",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "hands-on technical leadership role",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "architect agentic coding systems",
+     "confidence": 0.92,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "establish the technical direction for our AI initiatives",
+     "confidence": 0.92,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "understands code as a domain",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "thinks in ASTs, diffs, and multi-file dependencies",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Design-to-code engine converting Figma designs to production React components",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or leading engineers / setting technical direction for a team",
+     "confidence": 0.7,
+     "why": "Title 'Lead AI Engineer' plus 'establish technical direction for AI initiatives' implies leadership over other engineers despite being an individual contributor-heavy role."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort working in a fast-paced, resource-constrained startup environment with high ownership",
+     "confidence": 0.75,
+     "why": "Description of 'small, high-ownership team' and startup backed by investors implies need to operate with minimal process and broad ownership."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with Figma's API or plugin ecosystem",
+     "confidence": 0.6,
+     "why": "Building a 'design-to-code engine converting Figma designs to production React components' implies direct interaction with Figma's developer tools/API."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Proficiency with React and modern frontend component architecture",
+     "confidence": 0.65,
+     "why": "The stated deliverable of producing 'production React components' implies strong React knowledge beyond generic TypeScript/Node.js skills."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to work in-person daily and adapt to Bangalore/Indian tech ecosystem norms",
+     "confidence": 0.5,
+     "why": "Location field 'Bangalore' plus explicit in-office WeWork requirement implies local relocation/commute expectations not explicitly stated as a requirement."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience with cloud infrastructure and deployment pipelines for scaling LLM-powered production systems",
+     "confidence": 0.55,
+     "why": "Mention of 'production-grade systems' and 'production deployments' at a startup scale implies DevOps/infra familiarity beyond just coding LLM features."
+    }
+   ]
+  },
+  {
+   "external_id": "25bdecf8-a34d-47fe-89dd-3102cc64381c",
+   "title": "Senior Applied AI Engineer",
+   "location": "San Francisco",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/noon-design/25bdecf8-a34d-47fe-89dd-3102cc64381c",
+   "collected": "2026-07-06",
+   "description": "About Noon We are on a mission to reinvent how designers work in the AI era. We’re backed by top investors including First Round, Chemistry, Homebrew, Scribble and senior leaders from OpenAI, Meta, Google, Ramp, Stripe and more. We’re building the next-generation AI design tool for product teams. About the Role We’re hiring a Senior Applied AI Engineer to ship the AI features that designers actually use every day. You’ll prototype, evaluate, and refine product capabilities — from prompts and agents to retrieval and tool orchestration — and turn raw model capability into reliable, delightful UX. This is a deeply hands-on role for someone who lives at the seam between AI capability and product, can navigate a large TypeScript codebase, and treats fast iteration over polished engineering as a feature, not a bug. You’ll own AI features end-to-end, capabilities like our AI Cursor, from prompt design and agent orchestration through to the React-aware code transformations that actually ship to users. What You’ll Do Build user-facing AI features end-to-end: prompt design, agent flows, tool use, RAG pipelines and the production code that makes them work Own complex capabilities end-to-end. Take something like AI Cursor from spec to shipped: design the prompt and agent flow, build the retrieval, write the React code transformations, ship the UI, and own the eval Ship directly into our TypeScript monorepo — your code runs in production, not in a side service Read and reason about React code as data — the model’s job is to modify React, and yours is to make sure it does so reliably Iterate quickly on capability vs. UX tradeoffs — when does the canvas need a fast path vs. a slow path, when should the model suggest vs. just execute Design product-facing evaluation: A/B tests, user-driven metrics, LLM-as-judge harnesses, behavioral regression suites Own the prompt-engineering, context-engineering, and retrieval layers for every AI feature Know when a capability has hit the limit of prompting/retrieval and needs fine-tuning or serving-side work - and raise it. Be the closest engineer to designers and product — translate user intent into AI capability Must-Have Requirements 8+ years software engineering experience, with demonstrable production AI feature work Production TypeScript experience in large, complex codebases — you’ve shipped non-trivial features in a TS monorepo and are comfortable owning code end-to-end in a JS/TS stack. This is a hands-on engineering role, not a prompt-tuning role. Strong prompt engineering, context engineering, and RAG fundamentals Experience designing agent flows with multi-step tool calling Hands-on experience with LLM APIs and orchestration frameworks (LangChain, LangGraph, DSPy, Vercel AI SDK, or equivalents) Ability to design and ship product-facing eval pipelines Strong product instincts — comfortable holding the pen on UX tradeoffs Move-fast disposition; comfortable with rapid iteration over polished engineering Nice to Have Ability to read and reason about React code — components, hooks, state, JSX as a tree. Our AI modifies React code, so understanding what it’s producing is a major plus Any background in code-generation AI — Copilot-style completion, agentic code editing (Cursor, Cline, Aider, Devin), AST-aware transformations, code-specific RAG, code evaluation harnesses Experience with streaming AI UX (token streaming, partial renders, cancellation) Familiarity with WebSocket-based real-time systems Background shipping AI inside collaborative or canvas-based products What You’ll Build Canvas-side AI capabilities, including AI Cursor and successor capabilities Multi-step agent flows that take a user goal and execute it end-to-end against a React codebase Retrieval pipelines over the user’s design system and existing codebase Real-time, streaming AI experiences in the canvas The eval harnesses that tell us when a feature is shipping-ready vs. needs more work Benefits Salary: $250,000-$400,000 base salary Equity: Meaningful stock options Health Insurance: Best-in-class coverage for the employee and their entire family Location: San Francisco HQ",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "8+ years software engineering experience",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "demonstrable production AI feature work",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Production TypeScript experience in large, complex codebases",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "shipped non-trivial features in a TS monorepo",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "own code end-to-end in a JS/TS stack",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong prompt engineering",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "context engineering",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "RAG fundamentals",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "designing agent flows with multi-step tool calling",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Hands-on experience with LLM APIs",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "orchestration frameworks (LangChain, LangGraph, DSPy, Vercel AI SDK, or equivalents)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "design and ship product-facing eval pipelines",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Strong product instincts",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "comfortable holding the pen on UX tradeoffs",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Move-fast disposition; comfortable with rapid iteration over polished engineering",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Ability to read and reason about React code — components, hooks, state, JSX as a tree",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "background in code-generation AI",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Copilot-style completion, agentic code editing (Cursor, Cline, Aider, Devin)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "AST-aware transformations",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "code-specific RAG",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "code evaluation harnesses",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "streaming AI UX (token streaming, partial renders, cancellation)",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "WebSocket-based real-time systems",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "shipping AI inside collaborative or canvas-based products",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "own AI features end-to-end",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "design product-facing evaluation: A/B tests, user-driven metrics, LLM-as-judge harnesses, behavioral regression suites",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work on-site or hybrid in San Francisco HQ with limited remote flexibility",
+     "confidence": 0.55,
+     "why": "Location listed as 'San Francisco HQ' for an early-stage, venture-backed startup suggests in-person presence is expected."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort operating in a fast-paced, resource-constrained early-stage startup environment",
+     "confidence": 0.7,
+     "why": "Company is backed by seed/early investors (First Round, Homebrew) and emphasizes 'move-fast' culture, implying startup-stage ambiguity and limited process."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to mentor or set technical direction for future AI engineering hires as the team scales",
+     "confidence": 0.5,
+     "why": "Senior title plus small/unknown department at an early-stage startup implies this person may become a technical lead as the team grows."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Direct collaboration with founders/leadership on product strategy",
+     "confidence": 0.5,
+     "why": "Small startup with high salary range and 'own end-to-end' language implies close proximity to founders and strategic decision-making, not just execution."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with startup equity structures and willingness to accept significant compensation in equity",
+     "confidence": 0.4,
+     "why": "Compensation includes 'meaningful stock options' typical of venture-backed startups, implying candidate should be comfortable with equity-heavy compensation and associated risk."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience working with or evaluating design tools/design systems (e.g., Figma-like tools)",
+     "confidence": 0.45,
+     "why": "Company builds an AI design tool for product teams, implying familiarity with design tool ecosystems even though not explicitly stated as a requirement."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort with high autonomy and minimal formal engineering processes (code review, QA cycles)",
+     "confidence": 0.5,
+     "why": "Explicit emphasis on 'fast iteration over polished engineering' at a small startup implies lighter-weight process expectations than typical senior roles at larger companies."
+    }
+   ]
+  }
+ ]
+}

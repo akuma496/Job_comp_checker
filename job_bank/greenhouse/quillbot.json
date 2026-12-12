@@ -1,0 +1,237 @@
+{
+ "company": "quillbot",
+ "ats_type": "greenhouse",
+ "board_token": "quillbot",
+ "jobs": [
+  {
+   "external_id": "8045409",
+   "title": "Applied AI Engineer II",
+   "location": "India - Remote",
+   "remote": false,
+   "department": "Research",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/quillbot/jobs/8045409",
+   "collected": "2026-07-06",
+   "description": "About Us\nQuillbot was founded in 2017 with a mission to help students and professionals strengthen their writing. Today, we help over 56 million people around the world create great things. Whether you're writing, designing, coding, or collaborating, Quillbot is a place where anyone can create at the speed of thought. Our AI-powered tools help you think clearly, communicate effectively, and create beautifully—across every platform, in any format, at any skill level. If you're passionate about using technology to make the path from inspiration to execution more accessible, intentional, and relevant, come join us.\n\nRole Overview\nWe're looking for an Applied AI Engineer to join our MLOps team and take ownership of the infrastructure that keeps our machine learning models running reliably in production. This role is essential to maintaining the uptime and performance of our ML systems as usage scales. You'll work closely with data scientists, researchers, and software engineers to bridge the gap between experimentation and production—turning research artifacts into robust, monitored, and continuously improving services. This is a hands-on opportunity to shape our on-premises MLOps practices and improve engineering across the ML stack.\n\nResponsibilities\n\nCollaborate with experienced data scientists and software engineers to gain insights into building scalable and efficient data pipelines, model training, and deployment systems.\n\nTroubleshoot issues in the entire machine learning infrastructure, from Linux, Docker, and Kubernetes up to the highest levels of our ML stack. Resolve issues, improve system performance, and make our stack the best in the industry.\n\nAssist in the design and development of on-premises MLOps solutions to support the delivery of machine learning models, and a seamless handover between research and productionization of ML artifacts\n\nDrive and uphold high engineering standards, bringing consistency to codebases encountered and ensuring software is adequately reviewed, tested, and integrated.\n\nOptimize existing models for better performance and throughput.\n\nIncorporate ML model training, validation, and evaluation settings in addition to traditional coding tests like unit and integration testing.\n\nBuild and maintain tools for deployment, monitoring, and operations. - Continuously refine and enhance CI/CD workflows to support the evolving needs of the machine learning infrastructure.\n\nIdeal Candidate\n\n3+ years of experience in MLOps or full stack Machine Learning - Good programming skills in a modern programming language (Python, Scientific Python Stack, Cuda).\n\nUnderstanding of the MLOps life cycle and experience with MLOps workflows.\n\nExperience with tools & practices of the trade, such as Kubernetes, GCP/AWS/Azure, CI/CD, common ML frameworks, and data management.\n\nA keen interest in machine learning engineering and a willingness to explore how it can be scaled effectively.\n\nStrong desire to learn and good communication skills, with an enthusiasm for collaborative problem-solving.\n\nBenefits & Perks\n\nCompetitive salary and annual bonus\n\nMedical coverage\n\nLife and accidental insurance\n\nVacation & leaves of absence (menstrual, flexible, special, and more!)\n\nDevelopmental opportunities through education & developmental reimbursements & professional workshops\n\nMaternity & parental leave\n\nHybrid & remote model with flexible working hours\n\nOn-site & remote company events throughout the year\n\nTech & WFH stipends & new hire allowances\n\nEmployee referral program\n\nPremium access to Quillbot\n\n*Benefits and benefit amounts differ by region. A comprehensive list applicable to your region will be provided in your interview process.\n\nThis role is eligible for hire in India.\n\nWe are a virtual-first company with employees across the United States, Canada, India, Germany, and the Netherlands. Our compensation approach is market-based and varies by location while ensuring fairness, consistency, and transparency.\n\nThe base pay for this role is determined by several factors, including:\n\nRelevant professional experience\n\nSkills and expertise\n\nScope and responsibilities of the role\n\nInternal equity considerations\n\nIn addition to base salary, total compensation may include bonus, equity, and benefits. Eligibility depends on role, level, and location.\n\nWe are committed to equal pay for equal work, and all compensation decisions are made using consistent, gender-neutral criteria in alignment with pay transparency requirements.\n\nResearch shows that candidates from underrepresented backgrounds often don't apply for roles if they don't meet all the criteria. We strongly encourage you to apply if you're interested: we'd love to learn how you can amplify our team with your unique experience!\n\n#Quillbot\n#LI-Remote\n#LI-SG1\nEqual ​Employment Opportunity Statement ​(EEO)\nWe are an equal opportunity employer and value diversity and ​inclusion within our company. ​We will consider all qualified applicants without regard to race, religion, color, national origin, sex, gender ​identity, gender expression, sexual orientation, age, marital status, ​veteran status, or ​ability status. We will ensure that individuals who are differently abled are provided reasonable accommodation to participate in the job application or interview process, to perform essential job functions, and to receive other benefits and privileges of employment as provided to other applicants or employees. Please contact us to request accommodation.\n\nWhen you apply for a role with Learneo your personal data is treated in accordance with our Candidate Privacy Notice or our EU / UK Candidate Privacy Notice as applicable.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "3+ years of experience in MLOps or full stack Machine Learning",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Good programming skills in a modern programming language (Python, Scientific Python Stack, Cuda)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Scientific Python Stack",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Cuda",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Understanding of the MLOps life cycle",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "experience with MLOps workflows",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Kubernetes",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "GCP/AWS/Azure",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "CI/CD",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "common ML frameworks",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "data management",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Linux",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Docker",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "building scalable and efficient data pipelines",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "model training, and deployment systems",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Troubleshoot issues in the entire machine learning infrastructure",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "design and development of on-premises MLOps solutions",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Optimize existing models for better performance and throughput",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "ML model training, validation, and evaluation",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "unit and integration testing",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Build and maintain tools for deployment, monitoring, and operations",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "refine and enhance CI/CD workflows",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "keen interest in machine learning engineering",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work overlapping hours with US-based teams for cross-timezone collaboration",
+     "confidence": 0.55,
+     "why": "Company is virtual-first across US, Canada, India, Germany, Netherlands, so India-based hires likely need some schedule overlap with primary US teams for collaboration with data scientists/engineers."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Comfort working with on-call or production incident response for ML systems",
+     "confidence": 0.6,
+     "why": "Role explicitly tied to maintaining uptime/performance of ML systems in production, implying an on-call or incident-response responsibility even though not stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with monitoring and observability stacks (e.g., Prometheus, Grafana, ELK)",
+     "confidence": 0.5,
+     "why": "Responsibilities mention building tools for 'monitoring and operations' without naming specific tools, implying familiarity with standard monitoring/observability tooling."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with on-premises infrastructure management (bare-metal or private cloud) as opposed to only public cloud",
+     "confidence": 0.55,
+     "why": "Posting emphasizes 'on-premises MLOps practices' explicitly, but this implies deeper unstated skill in managing physical/private infrastructure beyond typical cloud-only experience."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work independently with minimal supervision given distributed/remote team structure",
+     "confidence": 0.5,
+     "why": "Role is remote-first with team members across multiple countries, implying need for self-direction and autonomy despite being an 'Engineer II' (non-senior) title."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Mentorship or knowledge-sharing expectations toward junior engineers or interns despite 'II' level title",
+     "confidence": 0.35,
+     "why": "Responsibilities include 'driving and upholding high engineering standards' and collaborating closely with data scientists/researchers, suggesting some informal leadership expected even at level II."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with GPU-based infrastructure for model training/inference optimization",
+     "confidence": 0.5,
+     "why": "Mention of CUDA in required skills and 'optimize existing models for better performance and throughput' implies hands-on GPU infrastructure experience beyond just coding in CUDA."
+    }
+   ]
+  }
+ ]
+}

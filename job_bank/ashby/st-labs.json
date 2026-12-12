@@ -1,0 +1,251 @@
+{
+ "company": "st-labs",
+ "ats_type": "ashby",
+ "board_token": "st-labs",
+ "jobs": [
+  {
+   "external_id": "37b019c5-8233-42f8-bde9-fba2d322b5a1",
+   "title": "AI Engineer",
+   "location": "NYC, NY",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/st-labs/37b019c5-8233-42f8-bde9-fba2d322b5a1",
+   "collected": "2026-07-06",
+   "description": "Standard Template Labs is a stealth-mode, AI-native startup reimagining the future of IT Service and Configuration Management. Backed by leading investors, we're leveraging AI, graph-based architecture, and exceptional design to transform how enterprises manage and engage with their technology ecosystems. About the Role Our team is currently seeking AI Engineers that will design, build, and deploy machine learning systems that form the intelligence layer of our ITSM platform. You will work on problems such as natural language understanding of IT tickets, dynamic knowledge extraction, intelligent workflow automation, and predictive insights from complex IT infrastructure data. This is a hands-on engineering role with the opportunity to define the AI foundation of a company from day one. Responsibilities Research, prototype, and productionize machine learning models for ITSM use cases (ticket triage, incident prediction, workflow recommendations, CMDB inference). Build scalable training and inference pipelines that integrate seamlessly into the core platform. Experiment with LLMs, embeddings, and retrieval-augmented generation (RAG) for IT knowledge and workflow automation. Partner with engineers and product managers to define AI-first features that differentiate our platform. Evaluate performance, optimize models, and ensure reliability, scalability, and cost-efficiency of AI systems. Stay current with advances in machine learning, LLMs, and AI infrastructure, and apply them pragmatically. Qualifications Bachelor’s or Master’s in Computer Science, AI/ML, or related field; PhD is a plus. Strong software engineering fundamentals (Python preferred) and experience with ML frameworks such as PyTorch or TensorFlow. Experience with one or more of: natural language processing (NLP), large language models (LLMs), information retrieval, graph ML, or time-series forecasting. Understanding of modern MLOps practices: model versioning, deployment, monitoring, and lifecycle management. Comfort working in a fast-paced startup environment with end-to-end ownership. Bonus: experience applying AI in enterprise software or ITSM contexts. What We Offer Build foundational product features for an AI-first enterprise platform The opportunity to take ownership of critical systems that scale to millions of users A culture that values craftsmanship, autonomy, and technical excellence Competitive compensation, equity, and benefits package Work from our Flatiron District, Manhattan office, where you’ll be side-by-side with the founding team in a supportive, collaborative setting. Our team works on-site five days a week, growing and building together, and the location is easy to reach with plenty of public transportation options. As an equal opportunity employer, we don’t tolerate discrimination or harassment of any kind. Whether that’s based on race, ethnicity, age, gender identity, citizenship, religion, sexual orientation, disability, pregnancy, veteran status or any other protected characteristic as outlined by federal, state or local laws. The reasonably estimated yearly salary for this role at is: $160,000—$230,000 USD.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "design, build, and deploy machine learning systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "natural language understanding of IT tickets",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "dynamic knowledge extraction",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "intelligent workflow automation",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "predictive insights from complex IT infrastructure data",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Research, prototype, and productionize machine learning models",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "ticket triage, incident prediction, workflow recommendations, CMDB inference",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Build scalable training and inference pipelines",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experiment with LLMs, embeddings, and retrieval-augmented generation (RAG)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Evaluate performance, optimize models, and ensure reliability, scalability, and cost-efficiency",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Stay current with advances in machine learning, LLMs, and AI infrastructure",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Bachelor's or Master's in Computer Science, AI/ML, or related field",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "PhD is a plus",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong software engineering fundamentals",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Python preferred",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "experience with ML frameworks such as PyTorch or TensorFlow",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "natural language processing (NLP)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "large language models (LLMs)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "information retrieval",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "graph ML",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "time-series forecasting",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "modern MLOps practices: model versioning, deployment, monitoring, and lifecycle management",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Comfort working in a fast-paced startup environment with end-to-end ownership",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "experience applying AI in enterprise software or ITSM contexts",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "take ownership of critical systems that scale to millions of users",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "on-site five days a week",
+     "confidence": 0.8,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience deploying and managing ML infrastructure on cloud platforms (e.g., AWS, GCP, or Azure)",
+     "confidence": 0.7,
+     "why": "Building scalable training/inference pipelines and MLOps practices at a startup implies reliance on major cloud providers, though none is named explicitly."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with graph databases or graph query languages (e.g., Neo4j, Cypher)",
+     "confidence": 0.65,
+     "why": "Company description emphasizes 'graph-based architecture' for CMDB inference, implying hands-on graph database experience beyond just graph ML algorithms."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work directly with founders and set technical direction with minimal oversight",
+     "confidence": 0.75,
+     "why": "Stealth-mode startup with 'day one' AI foundation framing and on-site work alongside founding team implies engineers act as de facto technical leads despite no formal leadership title."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with vector databases for embedding storage and retrieval",
+     "confidence": 0.7,
+     "why": "Explicit mention of RAG and embeddings for IT knowledge implies practical use of a vector database, which is a common but unstated dependency."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work extended or flexible hours during critical product development phases",
+     "confidence": 0.55,
+     "why": "Early-stage, investor-backed, five-days-on-site stealth startup culture typically demands high time commitment beyond standard hours, even though not stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Basic understanding of enterprise IT operations concepts (e.g., incident management, CMDB, ITIL processes)",
+     "confidence": 0.6,
+     "why": "Product domain is ITSM/CMDB; effective feature design implies some familiarity with these enterprise IT operational frameworks even though only 'bonus' experience is explicitly mentioned."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with containerization and orchestration tools (e.g., Docker, Kubernetes) for deploying ML services",
+     "confidence": 0.6,
+     "why": "MLOps and scalable production deployment responsibilities strongly imply standard containerization tooling not explicitly named."
+    }
+   ]
+  }
+ ]
+}

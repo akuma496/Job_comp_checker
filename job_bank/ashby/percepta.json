@@ -1,0 +1,410 @@
+{
+ "company": "percepta",
+ "ats_type": "ashby",
+ "board_token": "percepta",
+ "jobs": [
+  {
+   "external_id": "bbfe8035-2364-419b-bb36-500aaa542fb2",
+   "title": "Applied AI Engineer",
+   "location": "New York City",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/percepta/bbfe8035-2364-419b-bb36-500aaa542fb2",
+   "collected": "2026-07-06",
+   "description": "Who we are Percepta’s mission is to transform critical institutions with applied AI. We care that industries that power the world (e.g. healthcare, manufacturing, energy) benefit from frontier technology. To make that happen, we embed with industry-leading customers to drive AI transformation. We bring together: Forward-deployed expertise in engineering, product, and research Mosaic, our in-house toolkit for rapidly deploying agentic workflows Strategic partnerships with Anthropic, McKinsey, AWS, companies within the General Catalyst portfolio, and more Our team is a quickly growing group of Applied AI Engineers, Embedded Product Managers and Researchers motivated by diffusing the promise of AI into improvements we can feel in our day to day lives. Percepta is a direct partnership with General Catalyst, a global transformation and investment company. About the role We’re hiring Applied AI Engineers who will work directly with customer executives, operators, and technical teams to define and deliver high-impact AI systems. We don't build prototypes or laboratory projects- you’ll design, build, and ship production-grade AI agents and workflows that drive millions in business value for customers. Our Applied AI Engineers: Shape the AI vision : Collaborate with customer stakeholders to define their long-term AI strategy and transformation roadmap. Identify high-leverage use cases : Work backwards from the long-term vision to surface and prioritize specific AI applications that connect our ambition to measurable business value. Ship real products : Rapidly build and deploy AI solutions that work in the wild, with real users and real data. Advance our core product : Encode the lessons from our customer engagements in our Mosaic product, consistently contributing new features, patterns, and abstractions. What we’re looking for AI-nativeness : You're excited about the potential for AI to transform businesses and want to play a hands-on role in bringing frontier technology into critical institutions. Being generative and collaborative: You love constantly jamming on new “what if” ideas with teammates and partners. Extreme ownership : You’re willing to jump in and love being the one on the hook. You aren’t going to wait to be pointed at a task—you’re going to identify what you think we should do next, and then do it. Execution excellence and speed : You can build stuff in messy environments and know how to get code written and shipped quickly. You can hold the balance of speed and quality and know when to push the pace vs. when to slow down. Customer-obsession and respect : You’re motivated by understanding customer pain points and iterating directly with end users to deliver wins quickly. Bonus if you have Hands-on experience with LLM tooling (LangGraph, Mastra, Agents SDK, etc). Built and deployed production LLM-powered systems (tool use, RAG pipelines, multi-step agents, human-in-the-loop, etc). Strong technical foundations in Python/TypeScript, cloud deployment (AWS/GCP/Azure) and DevOps tooling. Prior startup or founding engineer experience, balancing craft, ownership, and speed. We’re working against an incredibly ambitious mission. It won’t be easy, but it will likely be the most fulfilling work of your career. If this excites you, let's chat, even if you don't meet all of the qualifications above. Our Values Dream bigger: We have the unique privilege of taking on the most ambitious problems and we should chase them with optimism, responsibility, and genuine belief that we can make it happen. We have to embrace the hard things when no one else will. Heart in the game: What we're doing matters and we have to give a shit. Internally, that means fixing badness when you find it. Externally, it means honoring the trust our customers place in us with their most important problems. This isn’t a 9-5, nor is it a job we’re ever going to monitor your hours. We promise to put work in front of you that matters and in return, we ask you to promise to care. Win for the customer: Everyone is an engineer and the job of an engineer is to deliver outcomes, not outputs. Everything we do—the products we build, the partnerships we launch, the strategy we set—exists to make our customers successful. Delivery is the strategy. Make the call: Organizations are only as strong as the pace at which they make decisions. Everyone at Percepta should feel empowered to commit and shape the ambiguity in front of them. But \"make the call\" cuts both ways: make the decision and make the phone call. High-agency decision-making only works with high-bandwidth communication and we commit to never operate in silos. Intensity with kindness: We believe in excellence in execution, candor in feedback, ruthlessness in prioritization, and survivalist urgency. We also believe you don't need to be an asshole to deliver on any of this. The trust built through shared kindness and vulnerability is what makes the intensity sustainable.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Hands-on experience with LLM tooling (LangGraph, Mastra, Agents SDK, etc)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LangGraph",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Mastra",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Agents SDK",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Built and deployed production LLM-powered systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "tool use",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "RAG pipelines",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "multi-step agents",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "human-in-the-loop",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Python/TypeScript",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "cloud deployment (AWS/GCP/Azure)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "DevOps tooling",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Prior startup or founding engineer experience",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "balancing craft, ownership, and speed",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "design, build, and ship production-grade AI agents and workflows",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "define their long-term AI strategy and transformation roadmap",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Extreme ownership",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Execution excellence and speed",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work long, irregular hours including evenings/weekends to meet client deadlines",
+     "confidence": 0.7,
+     "why": "Statement that 'this isn't a 9-5' and 'survivalist urgency' plus forward-deployed consulting model implies extended work hours."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Comfort with frequent travel to or onsite presence at customer offices",
+     "confidence": 0.65,
+     "why": "Role is 'forward-deployed' and requires embedding directly with customer executives and technical teams, implying travel/onsite work."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work independently with minimal oversight in ambiguous, fast-paced startup environment",
+     "confidence": 0.7,
+     "why": "Small quickly-growing team plus 'extreme ownership' and 'make the call' values imply self-direction without heavy management structure."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with regulated or high-stakes industry constraints (healthcare, energy, manufacturing compliance/safety standards)",
+     "confidence": 0.55,
+     "why": "Company explicitly targets healthcare, manufacturing, and energy 'critical institutions', implying need to understand sector-specific compliance/operational constraints."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience presenting to and influencing C-level executives",
+     "confidence": 0.6,
+     "why": "Role requires collaborating directly with 'customer executives' to shape AI strategy, implying strong executive communication skills."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to relocate to or commute regularly to New York City office/customer sites",
+     "confidence": 0.5,
+     "why": "Location listed as New York City with embedded customer work suggests in-person presence is expected despite no explicit remote policy mentioned."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Experience contributing to internal platform/tooling development beyond customer projects",
+     "confidence": 0.5,
+     "why": "Mention of 'advancing our core product' (Mosaic) implies engineers must also build reusable internal tooling, a more senior/full-stack expectation."
+    }
+   ]
+  },
+  {
+   "external_id": "c6f9f5f0-0e66-4f1d-9f8e-87ca4de2bdad",
+   "title": "AI Infrastructure Engineer",
+   "location": "New York City",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/percepta/c6f9f5f0-0e66-4f1d-9f8e-87ca4de2bdad",
+   "collected": "2026-07-06",
+   "description": "Who we are Percepta's mission is to transform critical institutions with applied AI. We care that industries that power the world (healthcare, manufacturing, energy) benefit from frontier technology. We collaborate with industry-leading customers to drive AI transformation. We bring: Forward-deployed expertise in engineering, product, and research Mosaic, our in-house toolkit for rapidly deploying agentic architectures Strategic partnerships with Anthropic, McKinsey, AWS, and the General Catalyst portfolio Our team is a fast-growing group of Applied AI Engineers, Embedded Product Managers, and Researchers motivated by getting frontier AI into the places that actually run the world. Percepta is a direct partnership with General Catalyst. About the role We're hiring an AI Infrastructure Engineer to own the infrastructure, deployment, and operational reliability that powers Percepta's AI systems, including the autonomous agents at the core of what we ship. Part of the work is hardening what exists: tightening our Terraform footprint, strengthening deployment pipelines, bringing more rigor to how we manage infrastructure across regions and providers. Part of it is building what's missing. And part of it is genuinely new territory, figuring out what SRE means when the systems you're operating make autonomous decisions. The infrastructure patterns for the agentic systems of the future don't exist yet. You'll help define them. Why this is different You're deploying autonomous systems. The infrastructure contract changes when your workloads have agency. Observability means understanding why an agent made a decision , not just whether a pod is healthy. The gap between research and production is real here. Our teams move optimization algorithms and AI systems from research environments into production, and you'll be part of that handoff. MLOps experience isn't required, but you'll be closer to that boundary than most infra roles. Small team. Real ownership. You're making foundational decisions, not inheriting someone else's. What you'll do Define infrastructure patterns for multi-agent systems that need to be observable, controllable, and recoverable in ways traditional apps don't require Own and evolve our IaC stack: Terraform and Kubernetes across AWS, GCP, and Azure Build observability primitives for agentic workflows, tracing agent decisions and execution paths, not just service latency and pod health Design and maintain CI/CD pipelines that give teams fast, trustworthy feedback from commit to production Build operational foundations: monitoring, alerting, incident response, and the new patterns that emerge when AI systems are participants in that response Work across engineering teams to meet the reliability and compliance requirements of the institutions we serve (SOC 2, HIPAA, regulated environments in healthcare and energy) What we're looking for 5+ years building and operating production infrastructure in DevOps or SRE roles The kind of engineer who sees a manual process and can't rest until it's automated well, not just scripted Strong hands-on Terraform experience Deep experience with at least 1 major cloud provider (AWS, GCP, or Azure): networking, IAM, cost management, the operational realities of production workloads Solid Docker and Kubernetes experience in production. We run managed clusters across all 3 major clouds; this is a core part of the role Experience designing and maintaining CI/CD pipelines (GitHub Actions, GitLab CI, or similar) Scripting proficiency in Python, Bash, or similar High agency: you don't wait for a ticket to fix what's broken, but you communicate, collaborate, and bring the team along Genuine curiosity about AI systems, not just the infrastructure running them. You want to understand what you're operating You find it interesting (not alarming) that some systems you'll operate will be making decisions on their own Nice to have Multi-region and multi-cloud experience across 2+ providers Experience with single-tenant or on-prem deployments alongside multi-tenant SaaS Familiarity with GitOps patterns and progressive delivery Familiarity with the Grafana stack (Prometheus, Grafana, Loki) or equivalent Experience with compliance frameworks (HIPAA, SOC 2) and how they shape infrastructure decisions in regulated environments Background supporting ML or research workflows moving to production: model deployment, pipeline orchestration, or similar You've thought about what observability means for non-deterministic systems and have opinions about it The infrastructure patterns for autonomous AI systems are still being written. If you want to be one of the people writing them, let's talk. Our Values Dream bigger: We have the unique privilege of taking on the most ambitious problems and we should chase them with optimism, responsibility, and genuine belief that we can make it happen. We have to embrace the hard things when no one else will. Heart in the game: What we're doing matters and we have to give a shit. Internally, that means fixing badness when you find it. Externally, it means honoring the trust our customers place in us with their most important problems. This isn’t a 9-5, nor is it a job we’re ever going to monitor your hours. We promise to put work in front of you that matters and in return, we ask you to promise to care. Win for the customer: Everyone is an engineer and the job of an engineer is to deliver outcomes, not outputs. Everything we do—the products we build, the partnerships we launch, the strategy we set—exists to make our customers successful. Delivery is the strategy. Make the call: Organizations are only as strong as the pace at which they make decisions. Everyone at Percepta should feel empowered to commit and shape the ambiguity in front of them. But \"make the call\" cuts both ways: make the decision and make the phone call. High-agency decision-making only works with high-bandwidth communication and we commit to never operate in silos. Intensity with kindness: We believe in excellence in execution, candor in feedback, ruthlessness in prioritization, and survivalist urgency. We also believe you don't need to be an asshole to deliver on any of this. The trust built through shared kindness and vulnerability is what makes the intensity sustainable.",
+   "requirements": [
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to participate in an on-call rotation for incident response",
+     "confidence": 0.8,
+     "why": "Small team owning production reliability, monitoring, alerting and incident response implies rotating on-call duties even though not explicitly stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work with and support cross-functional stakeholders (research, product, compliance) with minimal oversight",
+     "confidence": 0.6,
+     "why": "Small team, 'real ownership' and 'high agency' language implies acting as a technical leader/decision-maker without close supervision."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with SOC 2 and HIPAA audit processes and evidence collection",
+     "confidence": 0.65,
+     "why": "Explicit mention of serving healthcare/energy institutions requiring SOC 2 and HIPAA compliance implies practical audit-support experience, not just awareness."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience working within or advising early-stage/startup environments with limited established processes",
+     "confidence": 0.6,
+     "why": "Description of 'small team', 'building what's missing', and fast-growing company culture implies startup-stage operating experience."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Comfort working in a New York City-based, likely in-person or hybrid office environment",
+     "confidence": 0.4,
+     "why": "Location listed as New York City suggests an on-site or hybrid expectation typical for NYC-based startups, though not stated explicitly."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to interface with enterprise clients in regulated industries (healthcare, energy, manufacturing) directly",
+     "confidence": 0.55,
+     "why": "Company's 'forward-deployed' model working with industry-leading customers implies direct client-facing technical engagement beyond typical infra roles."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or influencing engineering practices across teams without formal authority",
+     "confidence": 0.5,
+     "why": "5+ years experience combined with 'own and evolve' language and cross-team collaboration implies informal technical leadership responsibilities."
+    }
+   ]
+  },
+  {
+   "external_id": "cede64f9-f495-4382-b8e9-f8a3c4e75a91",
+   "title": "Applied AI Engineer - Europe",
+   "location": "London",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/percepta/cede64f9-f495-4382-b8e9-f8a3c4e75a91",
+   "collected": "2026-07-06",
+   "description": "Who we are Percepta’s mission is to transform critical institutions with applied AI. We care that industries that power the world (e.g. healthcare, manufacturing, energy) benefit from frontier technology. To make that happen, we embed with industry-leading customers to drive AI transformation. We bring together: Forward-deployed expertise in engineering, product, and research Mosaic, our in-house toolkit for rapidly deploying agentic workflows Strategic partnerships with Anthropic, McKinsey, AWS, companies within the General Catalyst portfolio, and more Our team is a quickly growing group of Applied AI Engineers, Embedded Product Managers and Researchers motivated by diffusing the promise of AI into improvements we can feel in our day to day lives. Percepta is a direct partnership with General Catalyst, a global transformation and investment company. About the role We’re hiring Applied AI Engineers who will work directly with customer executives, operators, and technical teams to define and deliver high-impact AI systems. We are excited to build out our European presence, and you will be on the front lines of helping to define our strategy and success in the region. We don't build prototypes or laboratory projects- you’ll design, build, and ship production-grade AI agents and workflows that drive millions in business value for customers. Our Applied AI Engineers: Shape the AI vision : Collaborate with customer stakeholders to define their long-term AI strategy and transformation roadmap. Identify high-leverage use cases : Work backwards from the long-term vision to surface and prioritize specific AI applications that connect our ambition to measurable business value. Ship real products : Rapidly build and deploy AI solutions that work in the wild, with real users and real data. Advance our core product : Encode the lessons from our customer engagements in our Mosaic product, consistently contributing new features, patterns, and abstractions. What we’re looking for AI-nativeness: You're excited about the potential for AI to transform businesses and want to play a hands-on role in bringing frontier technology into critical institutions. Being generative and collaborative: You love constantly jamming on new “what if” ideas with teammates and partners. Extreme ownership : You’re willing to jump in and love being the one on the hook. You aren’t going to wait to be pointed at a task—you’re going to identify what you think we should do next, and then do it. Execution excellence and speed : You can build stuff in messy environments and know how to get code written and shipped quickly. You can hold the balance of speed and quality and know when to push the pace vs. when to slow down. Customer-obsession and respect : You’re motivated by understanding customer pain points and iterating directly with end users to deliver wins quickly. Bonus if you have Hands-on experience with LLM tooling (LangGraph, Mastra, Agents SDK, etc). Built and deployed production LLM-powered systems (tool use, RAG pipelines, multi-step agents, human-in-the-loop, etc). Strong technical foundations in Python/TypeScript, cloud deployment (AWS/GCP/Azure) and DevOps tooling. Prior startup or founding engineer experience, balancing craft, ownership, and speed. We’re working against an incredibly ambitious mission. It won’t be easy, but it will likely be the most fulfilling work of your career. If this excites you, let's chat, even if you don't meet all of the qualifications above. Our Values Dream bigger: We have the unique privilege of taking on the most ambitious problems and we should chase them with optimism, responsibility, and genuine belief that we can make it happen. We have to embrace the hard things when no one else will. Heart in the game: What we're doing matters and we have to give a shit. Internally, that means fixing badness when you find it. Externally, it means honoring the trust our customers place in us with their most important problems. This isn’t a 9-5, nor is it a job we’re ever going to monitor your hours. We promise to put work in front of you that matters and in return, we ask you to promise to care. Win for the customer: Everyone is an engineer and the job of an engineer is to deliver outcomes, not outputs. Everything we do—the products we build, the partnerships we launch, the strategy we set—exists to make our customers successful. Delivery is the strategy. Make the call: Organizations are only as strong as the pace at which they make decisions. Everyone at Percepta should feel empowered to commit and shape the ambiguity in front of them. But \"make the call\" cuts both ways: make the decision and make the phone call. High-agency decision-making only works with high-bandwidth communication and we commit to never operate in silos. Intensity with kindness: We believe in excellence in execution, candor in feedback, ruthlessness in prioritization, and survivalist urgency. We also believe you don't need to be an asshole to deliver on any of this. The trust built through shared kindness and vulnerability is what makes the intensity sustainable.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LangGraph, Mastra, Agents SDK",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Hands-on experience with LLM tooling",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Built and deployed production LLM-powered systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "tool use, RAG pipelines, multi-step agents, human-in-the-loop",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Python/TypeScript",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "cloud deployment (AWS/GCP/Azure)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "DevOps tooling",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Prior startup or founding engineer experience",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "design, build, and ship production-grade AI agents and workflows",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Collaborate with customer stakeholders to define their long-term AI strategy",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Extreme ownership",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "work directly with customer executives, operators, and technical teams",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to travel to customer sites or work on-site with enterprise clients across Europe",
+     "confidence": 0.7,
+     "why": "The 'forward-deployed' embedded engineering model described in the posting implies regular travel to customer locations, especially given the mandate to 'build out European presence'."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work independently with minimal oversight in a fast-growing, early-stage team",
+     "confidence": 0.65,
+     "why": "Small, quickly growing team at a new company (General Catalyst-backed startup) building out a new European presence implies high autonomy and lack of established processes."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "English fluency and ability to communicate with executive stakeholders",
+     "confidence": 0.6,
+     "why": "Role requires working directly with customer executives and operators in London/Europe, implying strong professional English communication skills."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience or comfort working with enterprise clients in regulated industries such as healthcare or energy",
+     "confidence": 0.55,
+     "why": "The company mission explicitly targets healthcare, manufacturing, and energy institutions, implying familiarity with regulated/enterprise environments even though not explicitly required."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or influencing engineering practices across a growing team",
+     "confidence": 0.5,
+     "why": "As part of a 'quickly growing group' shaping strategy for a new region, early hires are typically expected to help establish best practices and mentor future hires."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with consulting-style engagement models (e.g., McKinsey partnership)",
+     "confidence": 0.4,
+     "why": "Strategic partnership with McKinsey suggests exposure to or need to understand consulting engagement styles when working with enterprise customers."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Eligibility to work in the UK/Europe without visa sponsorship",
+     "confidence": 0.5,
+     "why": "Location is London and the company is building European presence, implying local work authorization is expected given no mention of visa sponsorship."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Comfort with ambiguous, unstructured problem scoping rather than well-defined tickets",
+     "confidence": 0.55,
+     "why": "Description of 'identify high-leverage use cases' and 'extreme ownership' implies engineers must define their own scope rather than receive fully specified requirements, typical of forward-deployed/startup roles."
+    }
+   ]
+  }
+ ]
+}

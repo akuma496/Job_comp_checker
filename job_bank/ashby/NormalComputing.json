@@ -1,0 +1,767 @@
+{
+ "company": "NormalComputing",
+ "ats_type": "ashby",
+ "board_token": "NormalComputing",
+ "jobs": [
+  {
+   "external_id": "763471d9-581b-4afc-8b8a-738d2c1d8917",
+   "title": "AI Engineering Lead",
+   "location": "New York City",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/NormalComputing/763471d9-581b-4afc-8b8a-738d2c1d8917",
+   "collected": "2026-07-06",
+   "description": "About Normal Computing Normal Computing builds silicon that turns thermal noise from an obstacle into a computational resource. Conventional chips spend most of their energy forcing determinism onto physics; ours compute with it. Stochastic, in-memory, asynchronous: the result is 10-100× more AI inference per dollar, per watt. We co-design the full stack: AI-native EDA systems in production with the world's largest semiconductor companies, and the advanced ASICs they make possible. Backed by $85M+ from the world's leading deep-tech investors and built by scientists, engineers, and operators from the labs that built modern computing. Normal works as one team across New York, Silicon Valley, London, Copenhagen, and Seoul. We hire people who want the hardest version of their craft, across every discipline, at every seniority. The Role As our AI Engineering Lead, you will lead a team of engineers building systems for AI-native EDA and advanced hardware workflows. This work sits at the intersection of applied AI, ML systems, agents, model evaluation, software engineering, and semiconductor domain complexity. You will be responsible for setting technical direction, managing execution, developing engineers, and staying close to the implementation details that determine whether these systems work in practice. The team is building AI systems where correctness, traceability, and reliability matter, especially when agents are operating against formal or highly structured engineering problems. This is a hands-on leadership role for someone who has grown from strong individual contribution into technical leadership or management. You should be comfortable moving between architecture, model behavior, evaluation, implementation tradeoffs, hiring, and team development. The strongest candidates will have built meaningful AI systems in technical domains where models need to operate against real constraints. What You'll Own Team Leadership: Lead and manage a team of AI engineers; hire, mentor, and develop strong engineers as the team scales. Technical Direction: Set direction for applied AI and ML engineering work across Normal's product and platform areas. Hands-On Depth: Stay hands-on with architecture, implementation decisions, code review, debugging, evaluation, and system design; contribute directly to critical technical work when needed. Structured AI Systems: Build AI systems that operate against structured engineering workflows, formal specifications, and objective correctness signals. Cross-Functional Translation: Partner with product, engineering, research, and leadership to translate ambiguous goals into clear technical plans. Execution Model: Help define the operating rhythm, engineering standards, and execution model for the AI team; identify technical risks early and balance model quality, reliability, product impact, and velocity. What Makes You a Great Fit Direct experience across AI engineering, ML engineering, applied AI, production ML systems, or AI infrastructure Experience as a technical lead, staff-level IC, engineering manager, or hybrid lead/manager for AI/ML engineering teams Track record of building and shipping meaningful AI systems in production or high-impact technical environments Strong hands-on technical ability, with comfort reviewing designs, debugging systems, and contributing directly when needed Experience working with LLMs, RL, agents, model evaluation, inference systems, optimization, or ML infrastructure Ability to create clarity in ambiguous technical areas and help teams move quickly without losing rigor Experience managing or mentoring engineers while maintaining close technical involvement Strong ownership mindset and ability to operate in a small, high-caliber team Bonus Points Experience applying agentic systems and AI to EDA, semiconductor workflows, circuits, hardware design, verification, or other advanced engineering domains Experience leading AI work in a startup, research-heavy, or zero-to-one product environment Experience hiring and scaling small, senior engineering teams Equal Employment Opportunity Statement Normal Computing is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status, or any other legally protected status. Accessibility Accommodations Normal Computing is committed to providing reasonable accommodations to individuals with disabilities. If you need assistance or an accommodation due to a disability, please let us know at accommodations@normalcomputing.com. Privacy Notice By submitting your application, you agree that Normal Computing may collect, use, and store your personal information for employment-related purposes in accordance with our Privacy Policy.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "AI engineering",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "ML engineering",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "applied AI",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "production ML systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "AI infrastructure",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "LLMs",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "RL",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "agents",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "model evaluation",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "inference systems",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "optimization",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "ML infrastructure",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "architecture",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "code review",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "debugging",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "system design",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "AI-native EDA",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "semiconductor domain complexity",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "EDA, semiconductor workflows, circuits, hardware design, verification",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "structured engineering workflows, formal specifications",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "lead a team of engineers",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "technical lead, staff-level IC, engineering manager, or hybrid lead/manager",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "hire, mentor, and develop strong engineers",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "track record of building and shipping meaningful AI systems in production",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "managing or mentoring engineers while maintaining close technical involvement",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "strong ownership mindset",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "experience leading AI work in a startup, research-heavy, or zero-to-one product environment",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "experience hiring and scaling small, senior engineering teams",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Proficiency with Python (or similar language) for building ML/AI systems",
+     "confidence": 0.7,
+     "why": "Applied AI/ML engineering roles building production systems and agents overwhelmingly use Python as the primary implementation language, though the posting never names a language."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with cloud infrastructure (AWS/GCP/Azure) for deploying ML inference systems",
+     "confidence": 0.55,
+     "why": "Building and shipping production ML/inference systems at a well-funded startup implies use of cloud platforms even though none is named explicitly."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work on-site or hybrid in New York City with distributed global teams across time zones",
+     "confidence": 0.6,
+     "why": "The company operates across NYC, Silicon Valley, London, Copenhagen, and Seoul, implying coordination across time zones and likely in-person presence in the NYC office."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort operating with limited process/structure typical of an early-stage, well-funded but still small startup",
+     "confidence": 0.65,
+     "why": "Company backed by $85M+ funding but described as a 'small, high-caliber team' implies startup-stage ambiguity and lack of mature process."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Basic familiarity with semiconductor/EDA concepts (e.g., circuit design, verification flows) to communicate effectively with domain experts",
+     "confidence": 0.55,
+     "why": "The role sits at intersection of AI and semiconductor domain complexity, and though listed as 'bonus,' the day-to-day work with EDA workflows implies some baseline domain literacy is practically necessary even if not explicitly required."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience setting engineering performance metrics/OKRs and reporting to executive leadership or investors",
+     "confidence": 0.5,
+     "why": "As a lead role at a VC-backed startup responsible for 'execution model' and 'operating rhythm,' there's implicit expectation of reporting progress to leadership/investors."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with CI/CD, testing, and code review tooling for engineering rigor",
+     "confidence": 0.5,
+     "why": "Role explicitly mentions 'code review' and 'engineering standards' which typically implies familiarity with standard software engineering tooling even though not explicitly named."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Prior experience recruiting and interviewing engineers (technical interviewing skills)",
+     "confidence": 0.6,
+     "why": "The role explicitly mentions hiring responsibilities for a scaling team, implying practical interviewing/recruiting skill not explicitly detailed in the text."
+    }
+   ]
+  },
+  {
+   "external_id": "9c486be3-fa00-46af-87c2-868568f7b49e",
+   "title": "AI Research Engineer",
+   "location": "New York City",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/NormalComputing/9c486be3-fa00-46af-87c2-868568f7b49e",
+   "collected": "2026-07-06",
+   "description": "About Normal Computing Normal Computing builds silicon that turns thermal noise from an obstacle into a computational resource. Conventional chips spend most of their energy forcing determinism onto physics; ours compute with it. Stochastic, in-memory, asynchronous: the result is 10-100× more AI inference per dollar, per watt. We co-design the full stack: AI-native EDA systems in production with the world's largest semiconductor companies, and the advanced ASICs they make possible. Backed by $85M+ from the world's leading deep-tech investors and built by scientists, engineers, and operators from the labs that built modern computing. Normal works as one team across New York, Silicon Valley, London, Copenhagen, and Seoul. We hire people who want the hardest version of their craft, across every discipline, at every seniority. The Role As an AI Research Engineer at Normal, you will push the frontier of agentic LLMs and reinforcement learning for our agentic code generation tool. You'll design and run experiments, build agents, curate datasets from complex technical documents such as chip specifications, and create rigorous evaluations. You'll write production-quality research code and work closely with engineering to ship improvements to customers. Leadership is not required here; impact through research and building is. What You'll Own Agent & RL Research: Design and implement multi-agent and RL approaches for agentic code generation and tool use. Research-to-Product: Build research prototypes that integrate with our platform; collaborate to productionize wins. Evaluation: Create evaluation suites: task specs, pass/fail checkers, coverage, cost/latency dashboards. Data Curation: Acquire and curate datasets from PDFs, logs, and tables; generate synthetic data where appropriate; maintain data cards and licensing. Experimental Rigor: Analyze experiments with disciplined ablations; document results and decisions. Field Awareness: Stay current on LLM agents, RL (offline/online, RLHF/RLAIF), constrained decoding, and program synthesis. What Makes You a Great Fit PhD in CS/AI/ML (or equivalent research experience) with publications ideally in multi-agent RL, agentic AI, or RL for language/code Strong Python and ML framework experience (PyTorch preferred; JAX/HF a plus) Demonstrated ability to turn research into working systems; reproducibility mindset (tests, seeds, configs, logging) Experience designing eval harnesses and success metrics for sequential/agentic tasks Comfortable with data acquisition and curation from documents and logs; good instincts about data quality and licenses Bonus Points Research on program synthesis/codegen, constrained decoding, or execution-based rewards Experience with offline RL from tool traces or human corrections Open-source contributions (e.g., CleanRL, RLlib, AutoGen, LangGraph, CrewAI, Transformers) Familiarity with semiconductor/chip domains or other complex technical specs Track record of shipping research to production and measuring impact Equal Employment Opportunity Statement Normal Computing is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status, or any other legally protected status. Accessibility Accommodations Normal Computing is committed to providing reasonable accommodations to individuals with disabilities. If you need assistance or an accommodation due to a disability, please let us know at accommodations@normalcomputing.com. Privacy Notice By submitting your application, you agree that Normal Computing may collect, use, and store your personal information for employment-related purposes in accordance with our Privacy Policy.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Design and implement multi-agent and RL approaches for agentic code generation and tool use",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Build research prototypes that integrate with platform",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Create evaluation suites: task specs, pass/fail checkers, coverage, cost/latency dashboards",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Acquire and curate datasets from PDFs, logs, and tables",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Generate synthetic data where appropriate",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Maintain data cards and licensing",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Analyze experiments with disciplined ablations",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Stay current on LLM agents, RL (offline/online, RLHF/RLAIF), constrained decoding, and program synthesis",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "PhD in CS/AI/ML (or equivalent research experience)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "publications ideally in multi-agent RL, agentic AI, or RL for language/code",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong Python",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "ML framework experience",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "PyTorch preferred",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "JAX/HF a plus",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Demonstrated ability to turn research into working systems",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "reproducibility mindset (tests, seeds, configs, logging)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience designing eval harnesses and success metrics for sequential/agentic tasks",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Comfortable with data acquisition and curation from documents and logs",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "good instincts about data quality and licenses",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Research on program synthesis/codegen, constrained decoding, or execution-based rewards",
+     "confidence": 0.8,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience with offline RL from tool traces or human corrections",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Open-source contributions (e.g., CleanRL, RLlib, AutoGen, LangGraph, CrewAI, Transformers)",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Familiarity with semiconductor/chip domains or other complex technical specs",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Track record of shipping research to production and measuring impact",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Leadership is not required here; impact through research and building is",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work with distributed/remote teams across multiple time zones (NY, Silicon Valley, London, Copenhagen, Seoul)",
+     "confidence": 0.6,
+     "why": "The posting states the company works as one team across five global offices, implying cross-timezone collaboration skills."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with cloud/distributed compute infrastructure for large-scale ML experimentation",
+     "confidence": 0.55,
+     "why": "RL and agentic LLM research at a hardware-focused deep-tech startup typically requires large-scale distributed training/inference infrastructure not explicitly mentioned."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort operating in a fast-paced, resource-constrained startup environment with ambiguous requirements",
+     "confidence": 0.5,
+     "why": "Small, well-funded but early-stage deep-tech startup (backed by $85M) implies high autonomy and adaptability expectations despite 'leadership not required' language."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with version control and collaborative software engineering workflows (e.g., Git, CI/CD)",
+     "confidence": 0.5,
+     "why": "Emphasis on 'production-quality research code' and working closely with engineering implies standard software engineering tooling not explicitly named."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Willingness to relocate to or work on-site in New York City",
+     "confidence": 0.4,
+     "why": "Location field specifies New York City as the job location, implying on-site or relocation expectation despite multi-office structure."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Security/IP-conscious handling of proprietary chip specification data",
+     "confidence": 0.45,
+     "why": "Because the company works with 'world's largest semiconductor companies' on proprietary chip specs, handling sensitive customer IP responsibly is implied."
+    }
+   ]
+  },
+  {
+   "external_id": "e81b27d7-9505-40fb-859c-0dcc2f404a3f",
+   "title": "AI Engineer",
+   "location": "New York City",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/NormalComputing/e81b27d7-9505-40fb-859c-0dcc2f404a3f",
+   "collected": "2026-07-06",
+   "description": "About Normal Computing Normal Computing builds silicon that turns thermal noise from an obstacle into a computational resource. Conventional chips spend most of their energy forcing determinism onto physics; ours compute with it. Stochastic, in-memory, asynchronous: the result is 10-100× more AI inference per dollar, per watt. We co-design the full stack: AI-native EDA systems in production with the world's largest semiconductor companies, and the advanced ASICs they make possible. Backed by $85M+ from the world's leading deep-tech investors and built by scientists, engineers, and operators from the labs that built modern computing. Normal works as one team across New York, Silicon Valley, London, Copenhagen, and Seoul. We hire people who want the hardest version of their craft, across every discipline, at every seniority. The Role As an AI Engineer at Normal, you will build production systems that understand large technical documents, like chip design specifications, and turn them into code. You'll ship real improvements to customers weekly while pushing the boundaries of what's possible in AI for hardware through reinforcement learning, agentic coding, and exceptional software engineering. What You'll Own End-to-End Development: Lead AI development from initial concept through production deployment and iteration. Document Understanding: Design and implement LLM-powered solutions that extract meaning from complex technical specifications. Agentic Systems: Handle multi-modal complexity and explore multi-agent and RL approaches for agentic code generation and tool use. Production Quality: Design strategies to manage latency, output variance, and graceful error handling at scale. Platform Integration: Collaborate with product and engineering teams to embed AI capabilities seamlessly into our platform. Mentorship: Guide junior engineers and establish best practices for AI development. What Makes You a Great Fit Previous experience delivering production AI systems involving language models, preferably involving document understanding and/or agentic workflows Solid software engineering skills with experience in distributed systems and production-grade code Proficiency in Python and modern ML frameworks (PyTorch, Hugging Face, transformers) Hands-on experience with prompt engineering, fine-tuning, and deploying large language models Ability to wrangle, clean, and preprocess large-scale, heterogeneous datasets Ability to explain complex AI concepts to both technical and non-technical stakeholders Bonus Points Experience deploying AI systems in mission-critical or high-stakes production environments Experience with cloud platforms (AWS, GCP, Azure) for large-scale AI infrastructure Research or applied experience with LLM agents, RL (offline/online, RLHF/RLAIF), constrained decoding, or program synthesis Open-source contributions or publications in AI/ML venues Skill in balancing cutting-edge innovation with production reliability and pragmatism Equal Employment Opportunity Statement Normal Computing is an Equal Opportunity Employer. We celebrate diversity and are committed to creating an inclusive environment for all employees. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, disability, veteran status, or any other legally protected status. Accessibility Accommodations Normal Computing is committed to providing reasonable accommodations to individuals with disabilities. If you need assistance or an accommodation due to a disability, please let us know at accommodations@normalcomputing.com. Privacy Notice By submitting your application, you agree that Normal Computing may collect, use, and store your personal information for employment-related purposes in accordance with our Privacy Policy.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Previous experience delivering production AI systems involving language models",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "document understanding and/or agentic workflows",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Solid software engineering skills",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "distributed systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "production-grade code",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Proficiency in Python",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "PyTorch",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Hugging Face",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "transformers",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "prompt engineering",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "fine-tuning",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "deploying large language models",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "wrangle, clean, and preprocess large-scale, heterogeneous datasets",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "explain complex AI concepts to technical and non-technical stakeholders",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Experience deploying AI systems in mission-critical or high-stakes production environments",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "cloud platforms (AWS, GCP, Azure)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "large-scale AI infrastructure",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "LLM agents",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "RL (offline/online, RLHF/RLAIF)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "constrained decoding",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "program synthesis",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Open-source contributions or publications in AI/ML venues",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Lead AI development from initial concept through production deployment",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Guide junior engineers",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "establish best practices for AI development",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "reinforcement learning",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "agentic coding",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "multi-agent and RL approaches for agentic code generation",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "manage latency, output variance, and graceful error handling at scale",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "chip design specifications",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or leading engineers despite no formal title of 'Senior' being used",
+     "confidence": 0.7,
+     "why": "The 'Mentorship' bullet asking to guide junior engineers implies a mid-to-senior level of experience even though the seniority field just says 'FullTime'."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with semiconductor/chip design terminology and workflows",
+     "confidence": 0.75,
+     "why": "The company builds AI-native EDA systems and ASICs, and the role involves parsing chip design specifications, implying some domain exposure to hardware/semiconductor concepts."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort working in a fast-paced, early-stage startup environment with ambiguity",
+     "confidence": 0.65,
+     "why": "Backed by $85M in funding and framed as building 'production systems' from scratch suggests a startup culture requiring adaptability and self-direction."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Ability to collaborate across distributed, multi-timezone teams (New York, Silicon Valley, London, Copenhagen, Seoul)",
+     "confidence": 0.7,
+     "why": "The posting states the company 'works as one team across' multiple global offices, implying need for remote/cross-timezone collaboration skills."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with version control and CI/CD pipelines for production ML deployment",
+     "confidence": 0.55,
+     "why": "The emphasis on 'production deployment and iteration' and 'production-grade code' implies standard DevOps/MLOps tooling knowledge not explicitly named."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work independently with minimal oversight given small early-stage team size",
+     "confidence": 0.5,
+     "why": "A deep-tech startup with a broad single 'AI Engineer' role covering full stack from R&D to deployment implies a lean team requiring high autonomy."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "company": "lodgify",
+ "ats_type": "lever",
+ "board_token": "lodgify",
+ "jobs": [
+  {
+   "external_id": "d99f7960-cf71-4fd9-b87a-08066b00d07e",
+   "title": "Senior AI Engineer",
+   "location": "Barcelona - Cataluña",
+   "remote": true,
+   "department": "AI",
+   "seniority": "Full-time Contrato Indefinido",
+   "url": "https://jobs.lever.co/lodgify/d99f7960-cf71-4fd9-b87a-08066b00d07e",
+   "collected": "2026-07-06",
+   "description": "⭐ Who we are\n\nLodgify is a fast-growing scale-up company leading the vacation rental industry. Backed by $30M in funding, our platform empowers property owners and managers worldwide to efficiently manage and grow their business through technology.\n\nHeadquartered in sunny Barcelona, we're now a team of 380+ people representing over 60 nationalities, united by a passion for transforming the future of short-term rentals.\n\n⭐ Role Overview\nWe are seeking a Senior AI Engineer specializing in LLMs to lead the design, evaluation, and deployment of production-grade generative AI systems. In this role, you will own end-to-end LLM solutions, from prototyping to scalable production, while establishing best practices in evaluation, reliability, and responsible AI.\n\n⭐ How will you make an impact?\nLead the design and development of LLM-powered applications (chatbots, copilots, agents, internal tools).\n\nOwn and evolve the LLM evaluation (evals) strategy, including designing gold-standard datasets and benchmarks, building automated eval pipelines and scoring systems and defining metrics for factuality, grounding, robustness, and user impact.\n\nDiagnose and resolve complex failure modes (hallucinations, retrieval issues, agent breakdowns).\n\nOptimize systems for latency, cost, scalability, and reliability in production.\n\nMentor junior engineers and guide best practices in LLM development and evaluation.\n\nCollaborate cross-functionally with product, data, and leadership to shape AI strategy.\n\nSet standards for responsible AI, including safety, bias mitigation, and observability.\n\n⭐ What makes you a great fit?\n5+ years of experience in software engineering, machine learning, and applied AI with a track record of driving projects to completion.\n\nStrong software engineering fundamentals (testing, modular design, dependency injection) in Python.\n\nA track record of taking AI and LLM-powered features from initial concept through deployment and long-term production maintenance.\n\nExperience implementing automated testing strategies for non-deterministic systems, and strong debugging and analytical skills for ambiguous model behavior.\n\nA strong understanding of prompt engineering and prompt lifecycle management, RAG architectures and retrieval evaluation, and LLM limitations and failure patterns.\n\nSolid experience in using Data Analytics techniques (SQL, analysis and visualizations) to inform Product decisions and delivery.\n\nA heavy product mindset to deeply understand our product and our customer needs to design the right solutions for them.\n\nStrong tech leadership and mentorship skills, and the ability to independently drive projects to completion.\n\nClear communication of trade-offs, risks, and system performance to stakeholders.\n\n⭐ How can you earn extra bonus points?\nProven experience driving ambiguous projects to completion, mentoring teams, and communicating complex technical risks to stakeholders.\n\nThe ability to design robust, production-grade evaluation at scale using advanced metrics and statistical validation.\n\nDeep expertise in model fine-tuning, adversarial red-teaming, and safety testing to protect the system from edge-case vulnerabilities.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "5+ years of experience in software engineering, machine learning, and applied AI",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "track record of driving projects to completion",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong software engineering fundamentals (testing, modular design, dependency injection)",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Python",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "taking AI and LLM-powered features from concept through deployment and long-term production maintenance",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "implementing automated testing strategies for non-deterministic systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "strong debugging and analytical skills for ambiguous model behavior",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "understanding of prompt engineering and prompt lifecycle management",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "RAG architectures and retrieval evaluation",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "LLM limitations and failure patterns",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Data Analytics techniques (SQL, analysis and visualizations)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "SQL",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "product mindset to understand product and customer needs",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Strong tech leadership and mentorship skills",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "ability to independently drive projects to completion",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Clear communication of trade-offs, risks, and system performance to stakeholders",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Lead the design and development of LLM-powered applications (chatbots, copilots, agents, internal tools)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Own and evolve the LLM evaluation (evals) strategy",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "designing gold-standard datasets and benchmarks",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "building automated eval pipelines and scoring systems",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "defining metrics for factuality, grounding, robustness, and user impact",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Diagnose and resolve complex failure modes (hallucinations, retrieval issues, agent breakdowns)",
+     "confidence": 0.92,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Optimize systems for latency, cost, scalability, and reliability in production",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Mentor junior engineers",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Collaborate cross-functionally with product, data, and leadership to shape AI strategy",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Set standards for responsible AI, including safety, bias mitigation, and observability",
+     "confidence": 0.92,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Proven experience driving ambiguous projects to completion, mentoring teams",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "communicating complex technical risks to stakeholders",
+     "confidence": 0.88,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "design robust, production-grade evaluation at scale using advanced metrics and statistical validation",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "deep expertise in model fine-tuning",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "adversarial red-teaming, and safety testing",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Proficiency with cloud infrastructure (AWS/GCP/Azure) for deploying and scaling ML/LLM services",
+     "confidence": 0.75,
+     "why": "Role requires deploying production-grade generative AI systems with scalability/cost optimization, which at a scale-up almost always runs on a major cloud provider."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with vector databases and embedding stores for RAG pipelines",
+     "confidence": 0.7,
+     "why": "Explicit mention of RAG architectures and retrieval evaluation implies hands-on use of vector DB tooling (e.g., Pinecone, Weaviate, FAISS)."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with LLM orchestration frameworks (e.g., LangChain, LlamaIndex)",
+     "confidence": 0.6,
+     "why": "Building chatbots/agents and managing prompt lifecycle typically involves standard LLM orchestration libraries not explicitly named."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with observability/monitoring tools for ML systems (e.g., Grafana, Datadog, or custom logging pipelines)",
+     "confidence": 0.6,
+     "why": "Posting mentions setting standards for observability of AI systems, implying practical tool experience to implement this."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to work with English as primary working language in a highly multinational team",
+     "confidence": 0.6,
+     "why": "Company describes 60+ nationalities and Barcelona HQ, implying English is the de facto working language despite Spanish location."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort working in a fast-paced, evolving startup/scale-up environment with shifting priorities",
+     "confidence": 0.65,
+     "why": "Description as a 'fast-growing scale-up' with $30M funding implies need for adaptability and comfort with ambiguity beyond just technical skills."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience leading or influencing hiring and technical interviews for AI team growth",
+     "confidence": 0.5,
+     "why": "Senior role expected to mentor and set best practices, which at a growing 380-person company often extends to involvement in team scaling/hiring."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Working knowledge of containerization and CI/CD pipelines for ML model deployment",
+     "confidence": 0.55,
+     "why": "Owning end-to-end deployment to production-grade systems implies familiarity with standard DevOps/MLOps tooling like Docker and CI/CD."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Understanding of GDPR and data privacy considerations for AI systems handling customer data",
+     "confidence": 0.55,
+     "why": "Company operates in EU (Barcelona) and handles property owner/customer data, implying compliance awareness for responsible AI work."
+    }
+   ]
+  }
+ ]
+}

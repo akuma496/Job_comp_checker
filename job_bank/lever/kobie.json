@@ -1,0 +1,767 @@
+{
+ "company": "kobie",
+ "ats_type": "lever",
+ "board_token": "kobie",
+ "jobs": [
+  {
+   "external_id": "3280d456-5db2-4070-a7eb-d879c17c1393",
+   "title": "Lead AI QA Engineer",
+   "location": "Bengaluru, Karnataka",
+   "remote": false,
+   "department": "Data Science",
+   "seniority": "Full-Time",
+   "url": "https://jobs.lever.co/kobie/3280d456-5db2-4070-a7eb-d879c17c1393",
+   "collected": "2026-07-06",
+   "description": "Join our India Tech Hub – Be among the first hires!\n\nKobie, a 35-year veteran of the loyalty industry, a multi-year Forrester Leader, and USA Top Workplace is expanding its global footprint by establishing a Tech Hub in India. Kobie partners with global brands to build deep connections with their customers through personalized, data-driven loyalty experiences and has a mission of growing enterprise value through loyalty. The Tech Hub will serve as a Global Capabilities Center for a broad range of technology roles, and this is your chance to play a pivotal role in shaping our presence in India. Join us as we continue to lead in loyalty, delivering innovative customer experiences for some of the world’s most recognized brands while working alongside some of the best and brightest in loyalty.\n\nHow you will make an impact\nDesign and build evaluation harnesses for agentic systems in Python — golden datasets, LLM-as-judge graders, multi-turn regression suites and trace-based assertions. In addition, develop framework to verify generated AI output.\n\nAuthor automated test suites for prompts, tools, structured outputs (Pydantic / JSON schema), retrieval pipelines (ETL Experience) and end-to-end agent workflows\n\nValidate guardrails around tool execution: auth scoping, input/output validation, PII and prompt-injection protections, and hallucination mitigation\n\nWire evaluations into CI using Dataiku Evaluations, GitHub Actions or Jenkins so every change is graded against quality, safety and cost SLOs before it ships\n\nBuild observability into testing by instrumenting traces with LangSmith, Langfuse, MLflow or OpenTelemetry and triaging production drift back into the eval harness\n\nOwn quality end-to-end — define release criteria, run pre-prod and shadow tests, and partner with engineering to root-cause and fix regressions quickly\n\nPartner with data engineers on Snowflake-backed retrieval testing patterns (Cortex Analyst and Cortex Search Services) and with platform teams on observability, security and cost\n\nHelp shape internal QA standards for AI & Data engineering as the stack evolves, contributing to design reviews and sharing knowledge across the India and U.S. teams\n\nParticipate in a collaborative DevOps environment, working closely with developers, AI engineers, Data Engineers, DBAs and product partners across environments\n\nIn your first 90 days\n\nBy the end of your first 90 days, you will have stood up at least one production-grade evaluation harness — golden dataset, LLM-as-judge graders and regression suite — wired into CI for an internal agent. You will have automated trace-based assertions running against staging traffic, a clear quality scorecard for at least one shipped agent, and a clear opinion about what our next testing investment should be.\n\nWhat you need to be successful\n3+ years of professional QA / SDET experience, with production experience automating tests for backend services or data pipelines\n\n1+ years of hands-on experience testing LLM or AI features in production: prompt regression, tool / function-call validation, structured outputs and RAG correctness\n\nWorking knowledge of evaluation frameworks such as RAGAS, DeepEval, LangSmith, Langfuse or comparable LLM-as-judge tooling\n\nStrong Python and PyTest skills; solid SQL skills and comfort with at least one cloud platform (AWS, Azure or GCP)\n\nFluency with Git, Docker, REST APIs and at least one CI tool (GitHub Actions, Jenkins, GitLab CI or CircleCI)\n\nSolid understanding of data security and responsible AI practices, particularly in PCI-compliant or regulated environments\n\nProven ability to work independently and within a team, managing priorities across concurrent projects and time zones\n\nStrong written and verbal communication skills; able to work effectively with both technical and non-technical stakeholders\n\nA bachelor’s degree is not required — equivalent practical experience (including bootcamps, self-taught work, career changes or non-CS technical degrees) counts\n\nBonus Skills:\n\nHands-on experience with Dataiku DSS (Python / SQL recipes, scenarios, code environments, the dataiku and dataikuapi clients) or Dataiku Evaluations\n\nExperience with Dataiku LLM Mesh, Knowledge Banks, Prompt Studio, or Visual / Code Agents\n\nExperience with Snowflake, Snowpark, or Snowflake Cortex (Search, Analyst, Agents)\n\nExperience with red-teaming, prompt-injection testing or adversarial test generation for LLMs\n\nFamiliarity with multi-agent patterns: supervisor / router, subagent / handoff, reflection, human-in-the-loop\n\nExperience with performance and load testing tools such as Locust, JMeter or k6\n\nISTQB, AI Testing or comparable QA certification\n\nExperience in loyalty, martech, adtech or a comparable data-rich B2B domain",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Design and build evaluation harnesses for agentic systems in Python",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "golden datasets, LLM-as-judge graders, multi-turn regression suites and trace-based assertions",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "develop framework to verify generated AI output",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Author automated test suites for prompts, tools, structured outputs",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Pydantic / JSON schema",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "retrieval pipelines (ETL Experience)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "end-to-end agent workflows",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Validate guardrails around tool execution: auth scoping, input/output validation, PII and prompt-injection protections, and hallucination mitigation",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Wire evaluations into CI using Dataiku Evaluations, GitHub Actions or Jenkins",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "instrumenting traces with LangSmith, Langfuse, MLflow or OpenTelemetry",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Own quality end-to-end — define release criteria, run pre-prod and shadow tests",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "partner with engineering to root-cause and fix regressions quickly",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Snowflake-backed retrieval testing patterns (Cortex Analyst and Cortex Search Services)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Help shape internal QA standards for AI & Data engineering",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "contributing to design reviews and sharing knowledge across the India and U.S. teams",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Participate in a collaborative DevOps environment",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "3+ years of professional QA / SDET experience",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "production experience automating tests for backend services or data pipelines",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "1+ years of hands-on experience testing LLM or AI features in production",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "prompt regression, tool / function-call validation, structured outputs and RAG correctness",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Working knowledge of evaluation frameworks such as RAGAS, DeepEval, LangSmith, Langfuse",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "LLM-as-judge tooling",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong Python and PyTest skills",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "solid SQL skills",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "comfort with at least one cloud platform (AWS, Azure or GCP)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Fluency with Git, Docker, REST APIs",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "at least one CI tool (GitHub Actions, Jenkins, GitLab CI or CircleCI)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Solid understanding of data security and responsible AI practices",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "PCI-compliant or regulated environments",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Proven ability to work independently and within a team, managing priorities across concurrent projects and time zones",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong written and verbal communication skills",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Hands-on experience with Dataiku DSS (Python / SQL recipes, scenarios, code environments, the dataiku and dataikuapi clients) or Dataiku Evaluations",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Experience with Dataiku LLM Mesh, Knowledge Banks, Prompt Studio, or Visual / Code Agents",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Experience with Snowflake, Snowpark, or Snowflake Cortex (Search, Analyst, Agents)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience with red-teaming, prompt-injection testing or adversarial test generation for LLMs",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Familiarity with multi-agent patterns: supervisor / router, subagent / handoff, reflection, human-in-the-loop",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Experience with performance and load testing tools such as Locust, JMeter or k6",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "ISTQB, AI Testing or comparable QA certification",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Experience in loyalty, martech, adtech or a comparable data-rich B2B domain",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to mentor and set technical direction for a QA function being built from scratch in a new office, given this is one of the first hires in the India Tech Hub",
+     "confidence": 0.75,
+     "why": "Title is 'Lead' and posting emphasizes 'be among the first hires' establishing a new Tech Hub, implying the person must build and lead QA practices without established local precedent."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort operating with significant autonomy and ambiguity due to lack of established local processes/infrastructure",
+     "confidence": 0.7,
+     "why": "Being an early hire in a newly established Global Capabilities Center implies limited existing local support structures, requiring self-direction."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to collaborate across significant time zone differences with US-based teams (e.g., overlapping hours or asynchronous communication practices)",
+     "confidence": 0.6,
+     "why": "Posting mentions 'sharing knowledge across the India and U.S. teams' and 'managing priorities across concurrent projects and time zones,' implying cross-timezone collaboration expectations for a Bengaluru-based role serving a US company."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Awareness of PCI-DSS compliance requirements given the loyalty/rewards industry context",
+     "confidence": 0.65,
+     "why": "Company is in the loyalty industry (often involving payment/rewards data) and posting mentions 'PCI-compliant or regulated environments,' implying familiarity with financial/loyalty data compliance beyond generic security."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or upskilling other QA engineers as the India team grows",
+     "confidence": 0.55,
+     "why": "Being a 'Lead' role at a newly formed hub implies future team growth and the need to onboard/train subsequent hires, even though not explicitly stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to work with enterprise-scale client data pipelines given Kobie partners with 'global brands'",
+     "confidence": 0.4,
+     "why": "Company context ('partners with global brands') implies handling large-scale, high-stakes production data pipelines requiring robustness beyond typical startup scale."
+    }
+   ]
+  },
+  {
+   "external_id": "9fe1a825-9232-4ce5-b196-8a462486f884",
+   "title": "Lead AI Engineer",
+   "location": "Bengaluru, Karnataka",
+   "remote": false,
+   "department": "Data Science",
+   "seniority": "Full-Time",
+   "url": "https://jobs.lever.co/kobie/9fe1a825-9232-4ce5-b196-8a462486f884",
+   "collected": "2026-07-06",
+   "description": "Join our India Tech Hub – Be among the first hires!\n\nKobie, a 35-year veteran of the loyalty industry, a multi-year Forrester Leader, and USA Top Workplace is expanding its global footprint by establishing a Tech Hub in India. Kobie partners with global brands to build deep connections with their customers through personalized, data-driven loyalty experiences and has a mission of growing enterprise value through loyalty. The Tech Hub will serve as a Global Capabilities Center for a broad range of technology roles, and this is your chance to play a pivotal role in shaping our presence in India. Join us as we continue to lead in loyalty, delivering innovative customer experiences for some of the world’s most recognized brands while working alongside some of the best and brightest in loyalty.\n\nHow You Will Make An Impact\nSpec Authoring & Hard Implementation\n\nAuthor per-feature implementation specs (problem framing, approach, module/file map, contracts touched, test plans) at a rigor level code agents and engineers can build against without re-deriving design intent\n\nShip the hardest implementation work yourself — the human-in-the-loop routing, the public/private gateway access controls, the early agent harnesses\n\nBring strong design agency: name the implementation tradeoffs, surface gaps in upstream architectural specs, push back when an approach won't hold up in production\n\nOversight & Reliability\n\nDesign and implement the human-in-the-loop routing system: queue mechanics, reviewer assignment, back-pressure handling, run resumption semantics\n\nImplement the execution wrapper that enforces human-in-the-loop polices at execution time\n\nBuild the safeguards — refusal policies, prompt-injection protections, public/private MCP exposure controls — that make our agents safe to deploy at scale\n\nMentorship & Review\n\nReview PRs (human- and code-agent-authored) at a depth that builds shared judgment about what good agent code looks like\n\nMentor engineers through hard implementation problems; close gaps in the team's shared knowledge\n\nSet the standard for what we ship — and what we refuse to ship\n\nIn Your First 90 Days\n\nBy the end of your first 90 days, you'll have authored at least two per-feature implementation specs, shipped one load-bearing piece of the platform end-to-end yourself (likely the HITL routing or the execution wrapper), and reviewed enough PRs to have a clear point of view on where our cloud-agent dispatch model is producing good code and where it isn't.\n\nWhat You Need To Be Successful\n6+ years of professional Python with deep production experience operating services, not just shipping them\n\n2+ years operating LLM systems in production: prompt/context engineering, tool/function calling, structured outputs, RAG, evaluation, observability\n\nDemonstrated experience implementing oversight mechanisms — human-in-the-loop routing, refusal policies, autonomy boundaries — in systems where the cost of an agent error is real\n\nStrong written communication: you'll be authoring implementation specs that other engineers (and code agents) build against, and the spec is the work\n\nExtensive knowledge of LangChain/LangGraph — or a comparable framework like AgentCore Strands, CrewAI, or Semantic Kernel — and a clear view of when to use which\n\nExperience with LLM observability tools: Amazon CloudWatch, LangSmith, Langfuse, MLflow, or OpenTelemetry\n\nExperience designing evaluation frameworks (RAGAS, DeepEval, LLM-as-judge, multi-turn regression)\n\nSolid SQL, fluency with at least one cloud platform (AWS preferred), Git, Docker, and modern API frameworks\n\nA hands-on disposition — you want to ship the hard parts yourself, not just write specs about them\n\nExperience reviewing code authored by junior engineers, contractors, or AI agents — and giving feedback that produces better code next time\n\nA considered view on the failure modes of overusing AI — cognitive offloading, organizational skill loss, agent-mediated drift in decision-making — and the conviction to design against them\n\nA bachelor's degree is not required. Equivalent practical experience — including bootcamps, self-taught work, career changes, or non-CS technical degrees — counts.\n\nNice To Have\n\nHands-on experience with Amazon Bedrock and/or AgentCore as a developer: runtime, gateways, memory, policy, guardrails, observability, evaluations, optimizations\n\nExperience with Snowflake, Snowpark, or Snowflake Cortex\n\nExperience in loyalty, martech, adtech, or a comparable data-rich B2B domain",
+   "requirements": [
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to operate effectively as one of the first engineering hires in a new regional office, including establishing local engineering practices with minimal existing infrastructure",
+     "confidence": 0.75,
+     "why": "Posting emphasizes 'be among the first hires' in a new India Tech Hub, implying founding-team responsibilities beyond just coding"
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Comfort with asynchronous, cross-timezone collaboration with US-based stakeholders and engineering teams",
+     "confidence": 0.7,
+     "why": "Location is Bengaluru while the company (Kobie) is US-based, implying need to coordinate across India/US time zones"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring and setting technical standards for a still-forming team without established senior leadership on-site",
+     "confidence": 0.65,
+     "why": "As an early India hire with 'Lead' title and mentorship duties, the candidate must build team culture and standards from scratch"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with data privacy and compliance considerations relevant to handling loyalty/customer PII data for global brand clients",
+     "confidence": 0.55,
+     "why": "Company works with global brands on customer loyalty data, implying handling of sensitive customer data subject to privacy regulations"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work independently with significant autonomy and ambiguity, given lack of established senior technical leadership locally",
+     "confidence": 0.6,
+     "why": "Being an early hire in a new Global Capabilities Center implies limited local oversight/support structure"
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience building or maintaining CI/CD pipelines to support agent code review and deployment at scale",
+     "confidence": 0.5,
+     "why": "Heavy emphasis on reviewing code-agent PRs and shipping production systems implies need for automated pipelines beyond just Git/Docker mentioned"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to influence and align distributed stakeholders (architects, PMs) despite being in a different geography/time zone from headquarters",
+     "confidence": 0.55,
+     "why": "Role requires pushing back on upstream architectural specs while based in India Tech Hub separate from US HQ"
+    }
+   ]
+  },
+  {
+   "external_id": "d14582bd-64a2-439e-a7e3-a50ce7270a3d",
+   "title": "AI Engineer",
+   "location": "St. Petersburg, Florida",
+   "remote": true,
+   "department": "Innovation",
+   "seniority": "Full-Time",
+   "url": "https://jobs.lever.co/kobie/d14582bd-64a2-439e-a7e3-a50ce7270a3d",
+   "collected": "2026-07-06",
+   "description": "Join a National Top Workplace\n\nNamed a Top Workplace in the USA and Top Remote Workplace, Kobie is where the best minds in loyalty come together, driven by passion and innovation. We’re always looking for talented individuals who are ready to join a collaborative, growth-focused culture. As a partner to some of the world’s most recognized brands, we are leaders in loyalty, helping brands build lasting emotional connections with their consumers.\n\nJoin Us from Anywhere\nWhile our headquarters are nestled in sunny St. Petersburg, Florida, Kobie embraces a flexible work environment, offering teammates the freedom to work remotely. We understand the importance of work-life balance and support our team with:\n\n· Flexible Time Off to recharge when needed\n· Nine Company-Wide Holidays\n· A diverse suite of benefits prioritizing your growth, development, and personal well-being\n\nDiscover more about our perks and benefits here.\n\nKobie is a values-led organization where we believe that everyone is a leader, regardless of their position or role.\n\nAbout the team and what we’ll build together\nKobie runs some of the largest loyalty programs in the world. We're building an internal agent platform on Amazon AgentCore that automates analyst workflows, surfaces insights from program data in Snowflake, and gives our teams and clients an LLM-native way to work with complex loyalty logic.\nWe're looking for a hands-on AI Engineer to ship on that platform: building agent harnesses, writing the tools those agents call, and owning the reliability and evaluation of what goes to production. This is not a research role. You'll prototype, ship, monitor, and iterate on features used by real teams\nOur team tends to be people who reason carefully, ship working code,and pick up new tools without a lot of handholding. There’s no single path into this role. We value the impact of what you’ve built and your track record of building things that hold up.\n\nHow you will make an impact\nAgent Development\nBuild agent harnesses in Python using LangChain and LangGraph, including tool-calling, structured outputs (Pydantic/JSON schema), retries, streaming, and memory\nPackage agent harnesses for the AgentCore Runtime with appropriate context, tools, skills, and subagents that fit cleanly into production flows and scenarios\nWrite the tools and skills agents use API integrations, SQL queries against Snowflake, Snowflake backed knowledge retrieval with clear contracts and Pydantic validation\nEvaluation and Reliability\nBuild evaluation harnesses (golden datasets, LLM-as-judge, regression suites) using AgentCore Evaluations, and wire them into CI\nImplement guardrails around tool execution: auth scoping, input/output validation, PII and prompt-injection protections, and hallucination mitigation\nYou own what you ship: prototype, deploy through Amazon AgentCore, monitor traces, and fix it when it breaks\nCollaboration\nPartner with data engineers on Snowflake backed retrieval patterns (Cortex Analyst and Cortex Search Services)\nContribute to refining our internal engineering patterns as the stack evolves\n\nWhat you need to be successful\nRequired\n3+ years of professional Python, with production experience building and operating services\n1+ years of hands-on work with LLMs in production: prompt/context engineering, tool/function calling, structured outputs, RAG\nWorking knowledge of LangChain/LangGraph or a comparable framework like AgentCore Strands, CrewAI, or Semantic Kernel\nExperience with LLM observability tools: Amazon CloudWatch, LangSmith, Langfuse, MLflow, or OpenTelemetry\nExperience designing evaluation frameworks (MLFlow, DeepEval, LLM-as-judge, multi-turn regression)\nFluency with Git, Docker, and modern API frameworks\nClear written communication and the judgment to know when something is ready to ship\nA bachelor's degree is not required. Equivalent practical experience: including bootcamps, self-taught work, career changes, or non-CS technical degrees counts.\n\nStrongly Preferred\nHands-on experience with Amazon Bedrock and/or AgentCore as a developer: runtime, gateways, memory, policy, guardrails, observability, awscli, evaluations\nExperience with Snowflake, Snowpark, or Snowflake Cortex\nFluency in writing and reading SQL, as well as understanding semantic models.\nFamiliarity with multi-agent patterns: supervisor/router, subagent/handoff, reflection, human-in-the-loop\nA considered view on where agents should and shouldn't act and comfort pushing back when \"let's add an agent\" isn't the right answer\nExperience in Loyalty, MarTech, AdTech, or a comparable data rich B2B domain",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "3+ years of professional Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "production experience building and operating services",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "1+ years of hands-on work with LLMs in production",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "prompt/context engineering",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "tool/function calling",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "structured outputs",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "RAG",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LangChain/LangGraph",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "AgentCore Strands",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "CrewAI",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Semantic Kernel",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Amazon CloudWatch",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LangSmith",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Langfuse",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "MLflow",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "OpenTelemetry",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "designing evaluation frameworks",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "DeepEval",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "LLM-as-judge",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "multi-turn regression",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Git",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Docker",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "modern API frameworks",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Clear written communication",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "judgment to know when something is ready to ship",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "A bachelor's degree is not required",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Amazon Bedrock and/or AgentCore as a developer",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "runtime, gateways, memory, policy, guardrails, observability, awscli, evaluations",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Snowflake, Snowpark, or Snowflake Cortex",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Fluency in writing and reading SQL",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "understanding semantic models",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "multi-agent patterns: supervisor/router, subagent/handoff, reflection, human-in-the-loop",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Experience in Loyalty, MarTech, AdTech, or a comparable data rich B2B domain",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Build agent harnesses in Python using LangChain and LangGraph",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "tool-calling, structured outputs (Pydantic/JSON schema), retries, streaming, and memory",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Pydantic",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Package agent harnesses for the AgentCore Runtime",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "SQL queries against Snowflake",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Snowflake backed knowledge retrieval",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Build evaluation harnesses (golden datasets, LLM-as-judge, regression suites)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "AgentCore Evaluations",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "wire them into CI",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "guardrails around tool execution: auth scoping, input/output validation, PII and prompt-injection protections, and hallucination mitigation",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "deploy through Amazon AgentCore, monitor traces",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Cortex Analyst and Cortex Search Services",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with AWS cloud infrastructure and IAM/security practices beyond just AgentCore",
+     "confidence": 0.6,
+     "why": "The platform is built entirely on Amazon AgentCore/Bedrock, implying broader AWS ecosystem competency (IAM, networking, deployment) is needed even though only AgentCore specifics are mentioned."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Understanding of data privacy and PII handling regulations relevant to loyalty/marketing data",
+     "confidence": 0.55,
+     "why": "Company handles large-scale consumer loyalty program data and posting mentions PII protections, implying awareness of privacy compliance norms for consumer data."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work independently with minimal oversight and mentor or influence engineering practices despite being an individual contributor",
+     "confidence": 0.65,
+     "why": "Small 'Innovation' department building a new internal platform with statement 'no single path into this role' and 'pick up new tools without a lot of handholding' implies senior-level autonomy and informal leadership expectations despite non-senior title."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort working in a distributed/remote-first team with asynchronous collaboration",
+     "confidence": 0.5,
+     "why": "Company explicitly embraces remote work culture ('Join Us from Anywhere'), implying need for strong async communication and self-management skills."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Experience owning production incident response and on-call-like monitoring for AI systems",
+     "confidence": 0.6,
+     "why": "Posting states 'you own what you ship...monitor traces and fix it when it breaks' on a small Innovation team, implying informal on-call responsibility typical of small teams shipping production systems."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Basic familiarity with CI/CD pipeline tooling (e.g., GitHub Actions, Jenkins) for wiring evaluation suites",
+     "confidence": 0.55,
+     "why": "Requirement to 'wire evaluation harnesses into CI' implies practical experience with a CI/CD system, though no specific tool is named."
+    }
+   ]
+  }
+ ]
+}

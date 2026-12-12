@@ -1,0 +1,223 @@
+{
+ "company": "zapier",
+ "ats_type": "ashby",
+ "board_token": "zapier",
+ "jobs": [
+  {
+   "external_id": "38434b88-086c-424b-8d18-8d006e0b71b8",
+   "title": "Engineer, Applied AI",
+   "location": "NAMER",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/zapier/38434b88-086c-424b-8d18-8d006e0b71b8",
+   "collected": "2026-07-06",
+   "description": "AI at Zapier At Zapier , we build and use automation every day to make work more efficient, creative, and human. So if you’re using AI tools while applying here - that’s great! We just ask that you use them responsibly and transparently . Check out our guidance on How to Collaborate with AI During Zapier’s Hiring Process , including how to use AI tools like ChatGPT, Claude, Gemini, or others during our hiring process - and when not to. Hi there! Are you excited about building the platform that makes AI and machine learning development faster, safer, and more reliable across an entire company? We’re thrilled to invite you to join Zapier’s AI Platform team as an Applied AI Engineer ! As a key member of this team, you’ll help build and evolve the shared infrastructure that powers AI and ML development across Zapier. The AI Platform team owns the common foundations that product and engineering teams rely on when building with machine learning and generative AI - including systems like our LLM proxy server , observability tooling , and ML Ops platform capabilities . This is a highly leveraged role. Rather than building a single end-user feature, you’ll create the core systems, tooling, and standards that many teams use as their baseline for shipping intelligent products and internal AI-powered workflows. You’ll work at the intersection of platform engineering, applied AI, and developer experience to make it easier for teams across Zapier to build with LLMs and ML systems in a scalable, secure, and production-ready way. Your work will focus heavily on LLM Ops and ML Ops : improving how models are accessed, monitored, evaluated, deployed, governed, and operated in production. You’ll help define the paved road for teams building with AI at Zapier. If you’re passionate about large language models, machine learning systems, developer platforms, and building tools that help other engineers move faster, we’d love to meet you! If you’re interested in advancing your career at a fast-growing, profitable, impact-driven company, then read on… Our Commitment to Applicants Culture and Values at Zapier Zapier Guide to Remote Work Zapier Code of Conduct Diversity and Inclusivity at Zapier Even though our job description may seem like we're looking for a specific candidate, the role inevitably ends up tailored to the person who applies and joins. Regardless of how well you feel you fit our description, we encourage you to apply if you meet these criteria: About You You have 4+ years of experience in software engineering , including experience building and operating production AI/ML systems. You bring solid engineering fundamentals, good communication skills, and a desire to build reliable systems that others can depend on. You have at least 1 year of experience in LLM Ops , ML Ops , or adjacent platform/infrastructure work. You’re interested in the practical challenges of operating these systems, including reliability, performance, safety, and cost. You have experience contributing to backend systems, developer tooling, internal platforms, or infrastructure that supports other engineers. You enjoy simplifying complex workflows and improving how teams build and ship software. You have experience of working through the full lifecycle of building, testing, deploying, and scaling ML/ LLM architectures. You are thoughtful about engineering trade-offs and are developing a strong understanding of how to balance reliability, latency, cost, quality, and maintainability in production systems. You enjoy working collaboratively and learning from others. You’re excited to partner with more senior engineers and cross-functional teams to build reusable platform capabilities that make AI and ML development easier across the company. You embody our values. At Zapier, our values are at the heart of how we work together and how we think about our customers. In our remote setting, they help develop trust and ensure we work and collaborate to democratize automation. Things You’ll Do Contribute to shared AI Platform capabilities that support teams building with machine learning and generative AI across Zapier. You will work mostly in TypeScript & Python . Experience isn’t strictly required, but it is a big plus. Comfort with typed languages and modern backend practices is a must. Help develop and maintain core services such as our LLM proxy server , platform APIs, and reusable tooling that standardize how teams access and operate models in production. Build and improve parts of our LLM Ops and ML Ops stack, including observability, monitoring, evaluation workflows, and operational tooling. Help design and implement systems that improve the performance, reliability, safety, and cost efficiency of AI-powered experiences. Collaborate closely with engineers across product, infra, and data teams to ensure our AI components are reusable, well-documented, and easy to adopt company-wide. Evaluate emerging tools, models, and patterns in the AI ecosystem, and help determine which ones should be incorporated into Zapier’s shared platform. Application Deadline: The anticipated application window is 30 days from the date job is posted, unless the number of applicants requires it to close sooner or later, or if the position is filled. Even though we’re an all-remote company, we still need to be thoughtful about where we have Zapiens working. Check out this resource for a list of countries where we currently cannot have Zapiens permanently working.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "4+ years of experience in software engineering",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "experience building and operating production AI/ML systems",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "at least 1 year of experience in LLM Ops, ML Ops, or adjacent platform/infrastructure work",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "experience contributing to backend systems, developer tooling, internal platforms, or infrastructure",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "experience working through full lifecycle of building, testing, deploying, and scaling ML/LLM architectures",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "thoughtful about engineering trade-offs",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "understanding of balancing reliability, latency, cost, quality, and maintainability",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "work mostly in TypeScript & Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "comfort with typed languages and modern backend practices",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LLM proxy server",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "observability tooling",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "ML Ops platform capabilities",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "LLM Ops and ML Ops",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "platform engineering",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "developer experience",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "help develop and maintain core services such as LLM proxy server, platform APIs",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "build and improve LLM Ops and ML Ops stack, including observability, monitoring, evaluation workflows",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "design and implement systems that improve performance, reliability, safety, and cost efficiency",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "collaborate closely with engineers across product, infra, and data teams",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "evaluate emerging tools, models, and patterns in the AI ecosystem",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "partner with more senior engineers and cross-functional teams",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with cloud infrastructure platforms (e.g., AWS/GCP/Azure) for deploying and scaling ML services",
+     "confidence": 0.7,
+     "why": "Role builds production ML/LLM infrastructure (proxy servers, observability, ML Ops), which almost always requires deploying on a major cloud provider even though none is named explicitly."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with containerization and orchestration tools (Docker, Kubernetes)",
+     "confidence": 0.65,
+     "why": "Building shared platform services and ML Ops tooling for company-wide use implies standard containerized deployment practices, not stated in posting."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with monitoring/observability stacks (e.g., Datadog, Prometheus, Grafana)",
+     "confidence": 0.6,
+     "why": "Posting explicitly mentions 'observability tooling' as an owned system, implying hands-on experience with common observability tooling stacks."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to participate in an on-call rotation to support production AI platform services",
+     "confidence": 0.6,
+     "why": "Owning shared infrastructure that many teams depend on for production systems typically requires on-call support even though not explicitly mentioned."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Understanding of API design and versioning best practices for internal developer platforms",
+     "confidence": 0.55,
+     "why": "The role involves building 'platform APIs' used company-wide, implying need for solid API design skills beyond what's explicitly stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience working in a fully remote, asynchronous collaboration environment",
+     "confidence": 0.5,
+     "why": "Zapier is described as an all-remote company (location NAMER, remote work references), implying candidates must be comfortable with async remote collaboration norms not explicitly detailed as a skill requirement."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Knowledge of security and data governance practices for handling model access and sensitive data",
+     "confidence": 0.55,
+     "why": "Mentions of 'governed' and 'secure' AI systems for company-wide use imply an unstated need for security/compliance domain knowledge."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience with vector databases or embedding storage systems",
+     "confidence": 0.4,
+     "why": "Building LLM Ops infrastructure for generative AI workflows commonly requires embedding/vector store knowledge, implied by the broader LLM platform scope though not stated."
+    }
+   ]
+  }
+ ]
+}

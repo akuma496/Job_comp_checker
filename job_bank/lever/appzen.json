@@ -1,0 +1,251 @@
+{
+ "company": "appzen",
+ "ats_type": "lever",
+ "board_token": "appzen",
+ "jobs": [
+  {
+   "external_id": "a280ec03-9d0e-4a08-84ef-0bab09cc61c4",
+   "title": "AI Engineer",
+   "location": "San Jose, California",
+   "remote": false,
+   "department": "AI Engineering",
+   "seniority": "Full-time",
+   "url": "https://jobs.lever.co/appzen/a280ec03-9d0e-4a08-84ef-0bab09cc61c4",
+   "collected": "2026-07-06",
+   "description": "AppZen is the leader in autonomous spend-to-pay software. Its patented artificial intelligence accurately and efficiently processes information from thousands of data sources so that organizations can better understand enterprise spend at scale to make smarter business decisions. It seamlessly integrates with existing accounts payable, expense, and card workflows to read, understand, and make real-time decisions based on your unique spend profile, leading to faster processing times and fewer instances of fraud or wasteful spend. Global enterprises, including one-third of the Fortune 500, use AppZen’s invoice, expense, and card transaction solutions to replace manual finance processes and accelerate the speed and agility of their businesses.\n\nAt AppZen, we value candidates who are actively using AI tools to enhance productivity, automate repetitive tasks, and solve problems more efficiently. Across all roles, we are looking for team members who leverage AI in meaningful ways to drive impact in their work.\n\nTo learn more, visit us at www.appzen.com.\n\nWe are looking for an AI Engineer to help build and scale our next-generation AI platform, with a strong focus on agentic systems. In this role, you’ll design and develop intelligent agents powered by LLMs—leveraging tool calling, orchestration frameworks, and advanced context management to enable reasoning, planning, and autonomous decision-making across complex workflows. You’ll work hands-on with modern agentic stacks (e.g., LangGraph, Autogen), asynchronous and streaming architectures, and production-grade observability to bring scalable, real-world AI systems to life. If you’re passionate about pushing the boundaries of agentic AI and building systems that operate reliably in production, AppZen offers a high-impact environment to do just that.\n\nMust-Have:\nExperience working on Agentic systems using LLMs, tool calling, model context protocol, tracing observability tools.\nFamiliarity with Agent orchestration frameworks such as LangGraph, Autogen, or others.\nMust be a power user of Agentic coding tools like Claude Code, Cursor, Codex.\nDeep understanding of working on asynchronous and streaming system architectures for chat bots and asynchronous agents. Familiarity with tools such as Temporal, and either Python or GO programming languages.\nSolid understanding of machine learning fundamentals, and familiar with standard algorithms and techniques\nAbility to analyze a wide variety of data: structured and unstructured, observational and experimental, to drive system designs and product implementations\nEnsure data quality throughout all stages of acquisition and processing, including such areas as data sourcing/collection, ground truth generation, normalization, transformation, cross-lingual alignment/mapping, etc.\nManage your own process: identify and execute on high impact projects, triage external requests, and make sure you bring projects to conclusion in time for the results to be useful\nExcellent written and verbal technical communication skills; communicate proposals and results in a clear manner backed by data and coupled with actionable conclusions to drive business decisions\nBS/MS or equivalent experience in Computer Science, Engineering, Machine Learning, or other relevant technical field\nMust have 5+ years of industry experience\n\nNice-to-Have:\nFamiliarity with data engineering concepts like data warehouses, streaming data. Specifics like Redshift or Spark are needed.\nInfrastructure engineering and/or devops knowledge on systems such as Kubernetes, AWS.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience working on Agentic systems using LLMs",
+     "confidence": 0.99,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "tool calling",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "model context protocol",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "tracing observability tools",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Agent orchestration frameworks such as LangGraph, Autogen, or others",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "power user of Agentic coding tools like Claude Code, Cursor, Codex",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "asynchronous and streaming system architectures for chat bots and asynchronous agents",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Temporal",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Python",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "GO programming languages",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Solid understanding of machine learning fundamentals",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "familiar with standard algorithms and techniques",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Ability to analyze a wide variety of data: structured and unstructured, observational and experimental",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Ensure data quality throughout all stages of acquisition and processing",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "data sourcing/collection, ground truth generation, normalization, transformation, cross-lingual alignment/mapping",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Manage your own process: identify and execute on high impact projects",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "triage external requests, and bring projects to conclusion in time",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Excellent written and verbal technical communication skills",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "BS/MS or equivalent experience in Computer Science, Engineering, Machine Learning, or other relevant technical field",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "5+ years of industry experience",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "data engineering concepts like data warehouses, streaming data",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Redshift",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Spark",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Infrastructure engineering and/or devops knowledge",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Kubernetes",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "AWS",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with cloud infrastructure (likely AWS) for deploying and scaling AI/agentic systems",
+     "confidence": 0.55,
+     "why": "Nice-to-have mentions AWS/Kubernetes, and 'scale' language plus production-grade systems implies cloud deployment even though not a must-have explicitly tied to core role."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "On-call or production support responsibilities for live AI systems",
+     "confidence": 0.55,
+     "why": "Emphasis on 'production-grade observability' and 'systems that operate reliably in production' implies engineer will share responsibility for incident response/on-call."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to mentor or guide less senior engineers on agentic AI best practices",
+     "confidence": 0.5,
+     "why": "5+ years experience requirement combined with small specialized 'AI Engineering' department suggests senior IC expected to set technical direction and mentor others."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Understanding of enterprise finance/accounts payable and expense workflows domain",
+     "confidence": 0.6,
+     "why": "Company context (spend-to-pay software for invoices, expenses, card transactions) implies engineer must understand these business workflows to design relevant agentic systems."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Awareness of fraud detection and compliance considerations in financial data processing",
+     "confidence": 0.5,
+     "why": "Company's core product focuses on fraud/wasteful spend detection, implying engineers building AI for this domain need some fraud/compliance awareness even though not stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Experience working cross-functionally with product and finance stakeholders to translate business requirements into AI system design",
+     "confidence": 0.45,
+     "why": "The requirement to 'manage own process' and 'communicate proposals... to drive business decisions' implies interfacing with non-technical business stakeholders in a finance SaaS company."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort working in a fast-paced startup environment with ambiguous, evolving requirements",
+     "confidence": 0.4,
+     "why": "Small 'AI Engineering' department name and emphasis on self-directed prioritization ('identify and execute high impact projects') suggests startup-like autonomy expectations."
+    }
+   ]
+  }
+ ]
+}

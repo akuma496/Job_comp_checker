@@ -1,0 +1,976 @@
+{
+ "company": "air",
+ "ats_type": "greenhouse",
+ "board_token": "air",
+ "jobs": [
+  {
+   "external_id": "4114638009",
+   "title": "Lead AI Engineer",
+   "location": "Pittsburgh, Pennsylvania, United States",
+   "remote": false,
+   "department": "Data",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/air/jobs/4114638009",
+   "collected": "2026-07-06",
+   "description": "Company Description\n\nAir is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for government agencies and industrial suppliers. By revealing true capacity, exposing real constraints, coordinating resources, and executing at the speed of operational demands, the front line gets what it needs to succeed.\n\nJob Description\n\nWe are seeking an experienced Lead AI Engineer to lead our Agentic AI team as we scale our agentic offerings across all levels of the US government. Over the past year, we have seen the rapid adoption of our agent, Ace. We expect Ace to be handling much more complex tasks and workflows end-to-end and/or in cooperation with a human user as time goes on. The team is striving to make Ace an even more effective agent, focusing on planning, reliable execution over longer time horizon tasks, scaled tool use, Ace Skills, memory, and inter-agent coordination.\n\nIn order to do this job well, we are looking for someone who can demonstrate a project built on LLMs that showcases your skill at getting them to do complex tasks.\n\nExperience leading agentic system development from ideation through production, including technical design, architecture decisions, and day-to-day leadership of Data Scientists and Machine Learning Engineers\n\nExperience integrating and working with LLMs, with a strong understanding of their capabilities and limitations\n\nExperience integrating and working with agent frameworks like Claude Agent SDK or OpenAI Agent SDK\n\nExperience building observability, evaluation, and feedback loops for agent behavior (telemetry, prompt evaluation, regression testing, and reliability metrics).\n\nExperience working in highly ambiguous environments, and operating with urgency\n\nLead Agile ceremonies and technical planning for the Agentic AI team\n\nStrong Candidates have:\n\nExperience designing and deploying complex agentic systems using LLMs\n\nHands-on work with multi-agent coordination, routing, and tool orchestration\n\nPassion for building autonomous and semi-autonomous systems that solve real customer problems\n\nThis role is a full-time position located out of our office in Pittsburgh, PA.\n\nThis role may require up to 10% travel\n\nScope of Responsibilities\n\nDesigns and builds multi-agent systems with tool use, memory, routing, and planning\n\nDevelops Agent Skills and tools as modular, composable services that interact with backend systems, models, and data processing\n\nAssist with automated evaluation of agents, skills, and prompts across the entire product lifecycle\n\nWork with our Product and Implementation organizations to find solutions to our most vexing challenges applying agents to our customer problems\n\nQualifications\n\nU.S. Citizenship is required\n\nRequired Skills:\n\nBachelor's, Master’s, or Doctorate in Computer Science, Computer Engineering, Data Science, or a related field\n\nMinimum 3 years of experience building and deploying ML or LLM-powered systems in production environments\n\nMinimum 2 years of experience leading or mentoring engineering teams in production environments\n\nPractical experience in building, developing, and productionizing machine learning systems\n\nAdvanced software skills in Python\n\nExperience with common LLM algorithms and implementations\n\nHands-on experience with AWS and cloud infrastructure\n\nA strong desire to learn and investigate new technologies\n\nFamiliarity with Git source control management\n\nAbility to work collaboratively with little supervision\n\nA burning desire to work in a challenging, fast-paced tech environment\n\nDesired Skills:\n\nCurrent possession of a U.S. security clearance, or the ability to obtain one with our sponsorship\n\nExperience in or exposure to the nuances of a startup or other entrepreneurial environment\n\nExperience with Claude Code and GenAI coding best practices.\n\nWe firmly believe that past performance is the best indicator of future performance. If you thrive while building solutions to complex problems, are a self-starter, and are passionate about making an impact in global security, we’re eager to hear from you.\n\nAir is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability and protected veterans status or any other characteristic protected by law.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Experience leading agentic system development from ideation through production, including technical design, architecture decisions, and day-to-day leadership of Data Scientists and Machine Learning Engineers",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience integrating and working with LLMs, with a strong understanding of their capabilities and limitations",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Experience integrating and working with agent frameworks like Claude Agent SDK or OpenAI Agent SDK",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience building observability, evaluation, and feedback loops for agent behavior (telemetry, prompt evaluation, regression testing, and reliability metrics)",
+     "confidence": 0.96,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Experience working in highly ambiguous environments, and operating with urgency",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Lead Agile ceremonies and technical planning for the Agentic AI team",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience designing and deploying complex agentic systems using LLMs",
+     "confidence": 0.96,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Hands-on work with multi-agent coordination, routing, and tool orchestration",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Designs and builds multi-agent systems with tool use, memory, routing, and planning",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Develops Agent Skills and tools as modular, composable services that interact with backend systems, models, and data processing",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Assist with automated evaluation of agents, skills, and prompts across the entire product lifecycle",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "U.S. Citizenship is required",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Bachelor's, Master's, or Doctorate in Computer Science, Computer Engineering, Data Science, or a related field",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Minimum 3 years of experience building and deploying ML or LLM-powered systems in production environments",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Minimum 2 years of experience leading or mentoring engineering teams in production environments",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Practical experience in building, developing, and productionizing machine learning systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Advanced software skills in Python",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience with common LLM algorithms and implementations",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Hands-on experience with AWS and cloud infrastructure",
+     "confidence": 0.96,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Familiarity with Git source control management",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Current possession of a U.S. security clearance, or the ability to obtain one with our sponsorship",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Experience in or exposure to the nuances of a startup or other entrepreneurial environment",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Experience with Claude Code and GenAI coding best practices",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Understanding of government security/compliance requirements (e.g., FedRAMP, ITAR, or DoD data handling standards)",
+     "confidence": 0.65,
+     "why": "The company serves government agencies and requires U.S. Citizenship, implying familiarity with government compliance and security regimes even though not explicitly stated"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to obtain and maintain a security clearance",
+     "confidence": 0.6,
+     "why": "Desired skills mention clearance sponsorship, but given the government/defense customer base and citizenship requirement, this is likely a near-mandatory expectation for the role"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience with on-call/incident response for production AI systems",
+     "confidence": 0.5,
+     "why": "Leading a small agentic AI team responsible for production-critical government workflows implies expectation of being reachable for production issues"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "People management responsibilities including hiring, performance reviews, and career development for Data Scientists and ML Engineers",
+     "confidence": 0.6,
+     "why": "The 'Lead' title plus explicit mention of day-to-day leadership of Data Scientists and ML Engineers implies typical people-management duties beyond technical leadership"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Cross-functional stakeholder communication with government/defense clients",
+     "confidence": 0.55,
+     "why": "The company's mission targets government agencies and industrial suppliers, implying the lead engineer must communicate technical concepts to non-technical government stakeholders"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Startup-level adaptability and willingness to wear multiple hats",
+     "confidence": 0.55,
+     "why": "Small, fast-scaling company (single named agent 'Ace', rapid growth) implies broader responsibilities beyond narrow role definition typical of early-stage startups"
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with vector databases or retrieval-augmented generation (RAG) systems",
+     "confidence": 0.5,
+     "why": "Building agent memory and tool use for LLM agents commonly requires RAG/vector store integration, a natural extension of stated agent framework and memory requirements"
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with CI/CD pipelines and MLOps practices",
+     "confidence": 0.55,
+     "why": "Production deployment of ML/LLM systems on AWS combined with observability and regression testing implies standard MLOps tooling knowledge not explicitly named"
+    }
+   ]
+  },
+  {
+   "external_id": "4114639009",
+   "title": "Senior AI Engineer, Agentic Interactions",
+   "location": "Pittsburgh, Pennsylvania, United States",
+   "remote": false,
+   "department": "Data",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/air/jobs/4114639009",
+   "collected": "2026-07-06",
+   "description": "Company Description\n\nAir is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for government agencies and industrial suppliers. By revealing true capacity, exposing real constraints, coordinating resources, and executing at the speed of operational demands, the front line gets what it needs to succeed.\n\nJob Description\n\nWe are seeking an experienced AI Engineer to join our Agentic AI team as we scale our agentic offerings across all levels of the US government. Over the past year, we have seen the rapid adoption of our agent, Ace. We expect Ace to interact with all Air interfaces in an agentic manner as time goes on. The team is striving to make Ace an even more effective agent, focusing on planning, reliable execution over longer time horizon tasks, scaled tool use, Ace Skills, memory, and inter-agent coordination.\n\nIn order to do this job well, we are looking for someone who can demonstrate a project built on LLMs that showcases your skill at getting them to interact with frontend interfaces agentically.\n\nExperience designing front-end architectures with explicit state and action models suitable for AI-driven interaction (agent-controlled UI, tool invocation, and deterministic workflows).\n\nExperience integrating and working with LLMs, with a strong understanding of their capabilities and limitations\n\nExperience integrating and working with agent frameworks like Claude Agent SDK or OpenAI Agent SDK\n\nExperience building observability, evaluation, and feedback loops for agent behavior (telemetry, prompt evaluation, regression testing, and reliability metrics).\n\nExperience working in highly ambiguous environments, and operate with urgency\n\nStartup experience, particularly in scaling products from zero to one\n\nStrong Candidates have:\n\nExperience designing and deploying complex agentic systems using LLMs\n\nHands-on work with multi-agent coordination, routing, and tool orchestration\n\nLove coding agents\n\nThis role is a full-time position located out of our office in Pittsburgh, PA.\n\nThis role may require up to 10% travel\n\nScope of Responsibilities\n\nDesigns and builds multi-agent systems with tool use, memory, routing, and planning\n\nDevelops Agent Skills and tools as modular, composable services that interact with backend systems, models, and data processing\n\nAssist with automated evaluation of agents, skills, and prompts across the entire product lifecycle\n\nWork with our Product and Implementation organizations to find solutions to our most vexing challenges applying agents to our customer problems\n\nQualifications\n\nU.S. Citizenship is required\n\nRequired Skills:\n\nBachelor's, Master’s, or Doctorate in Computer Science, Computer Engineering, Data Science, or a related field\n\n5+ years of progressive experience designing, building, and deploying production-grade machine learning or LLM-powered systems, with demonstrated ownership of end-to-end delivery\n\nPractical experience in building, developing, and productionizing machine learning systems\n\nAdvanced software skills in Python\n\nExperience with common LLM algorithms and implementations\n\nHands-on experience with AWS and cloud infrastructure\n\nA strong desire to learn and investigate new technologies\n\nFamiliarity with Git source control management\n\nAbility to work collaboratively with little supervision\n\nA burning desire to work in a challenging fast-paced tech environment\n\nDesired Skills:\n\nCurrent possession of a U.S. security clearance, or the ability to obtain one with our sponsorship\n\nExperience in or exposure to the nuances of a startup or other entrepreneurial environment\n\nComfortable with Claude Code and GenAI coding best practices.\n\nWe firmly believe that past performance is the best indicator of future performance. If you thrive while building solutions to complex problems, are a self-starter, and are passionate about making an impact in global security, we’re eager to hear from you.\n\nAir is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability and protected veterans status or any other characteristic protected by law.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "project built on LLMs interacting with frontend interfaces agentically",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "designing front-end architectures with explicit state and action models for AI-driven interaction",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "integrating and working with LLMs",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "integrating and working with agent frameworks like Claude Agent SDK or OpenAI Agent SDK",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "building observability, evaluation, and feedback loops for agent behavior",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "telemetry, prompt evaluation, regression testing, and reliability metrics",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "working in highly ambiguous environments, and operate with urgency",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Startup experience, particularly in scaling products from zero to one",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "designing and deploying complex agentic systems using LLMs",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "hands-on work with multi-agent coordination, routing, and tool orchestration",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Designs and builds multi-agent systems with tool use, memory, routing, and planning",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Develops Agent Skills and tools as modular, composable services",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "automated evaluation of agents, skills, and prompts",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "U.S. Citizenship is required",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Bachelor's, Master's, or Doctorate in Computer Science, Computer Engineering, Data Science, or a related field",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "5+ years of progressive experience designing, building, and deploying production-grade machine learning or LLM-powered systems",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "demonstrated ownership of end-to-end delivery",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "building, developing, and productionizing machine learning systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Advanced software skills in Python",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "experience with common LLM algorithms and implementations",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "hands-on experience with AWS and cloud infrastructure",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Familiarity with Git source control management",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Ability to work collaboratively with little supervision",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Current possession of a U.S. security clearance, or ability to obtain one",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "exposure to the nuances of a startup or other entrepreneurial environment",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Comfortable with Claude Code and GenAI coding best practices",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to obtain and maintain a U.S. government security clearance",
+     "confidence": 0.75,
+     "why": "U.S. Citizenship requirement plus government/defense customer base implies clearance eligibility even though only 'desired' is stated for current possession"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Knowledge of government contracting, compliance, and security requirements (e.g., FedRAMP, ITAR, NIST 800-53)",
+     "confidence": 0.6,
+     "why": "Company serves government agencies and industrial suppliers, implying familiarity with regulatory/compliance frameworks common in GovTech"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Mentor and set technical direction for junior AI engineers on the Agentic AI team",
+     "confidence": 0.6,
+     "why": "Senior title combined with small scaling team implies informal technical leadership responsibilities beyond individual contribution"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Participate in on-call or rapid-response support for production agent systems",
+     "confidence": 0.5,
+     "why": "Startup-stage scaling of a live agent product (Ace) across government customers implies need for production support availability"
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with CI/CD pipelines and automated testing infrastructure",
+     "confidence": 0.55,
+     "why": "Mention of regression testing, observability, and production-grade deployment implies familiarity with CI/CD tooling not explicitly named"
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Experience with prompt engineering and prompt versioning tools",
+     "confidence": 0.6,
+     "why": "Requirement for prompt evaluation and regression testing implies hands-on prompt engineering skill beyond stated LLM experience"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with vector databases or retrieval-augmented generation (RAG) architectures",
+     "confidence": 0.55,
+     "why": "Memory and tool-use focus for agentic systems commonly requires RAG/vector store knowledge though not explicitly listed"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to relocate to or work onsite in Pittsburgh, PA with minimal remote flexibility",
+     "confidence": 0.5,
+     "why": "Explicit onsite office location and only 10% travel implies an in-person work expectation rather than remote-first culture"
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Cross-functional communication skills to work directly with Product and Implementation teams and possibly government customers",
+     "confidence": 0.55,
+     "why": "Scope of Responsibilities mentions working with Product/Implementation orgs on customer problems, implying strong stakeholder communication skills"
+    }
+   ]
+  },
+  {
+   "external_id": "4163985009",
+   "title": "AI Engineer, Internal Enablement & Productivity",
+   "location": "Pittsburgh, Pennsylvania, United States",
+   "remote": false,
+   "department": "Data",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/air/jobs/4163985009",
+   "collected": "2026-07-06",
+   "description": "Company Description\n\nAir is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for government agencies and industrial suppliers. By revealing true capacity, exposing real constraints, coordinating resources, and executing at the speed of operational demands, the front line gets what it needs to succeed.\n\nJob Description\n\nWe are seeking an experienced AI Engineer to join our AI Enablement team, focused on rapidly increasing internal employee productivity and operational efficiency across the company by scaling robust AI integrations and agentic workflows. This role will be central to designing and deploying agents to handle complex, end-to-end tasks, driving measurable improvements in how our core teams (e.g., Product, Engineering, Operations, and Customer Success) work. This strategic and execution-focused role will lead our internal AI Enablement roadmap, initially focusing deeply on improving core departments (e.g., Sales, Marketing, Product, Engineering, Operations, and Customer Success) through agentic automation.\n\nYou'll leverage best-in-class AI tools and AI agents (e.g. Gemini and other LLMs) to dramatically increase employee productivity, drive down operational costs, and enable our teams to deliver faster, better outcomes at scale. Your goal is to build our foundation for an AI-enabled future, implementing AI-driven workflows and agents throughout the organization, starting with internal operations and coupling workflows across key functions like GTM.\n\nTo do this job well, we are looking for someone who can demonstrate project(s) built on LLMs that showcases your skill at reliably automating complex tasks.\n\nExperience integrating and working with LLMs, with a strong understanding of their capabilities and limitations\n\nExperience integrating and working with agent frameworks (e.g. Claude Agent SDK, Google Anti-Gravity, OpenAI Agent SDK)\n\nExperience building observability, evaluation, and feedback loops for agent behavior (telemetry, prompt evaluation, regression testing, and reliability metrics).\n\nExperience working in highly ambiguous environments, and operate with urgency\n\nStartup experience, particularly in scaling products from zero to one\n\nStrong Candidates have:\n\nDeep experience leveraging agents across applications and business workflows to drive meaningful impact\n\nExperience designing and deploying complex agentic systems using LLMs (e.g. deep research)\n\nHands-on work with multi-agent coordination, routing, and tool orchestration\n\nThis role is a full-time position located out of our office in Arlington, VA or Pittsburgh, PA. This role may require up to 25% travel.\n\nScope of Responsibilities\n\nDesigns and builds multi-agent systems with tool use, memory, routing, and planning to automate internal business processes and enhance employee capabilities.\n\nDevelops Agent Skills and tools as modular, composable services that interact with backend systems, models, and data processing to increase internal team velocity.\n\nContribute to the technical architecture and engineering standards for internal agentic systems, ensuring scalability, reliability, and maintainability across the organization.\n\nAssist with automated evaluation of agents, skills, and prompts across the entire product lifecycle to ensure reliable internal tools.\n\nPartner with internal Product, Engineering, GTM, and Operations teams to identify and implement AI-driven solutions to optimize their workflows and reduce operational costs.\n\nHow We Define Success (Key Metrics)Internal Team Enablement (Operations, Customer Success, Engineering)\n\nOperational Cost Savings: Reduce operational expenses for targeted teams through workflow automation via AI agents.\n\nEmployee Productivity: Achieve measurable increases in internal team capacity and velocity through AI-driven workflows and tools.\n\nInternal Adoption Rate: Achieve a high adoption rate of new AI agents and enablement tools within key departments within the first 90 days.\n\nAccelerated Development: Reduce feature development timelines through AI-assisted coding, documentation, and testing tools.\n\nQualifications\n\nU.S. Citizenship is required\n\nRequired Skills:\n\nBachelor's, Master’s, or Doctorate in Computer Science, Computer Engineering, Data Science, or a related field\n\nMinimum 3 years of experience building and deploying ML or LLM-powered systems in production environments\n\nPractical experience in building, developing, and productionizing machine learning systems\n\nAdvanced software skills in Python and other programming languages\n\nExperience with common LLM algorithms and implementations, including coding agents (e.g. Claude Code and GenAI coding best practices).\n\nHands-on experience with cloud infrastructure (e.g. AWS, GCP)\n\nA strong desire to learn and investigate new technologies\n\nFamiliarity with Git source control management\n\nAbility to work collaboratively with little supervision\n\nA burning desire to work in a challenging fast-paced tech environment\n\nA burning desire to work in a challenging fast-paced tech environment\n\nDesired Skills:\n\nCurrent possession of a U.S. security clearance, or the ability to obtain one with our sponsorship\n\nExperience in or exposure to the nuances of a startup or other entrepreneurial environment\n\nExperience with modern front-end frameworks (e.g., React, Next.js, or similar) and API-driven UI architectures",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience integrating and working with LLMs",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Experience integrating and working with agent frameworks (e.g. Claude Agent SDK, Google Anti-Gravity, OpenAI Agent SDK)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience building observability, evaluation, and feedback loops for agent behavior",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Experience working in highly ambiguous environments, and operate with urgency",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Startup experience, particularly in scaling products from zero to one",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Deep experience leveraging agents across applications and business workflows",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience designing and deploying complex agentic systems using LLMs (e.g. deep research)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Hands-on work with multi-agent coordination, routing, and tool orchestration",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Designs and builds multi-agent systems with tool use, memory, routing, and planning",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Develops Agent Skills and tools as modular, composable services",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Contribute to the technical architecture and engineering standards for internal agentic systems",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Assist with automated evaluation of agents, skills, and prompts",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Partner with internal Product, Engineering, GTM, and Operations teams",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "U.S. Citizenship is required",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Bachelor's, Master's, or Doctorate in Computer Science, Computer Engineering, Data Science, or a related field",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Minimum 3 years of experience building and deploying ML or LLM-powered systems in production environments",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Practical experience in building, developing, and productionizing machine learning systems",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Advanced software skills in Python and other programming languages",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Experience with common LLM algorithms and implementations, including coding agents (e.g. Claude Code and GenAI coding best practices)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Hands-on experience with cloud infrastructure (e.g. AWS, GCP)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Familiarity with Git source control management",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Ability to work collaboratively with little supervision",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Current possession of a U.S. security clearance, or the ability to obtain one with our sponsorship",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Experience in or exposure to the nuances of a startup or other entrepreneurial environment",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Experience with modern front-end frameworks (e.g., React, Next.js, or similar) and API-driven UI architectures",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to obtain and maintain a U.S. government security clearance",
+     "confidence": 0.75,
+     "why": "U.S. citizenship requirement plus government agency/industrial supplier customer base and 'desired' clearance mention signal eventual clearance need."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with government/defense industry compliance and data-handling standards (e.g., ITAR, CMMC)",
+     "confidence": 0.6,
+     "why": "Company serves government agencies and industrial suppliers, implying regulatory/compliance awareness even though not stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to lead cross-functional stakeholders and influence without direct authority",
+     "confidence": 0.7,
+     "why": "Role explicitly 'leads' an internal AI Enablement roadmap across Sales, Marketing, Product, Engineering, Operations, and Customer Success despite no formal management scope, implying leadership/influence skills."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Experience defining and tracking KPIs/OKRs for productivity initiatives",
+     "confidence": 0.65,
+     "why": "The 'How We Define Success' section with specific metrics (cost savings, adoption rate, velocity) implies the engineer must set up and report on such measurement frameworks."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Experience with prompt engineering and LLM fine-tuning/evaluation frameworks",
+     "confidence": 0.6,
+     "why": "The mention of prompt evaluation and regression testing implies deeper prompt engineering skill beyond basic LLM integration."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort operating as an individual contributor in a small, newly formed team with minimal existing infrastructure",
+     "confidence": 0.55,
+     "why": "Department is 'Data' but the role is framed as building the 'foundation' for AI enablement from scratch, implying a small/early-stage team structure typical of a startup-like internal function."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to travel domestically for cross-office collaboration (Pittsburgh/Arlington)",
+     "confidence": 0.5,
+     "why": "Explicit 25% travel requirement between two office locations implies coordination responsibilities across sites not otherwise detailed."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience with data privacy/security best practices when integrating AI agents with internal enterprise systems",
+     "confidence": 0.55,
+     "why": "Agents will interact with internal backend systems and business data across GTM/Ops, implying need for security-conscious design given the enterprise/government client base."
+    }
+   ]
+  },
+  {
+   "external_id": "4280882009",
+   "title": "AI Engineer ",
+   "location": "Pittsburgh, Pennsylvania, United States",
+   "remote": false,
+   "department": "Data",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/air/jobs/4280882009",
+   "collected": "2026-07-06",
+   "description": "Company Description\n\nAir is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for government agencies and industrial suppliers. By revealing true capacity, exposing real constraints, coordinating resources, and executing at the speed of operational demands, the front line gets what it needs to succeed.\n\nJob Description\n\nWe are seeking an experienced AI Engineer to join our Agentic AI team as we scale our agentic offerings across all levels of the US government. Over the past year, we have seen the rapid adoption of our agent, Ace. We expect Ace to be handling much more complex tasks and workflows end-to-end or in cooperation with a human user as time goes on. The team is striving to make Ace an even more effective agent, focusing on planning, reliable execution over longer time horizon tasks, scaled tool use, Ace Skills, memory, and inter-agent coordination.\n\nIn order to do this job well, we are looking for someone who can demonstrate a project built on LLMs that showcases your skill at getting them to do complex tasks.\n\nExperience integrating and working with LLMs, with a strong understanding of their capabilities and limitations\n\nExperience integrating and working with agent frameworks like Claude Agent SDK or OpenAI Agent SDK\n\nExperience building observability, evaluation, and feedback loops for agent behavior (telemetry, prompt evaluation, regression testing, and reliability metrics).\n\nExperience working in highly ambiguous environments, and operate with urgency\n\nStartup experience, particularly in scaling products from zero to one\n\nStrong Candidates have:\n\nExperience designing and deploying complex agentic systems using LLMs\n\nHands-on work with multi-agent coordination, routing, and tool orchestration\n\nLove coding agents\n\nThis role is a full-time position located out of our office in Pittsburgh, PA.\n\nThis role may require up to 25% travel\n\nScope of Responsibilities\n\nDesigns and builds multi-agent systems with tool use, memory, routing, and planning\n\nDevelops Agent Skills and tools as modular, composable services that interact with backend systems, models, and data processing\n\nOwn the technical architecture and engineering standards for agentic systems, ensuring scalability, reliability, and maintainability\n\nAssist with automated evaluation of agents, skills, and prompts across the entire product lifecycle\n\nWork with our Product and Implementation organizations to find solutions to our most vexing challenges, applying agents to our customer problems\n\nQualifications\n\nU.S. Citizenship is required\n\nRequired Skills:\n\nBachelor's, Master’s, or Doctorate in Computer Science, Computer Engineering, Data Science, or a related field\n\nMinimum 1 year of experience building and deploying ML or LLM-powered systems in production environments\n\nPractical experience in building, developing, and productionizing machine learning systems\n\nAdvanced software skills in Python\n\nExperience with common LLM algorithms and implementations\n\nHands-on experience with AWS and cloud infrastructure\n\nA strong desire to learn and investigate new technologies\n\nFamiliarity with Git source control management\n\nAbility to work collaboratively with little supervision\n\nA burning desire to work in a challenging, fast-paced tech environment\n\nDesired Skills:\n\nCurrent possession of a U.S. security clearance, or the ability to obtain one with our sponsorship\n\nExperience in or exposure to the nuances of a startup or other entrepreneurial environment\n\nComfortable with Claude Code and GenAI coding best practices.\n\nWe firmly believe that past performance is the best indicator of future performance. If you thrive while building solutions to complex problems, are a self-starter, and are passionate about making an impact in global security, we’re eager to hear from you.\n\nAir is an Equal Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability and protected veterans status or any other characteristic protected by law.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience integrating and working with LLMs, with a strong understanding of their capabilities and limitations",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Experience integrating and working with agent frameworks like Claude Agent SDK or OpenAI Agent SDK",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience building observability, evaluation, and feedback loops for agent behavior (telemetry, prompt evaluation, regression testing, and reliability metrics)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Experience working in highly ambiguous environments, and operate with urgency",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Startup experience, particularly in scaling products from zero to one",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience designing and deploying complex agentic systems using LLMs",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Hands-on work with multi-agent coordination, routing, and tool orchestration",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Love coding agents",
+     "confidence": 0.8,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Designs and builds multi-agent systems with tool use, memory, routing, and planning",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Develops Agent Skills and tools as modular, composable services",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Own the technical architecture and engineering standards for agentic systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Assist with automated evaluation of agents, skills, and prompts across the entire product lifecycle",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "U.S. Citizenship is required",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Bachelor's, Master's, or Doctorate in Computer Science, Computer Engineering, Data Science, or a related field",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Minimum 1 year of experience building and deploying ML or LLM-powered systems in production environments",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Practical experience in building, developing, and productionizing machine learning systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Advanced software skills in Python",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience with common LLM algorithms and implementations",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Hands-on experience with AWS and cloud infrastructure",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Familiarity with Git source control management",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Ability to work collaboratively with little supervision",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Current possession of a U.S. security clearance, or the ability to obtain one with our sponsorship",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Experience in or exposure to the nuances of a startup or other entrepreneurial environment",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Comfortable with Claude Code and GenAI coding best practices",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to obtain and maintain a U.S. government security clearance",
+     "confidence": 0.75,
+     "why": "U.S. Citizenship requirement plus government/defense customer focus and 'desired' clearance mention imply clearance eligibility is effectively necessary for this role."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with government/defense industry compliance and security standards (e.g., ITAR, FedRAMP, or similar)",
+     "confidence": 0.6,
+     "why": "Company serves government agencies and industrial suppliers, implying knowledge of defense/government compliance norms even though not explicitly stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to participate in on-call or rapid-response support for production agent systems",
+     "confidence": 0.55,
+     "why": "Small agentic AI team scaling a live product (Ace) in production implies engineers share operational support responsibilities."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to mentor or influence engineering standards across the team",
+     "confidence": 0.5,
+     "why": "Responsibility to 'own the technical architecture and engineering standards' implies informal technical leadership despite no explicit seniority title."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Experience with prompt engineering and LLM fine-tuning workflows",
+     "confidence": 0.55,
+     "why": "Building and evaluating agent prompts and skills implies hands-on prompt engineering expertise beyond generic LLM integration experience."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with CI/CD and testing pipelines for ML/LLM systems",
+     "confidence": 0.5,
+     "why": "Mention of regression testing and reliability metrics implies knowledge of automated testing/CI tooling for ML systems."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort working in a small, fast-moving startup-like team within a larger company",
+     "confidence": 0.6,
+     "why": "Emphasis on startup experience and 'zero to one' scaling suggests the Agentic AI team operates with startup-like autonomy and pace."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Willingness to travel domestically to customer/government sites",
+     "confidence": 0.4,
+     "why": "25% travel requirement combined with government client base implies travel to client or agency locations, not just office collaboration."
+    }
+   ]
+  }
+ ]
+}

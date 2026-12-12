@@ -1,0 +1,223 @@
+{
+ "company": "cinder",
+ "ats_type": "ashby",
+ "board_token": "cinder",
+ "jobs": [
+  {
+   "external_id": "59b665b5-6e0a-46e0-aa78-3f48ba4c7c2b",
+   "title": "AI Engineer",
+   "location": "New York",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/cinder/59b665b5-6e0a-46e0-aa78-3f48ba4c7c2b",
+   "collected": "2026-07-06",
+   "description": "About Cinder Cinder provides a cutting-edge platform to protect the internet. Cinder safeguards the interaction layer: the front end of products that users engage — and sometimes abuse. Our AI agents, integrated workflow platform, and deep expertise power real-time integrity at the speed of innovation. We support some of the most important and innovative companies in the world, including OpenAI, Midjourney, and ElevenLabs. Cinder is backed by Accel and Y Combinator. We care deeply about being relentless, intentional, and empathetic. We hire gritty thinkers who set ego aside, aggressively solve customer problems, and get better every day. We’re building an enterprise-grade platform to make the internet safer and we need highly curious, hard-working self-starters. Cinder is seeking an AI/ML engineer to architect and deploy production AI systems at scale. You'll contribute to the strategic vision for machine learning and AI at Cinder, collaborating with data and software engineers to build world-class AI capabilities that directly impact our product and business outcomes. We're looking for an engineer first - someone who builds, ships, and maintains production systems rather than writing papers. If you've taken ML models from experimentation to production at scale, navigated the messy realities of real-world data, and understand that robust infrastructure matters as much as model performance, we want to talk. What you'll do: Own the complete lifecycle of large language model implementation: from data preparation and fine-tuning through rigorous evaluation and production deployment. Develop automated evaluation frameworks that continuously assess model accuracy, identify edge cases, and quantify improvements across iterations. Work directly with product managers and engineers to integrate AI as a core product capability. Shape our AI roadmap by staying current with industry developments, evaluating emerging techniques, and making pragmatic adoption decisions. Design and implement low-latency, high-throughput, cloud-based AI/ML systems capable of handling thousands of requests per second Build the foundational infrastructure - model serving, monitoring, deployment pipelines, and automated testing frameworks - that enables rapid experimentation and iteration while maintaining production reliability. You might be a good fit if you have: 5-7+ years of engineering experience with demonstrated hands-on knowledge of applying LLMs and agents in industry Experience at a high-growth startup building machine learning infrastructure from the ground up Demonstrated ability to take models from research/experimentation through production deployment at scale Fluency in Python and related AI/ML frameworks (TensorFlow, PyTorch, Keras, etc.) Hands-on experience with LLMs and contemporary AI engineering patterns: RAG architectures, embedding models, vector databases, prompt engineering, and fine-tuning strategies Curious, systematic, and execution-oriented—you don't wait for perfect requirements and can navigate technical tradeoffs independently Strong foundation in MLOps: CI/CD for ML, model versioning, monitoring, and observability Strong technical background in AWS cloud architecture and automated infrastructure provisioning with Terraform Experience with agentic frameworks like langchain is a plus Why join us? This is a pivotal moment to join Cinder. As a fast-growing startup building critical AI software for some of the world's largest, most highly used, and most visible companies - your impact will be immediate and substantial. We are committed to fostering a vibrant, collaborative culture with a wonderful office, frequent in-person time to connect and innovate, competitive salary, generous benefits, and a 401k match, ensuring you are supported as you tackle defining industry challenges.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "5-7+ years of engineering experience",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "hands-on knowledge of applying LLMs and agents in industry",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Experience at a high-growth startup building machine learning infrastructure from the ground up",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "take models from research/experimentation through production deployment at scale",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Fluency in Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "TensorFlow",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "PyTorch",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Keras",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "RAG architectures",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "embedding models",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "vector databases",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "prompt engineering",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "fine-tuning strategies",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "MLOps: CI/CD for ML, model versioning, monitoring, and observability",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "AWS cloud architecture",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "automated infrastructure provisioning with Terraform",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "agentic frameworks like langchain",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "own the complete lifecycle of large language model implementation",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Develop automated evaluation frameworks",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Design and implement low-latency, high-throughput, cloud-based AI/ML systems",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "handling thousands of requests per second",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "model serving, monitoring, deployment pipelines, and automated testing frameworks",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfortable working in a fast-paced startup environment with ambiguous or evolving requirements",
+     "confidence": 0.7,
+     "why": "Company described as 'fast-growing startup' backed by YC/Accel, implying need for adaptability beyond what's explicitly stated"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to participate in on-call rotations for production AI systems",
+     "confidence": 0.55,
+     "why": "Small startup team owning full lifecycle of production ML systems at scale implies engineers must support incidents/on-call"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience with trust & safety, content moderation, or abuse detection domain problems",
+     "confidence": 0.6,
+     "why": "Cinder's product safeguards platforms from user abuse (protecting internet, working with OpenAI/Midjourney/ElevenLabs), implying familiarity with this domain even though not explicitly required"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to mentor or influence engineering practices across a small team",
+     "confidence": 0.5,
+     "why": "5-7+ years seniority combined with 'contribute to strategic vision for ML/AI' at a small startup implies informal leadership/mentorship expectations"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with data privacy and content sensitivity considerations when handling user-generated data",
+     "confidence": 0.5,
+     "why": "Cinder handles sensitive user interaction/abuse data across major platforms, implying need for careful data handling despite not being stated"
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Experience working cross-functionally in a small, resource-constrained team without dedicated DevOps/infra support",
+     "confidence": 0.55,
+     "why": "Startup context and requirement to 'build foundational infrastructure' suggests engineer must independently handle tasks typically owned by separate infra teams"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort with in-person collaboration and office-based work culture",
+     "confidence": 0.4,
+     "why": "Posting mentions 'wonderful office' and 'frequent in-person time', implying an expectation of regular onsite presence in New York"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,876 @@
+{
+ "company": "notion",
+ "ats_type": "ashby",
+ "board_token": "notion",
+ "jobs": [
+  {
+   "external_id": "17330e14-83db-49a4-ae31-411690d97dba",
+   "title": "Software Engineer, AI Workflows",
+   "location": "San Francisco, California",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/notion/17330e14-83db-49a4-ae31-411690d97dba",
+   "collected": "2026-07-06",
+   "description": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work. About Us: Notion helps you build beautiful tools for your life’s work. In today's world of endless apps and tabs, Notion provides one place for teams to get everything done, seamlessly connecting docs, notes, projects, calendar, and email—with AI built in to find answers and automate work. Millions of users, from individuals to large organizations like Toyota, Figma, and OpenAI, love Notion for its flexibility and choose it because it helps them save time and money. In-person collaboration is essential to Notion's culture. We require all team members to work from our offices on Mondays, Tuesdays, and Thursdays, our designated Anchor Days. Certain teams or positions may require additional in-office workdays. About the Role: We're looking for an AI Product Engineer to join the team responsible for Notion's Custom Agents — which help teams automate their recurring workflows like filing tasks, writing reports, and answering questions in a knowledge base. As an AI Product Engineer, you'll help define and build cutting-edge AI-powered features into this core product experience, leveraging LLMs, embeddings, and other AI technologies to make Notion's Custom Agents more intelligent, capable and reliable at scale. What You'll Achieve: Work with the team to prototype and experiment with new AI features Productionize and scale asynchronous workflows across Notion’s systems Collaborate across AI, Infrastructure and Product teams to deliver high quality experiences for users Stay up-to-date with the latest AI technologies and trends Skills You'll Need to Bring: Expertise building and prototyping: You have experience building AI products using LLMs, embeddings and other ML technologies. You understand how parts of a system fit together from UI to data model, are familiar with relational databases like Postgres or MySQL, and have experience building products from ground up. Problem-solving: You approach problems holistically, starting with a clear and accurate understanding of the context. You think critically about the implications of what you're building and how it will impact real people's lives. You can navigate ambiguity flawlessly, decompose complex problems into clean solutions, while also balancing the business impact of what you’re building. Empathetic communication and collaboration: You communicate nuanced ideas clearly, whether you're explaining technical decisions in writing or brainstorming in real time. In disagreements, you engage thoughtfully with other perspectives and compromise when needed. You enjoy collaborating with both fellow engineers and cross-functional partners. You are a lifelong learner and invest in both your own growth and the growth, learning, and development of your teammates. Impact-orientation and user focus: You care about business impact and prioritize projects accordingly. You understand the balance between craft, speed, and the bottom line. You think critically about the implications of what you're building, and how it shapes real people's lives. You understand that reach comes with responsibility for our impact—good and bad. Work isn't a solo endeavor for you, and you enjoy collaborating cross-functionally to accomplish shared goals. Nice to Haves: 10+ years shipping production software, with a strong track record of owning features end-to-end You're proficient with any part of our technology stack: React, TypeScript, Node.js, and Postgres. You have experience driving teams toward shared goals and can balance business priorities with individuals’ strengths, areas of interest, and career development goals. You've heard of computing pioneers like Ada Lovelace, Douglas Engelbart, Alan Kay, and others—and understand why we're big fans of their work. You have interests outside of technology, such as in art, history, or social sciences. We hire talented and passionate people from a variety of backgrounds because we want our global employee base to represent the wide diversity of our customers. If you’re excited about a role but your past experience doesn’t align perfectly with every bullet point listed in the job description, we still encourage you to apply. If you’re a builder at heart, share our company values, and enthusiastic about making software toolmaking ubiquitous, we want to hear from you. Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know. Notion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the candidate’s experience and expertise, and may vary from the range provided below. For roles based in San Francisco or New York City, the estimated base salary range for this role is $213,000- $250,000 per year. By clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s Global Recruiting Privacy Policy and NYLL 144 . #LI-Onsite A Note on AI You don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on. Equal Opportunity & Accommodations We hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know. Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "experience building AI products using LLMs, embeddings and other ML technologies",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "familiar with relational databases like Postgres or MySQL",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "experience building products from ground up",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "prototype and experiment with new AI features",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "productionize and scale asynchronous workflows",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "collaborate across AI, Infrastructure and Product teams",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "understand how parts of a system fit together from UI to data model",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "10+ years shipping production software",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "strong track record of owning features end-to-end",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "proficient with React, TypeScript, Node.js, and Postgres",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "experience driving teams toward shared goals",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "balance business priorities with individuals’ strengths, areas of interest, and career development goals",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Experience with cloud infrastructure and distributed systems for scaling asynchronous workflows",
+     "confidence": 0.6,
+     "why": "The role requires 'productionize and scale asynchronous workflows across Notion's systems' and collaboration with Infrastructure teams, implying hands-on distributed systems/cloud experience not explicitly named as a skill requirement."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with vector databases or embedding storage/retrieval systems",
+     "confidence": 0.6,
+     "why": "The posting mentions building with 'embeddings' for AI agents, implying practical experience with vector search infrastructure beyond just conceptual knowledge of embeddings."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience integrating third-party LLM APIs (e.g., OpenAI, Anthropic) into production systems",
+     "confidence": 0.65,
+     "why": "Notion's Custom Agents leverage LLMs at scale, and the company's own customer list includes OpenAI, implying candidates must know how to work with commercial LLM provider APIs in production."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work on-site in San Francisco at least 3 days per week (Anchor Days)",
+     "confidence": 0.9,
+     "why": "The posting explicitly states in-office requirement on Mon/Tue/Thu and location is San Francisco, implying candidates must already reside in or relocate to the Bay Area."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort operating in a fast-paced, high-growth startup environment with ambiguous priorities",
+     "confidence": 0.55,
+     "why": "Notion is a rapidly scaling AI-focused product company; the emphasis on 'navigating ambiguity' and prototyping suggests a startup-like pace requiring self-direction."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or informally guiding junior engineers",
+     "confidence": 0.5,
+     "why": "The 'Nice to Haves' mention of driving teams toward shared goals and career development, combined with the high salary band ($213k-$250k) typical of senior ICs, implies informal leadership/mentorship expectations even without an explicit management title."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience shipping AI-driven consumer/enterprise SaaS features at scale",
+     "confidence": 0.55,
+     "why": "Notion serves millions of users and large enterprises (Toyota, Figma, OpenAI), implying candidates need experience with high-scale, multi-tenant SaaS product environments, not just general software experience."
+    }
+   ]
+  },
+  {
+   "external_id": "3979a6f5-2abb-447b-bd3a-0565b06bae24",
+   "title": "Engineering Manager, Mobile AI",
+   "location": "New York, New York",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/notion/3979a6f5-2abb-447b-bd3a-0565b06bae24",
+   "collected": "2026-07-06",
+   "description": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work. About the Role You’ll lead the Mobile AI engineering team, responsible for making Notion AI genuinely useful on phones and tablets. Mobile is where AI needs to work in the moment: when users are capturing ideas, catching up between meetings, asking questions, or trying to move work forward away from their desk. This role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days. What You'll Achieve Define and evolve the roadmap for Notion’s core mobile AI surfaces, including chat, capture, agent workflows, workspace Q&A, and lightweight creation flows. Take new mobile AI ideas from exploration to shipped product, using prototypes, user feedback, and product data to decide what to build next. Improve the production quality of mobile AI by identifying instrumentation gaps, reliability risks, and performance bottlenecks before they become user problems. Help the team build the right technical foundations for fast iteration across mobile, web, and server boundaries. Skills You'll Need to Bring Engineering leadership: You have 2+ years managing engineering teams and have helped teams ship high-quality products at scale. Hands-on technical leadership: You stay close enough to the code to guide architecture, performance, reliability, and release-quality decisions — and can make small contributions when it helps the team move faster. AI product curiosity: You don’t need to be an AI researcher, but you are hands-on with AI tools and curious about how AI changes product development, engineering workflows, and user expectations. Execution through ambiguity: You can turn open-ended product bets into clear strategy, sequencing, staffing, and delivery. Cross-functional leadership: You work well with across different functions to define problems and ship polished outcomes. People leadership: You recruit, coach, and grow engineers, build an inclusive team, and communicate clearly through disagreement. Nice to Haves You’ve led teams building AI product experiences involving streaming UX, tool use, voice or multimodal input, evaluation loops, or reliability guardrails. You’ve managed teams through 0→1 product development or fast iteration on new product surfaces. You have experience with mobile platform concerns such as offline resilience, realtime collaboration, rich-text editing, app performance, or release quality at scale. You’ve led teams delivering end-to-end product experiences across mobile, web, and server boundaries. Notion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the candidate’s experience and expertise, and may vary from the range provided below. For roles based in New York City, the estimated base salary range for this role is $215k - $255k per year. By clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s Global Recruiting Privacy Policy and NYLL 144 . #LI-Onsite A Note on AI You don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on. Equal Opportunity & Accommodations We hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know. Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "2+ years managing engineering teams",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "helped teams ship high-quality products at scale",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "stay close enough to code to guide architecture, performance, reliability, and release-quality decisions",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "can make small contributions when it helps the team move faster",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "hands-on with AI tools and curious about how AI changes product development, engineering workflows, and user expectations",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "turn open-ended product bets into clear strategy, sequencing, staffing, and delivery",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "work well across different functions to define problems and ship polished outcomes",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "recruit, coach, and grow engineers",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "build an inclusive team",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "communicate clearly through disagreement",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "led teams building AI product experiences involving streaming UX, tool use, voice or multimodal input, evaluation loops, or reliability guardrails",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "managed teams through 0→1 product development or fast iteration on new product surfaces",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "experience with mobile platform concerns such as offline resilience, realtime collaboration, rich-text editing, app performance, or release quality at scale",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "led teams delivering end-to-end product experiences across mobile, web, and server boundaries",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with iOS and/or Android native mobile development platforms",
+     "confidence": 0.75,
+     "why": "The role is titled 'Engineering Manager, Mobile AI' and focuses on shipping phone/tablet AI surfaces, implying familiarity with mobile-native tech stacks (Swift/Kotlin or React Native) even though not explicitly named."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience integrating LLM or generative AI APIs into production applications",
+     "confidence": 0.6,
+     "why": "Team builds 'Notion AI' chat, agent workflows, and workspace Q&A, implying practical experience wiring up LLM-based backends even though not explicitly stated as a requirement."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work in-person at the office three days a week (Anchor Days)",
+     "confidence": 0.9,
+     "why": "Posting states Anchor Days on Mon/Tue/Thu and #LI-Onsite tag, implying candidates must live near and commute to SF or NYC office, an implicit logistical requirement beyond stated culture description."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience managing a team through hypergrowth or scaling engineering org structure",
+     "confidence": 0.5,
+     "why": "As an EM role at a fast-growing, well-funded startup (Notion) with competitive high salary band ($215k-$255k), likely implies experience scaling teams rapidly, not explicitly stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with performance profiling and monitoring tools for mobile apps (e.g., crash reporting, telemetry)",
+     "confidence": 0.55,
+     "why": "Mentions of 'instrumentation gaps, reliability risks, and performance bottlenecks' imply hands-on knowledge of specific mobile observability tooling not explicitly named."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Bachelor's degree or equivalent practical experience in Computer Science or related field",
+     "confidence": 0.3,
+     "why": "Standard implicit baseline for engineering leadership roles at tech companies in competitive markets like NYC, even though posting never mentions education requirements."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience hiring and interviewing engineers in a competitive tech talent market",
+     "confidence": 0.5,
+     "why": "Mention of 'recruit, coach, and grow engineers' combined with NYC/SF location implies familiarity with high-competition tech hiring practices in these markets."
+    }
+   ]
+  },
+  {
+   "external_id": "7e6dc7fe-7ddd-42c1-8928-13f7bddb9ec9",
+   "title": "Software Engineer, New Grad (AI)",
+   "location": "San Francisco, California",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/notion/7e6dc7fe-7ddd-42c1-8928-13f7bddb9ec9",
+   "collected": "2026-07-06",
+   "description": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work. About The Role As an engineer at Notion, you’ll help shape core user experiences and accelerate how people discover value in Notion. You'll tackle meaningful challenges with increasing autonomy, crafting code that millions of users will experience. You'll take ownership of projects that matter, make critical technical decisions, and contribute your unique perspective to our product vision. Working alongside passionate experts across design, product, and data, you'll help shape the future of how people work. We're looking for an New Grad AI Engineer to join as a strategic partner in shaping Notion's AI vision. You'll work on cutting-edge AI-powered features, leveraging LLMs, embeddings, and other AI technologies to make Notion more intelligent and capable. This role may be aligned to one of multiple AI-focused teams at Notion. Depending on team match and business needs, you could work on: AI product engineering: building model-powered features end-to-end (UX, APIs, retrieval, orchestration, quality, and reliability) Model & systems engineering: improving model integration and performance (latency, cost, safety, robustness) and building the infrastructure that supports model serving and experimentation Evaluation & quality (evals): creating evaluation frameworks and automated/ human-in-the-loop testing to measure and improve model and product quality What You’ll Achieve Partner with your team to prototype and ship an AI-powered product improvement Own a scoped productionization project: integrate a new model/technique into an existing workflow, add monitoring + guardrails, or improve latency/cost/reliability. Contribute to evals and iteration loops: build or extend an evaluation set, run experiments, analyze results, and translate learnings into product or system changes. Qualifications Pursuing a bachelor's or master’s degree in computer science, engineering, or another related field. Must be able to start full time prior to July 27, 2026. Previous internship experience. Working towards a proficiency of one or more programming languages such as Typescript, React, Python, etc. Skills You'll Need To Bring Expertise building and prototyping: You’re excited to build and iterate quickly, and you’ve started exploring AI/ML through coursework, projects, internships, or hackathons. You’re comfortable learning how different parts of a product fit together (UI, APIs, data), have some familiarity with relational databases like Postgres or MySQL, and can take an idea from prototype to a working feature with guidance. Problem-solving: You’re curious and methodical. You ask good questions, break down ambiguous problems into smaller pieces, and iterate with feedback from teammates. You think about how what you build will impact users and the business. Communication and collaboration: You communicate clearly in writing and in meetings, and you’re comfortable learning in public—sharing early work, asking for help, and incorporating feedback. You enjoy partnering with engineers and cross-functional teammates (product, design, data). Impact and user focus: You care about building the right thing, not just building it quickly. You prioritize work based on user needs and outcomes, and you’re mindful that features at Notion can reach millions of people. Nice To Haves You have experience with any part of our technology stack: React, TypeScript, Node.js, Postgres, etc. You’re a builder who finds joy in building software solutions for yourself or others You care about the interaction between technology and society, the ways in which they inform each other, and our responsibility as technologists to be conscious of that relationship. You've heard of computing pioneers like Ada Lovelace, Douglas Engelbart, Alan Kay, and others—and understand why we're big fans of their work. Notion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the candidate’s experience and expertise, and may vary from the range provided below. For roles based in San Francisco and New York, the estimated base salary range for this role is $126,000-$146,000. By clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s Global Recruiting Privacy Policy . #LI-Onsite A Note on AI You don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on. Equal Opportunity & Accommodations We hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know. Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Pursuing a bachelor's or master's degree in computer science, engineering, or another related field",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Must be able to start full time prior to July 27, 2026",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Previous internship experience",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Working towards a proficiency of one or more programming languages such as Typescript, React, Python, etc.",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Typescript",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "React",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "familiarity with relational databases like Postgres or MySQL",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "explored AI/ML through coursework, projects, internships, or hackathons",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "leveraging LLMs, embeddings, and other AI technologies",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "building model-powered features end-to-end (UX, APIs, retrieval, orchestration, quality, and reliability)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "improving model integration and performance (latency, cost, safety, robustness)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "building the infrastructure that supports model serving and experimentation",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "creating evaluation frameworks and automated/human-in-the-loop testing",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "comfortable learning how different parts of a product fit together (UI, APIs, data)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "experience with any part of our technology stack: React, TypeScript, Node.js, Postgres, etc.",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Node.js",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Postgres",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfortable working onsite in-person in San Francisco office (5 days/week or hybrid per company norm)",
+     "confidence": 0.6,
+     "why": "The '#LI-Onsite' tag and San Francisco location signal an in-office work expectation not explicitly detailed in the text."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with LLM APIs and vector/embedding-based retrieval systems (e.g., vector databases)",
+     "confidence": 0.65,
+     "why": "The role explicitly mentions leveraging LLMs, embeddings, and retrieval, implying hands-on familiarity with related tooling even though it's only described at a high level for a new grad."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Ability to work with cloud infrastructure/services for model serving and experimentation",
+     "confidence": 0.5,
+     "why": "Mention of 'model serving and experimentation infrastructure' under Model & systems engineering implies exposure to cloud platforms (AWS/GCP/etc.) though not named explicitly."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Understanding of production monitoring, observability, and reliability practices (e.g., logging, alerting)",
+     "confidence": 0.55,
+     "why": "The 'add monitoring + guardrails, improve latency/cost/reliability' achievement implies knowledge of production monitoring tools/practices beyond basic coding."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to navigate ambiguity and work with minimal supervision typical of a fast-scaling startup environment",
+     "confidence": 0.5,
+     "why": "Notion's team/department is 'unknown' and described as small cross-functional AI teams, implying a startup-like autonomy expectation despite being a new-grad role."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Willingness to work at fast pace with frequent iteration cycles typical of a well-funded tech scale-up",
+     "confidence": 0.4,
+     "why": "Notion's competitive SF market and high-growth product context (millions of users) implies adaptation to rapid iteration and high-visibility feature shipping."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Basic understanding of AI safety and responsible AI practices",
+     "confidence": 0.45,
+     "why": "Mention of 'safety, robustness' in model & systems engineering implies some grounding in responsible AI concepts, even though not explicitly required."
+    }
+   ]
+  },
+  {
+   "external_id": "b31ce253-4238-4ed6-a5a2-73b63cbf1709",
+   "title": "Software Engineer, AI Capture",
+   "location": "San Francisco, California",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/notion/b31ce253-4238-4ed6-a5a2-73b63cbf1709",
+   "collected": "2026-07-06",
+   "description": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work. About The Role Build the most advanced AI Meeting Notes product — and expand it into broader “AI data capture” features that help teams turn conversations into durable context, tasks, and knowledge. Our mission is to 10x the rate of business context & data that enters Notion — optimized for agents — so teams get superhuman memory across workstreams and customers. Notion workspaces that use AI Meeting Notes already enter 6x more data on a daily basis, so we’re well on our way. What You'll Achieve Ship end-to-end product experiences across capture → transcript → summary → follow-ups (full-stack ownership). Make meeting & data capture feel effortless and magical (e.g., speaker identification via audio waveforms, richer in-meeting UX, smarter organization). Improve summary quality that teams trust: structure, factuality, and citations that make downstream agents and humans more capable. Raise the bar on reliability & observability across the pipeline (SLOs, debugging workflows, incident response) for realtime systems. Build agentic meeting workflows that turn discussions into tasks, follow-ups, and organized knowledge — so “we talk and things get done.” Deliver enterprise readiness: sharing/permissions, compliance, and scalability for our fastest-growing customers. Skills You'll Need to Bring 10+ years shipping production software, with a strong track record of owning features end-to-end Strong full-stack engineering skills (frontend + backend) and excitement to own user-facing product end-to-end. Product-minded craftsmanship: you sweat details, iterate quickly, and use data and user feedback to guide decisions. Experience building and operating production systems (debugging, on-call/incident response, performance, and reliability). Ability to work across ambiguous problem spaces, align stakeholders, and drive execution with high ownership. You don’t need to be an AI expert, but you’re curious and willing to adopt AI tools to work smarter and deliver better results. Nice to Haves Experience with LLM / applied AI product development (prompting, evals, model integrations, or quality measurement). Experience with media / realtime pipelines (audio, transcription, diarization, streaming, low-latency processing). Experience building for enterprise customers (permissions models, compliance, scale, and security). Notion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the candidate’s experience and expertise, and may vary from the range provided below. For roles based in San Francisco, the estimated base salary range for this role is $272,000 - $320,000 per year. By clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s Global Recruiting Privacy Policy . #LI-Onsite A Note on AI You don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on. Equal Opportunity & Accommodations We hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know. Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "10+ years shipping production software",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "strong track record of owning features end-to-end",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong full-stack engineering skills (frontend + backend)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "excitement to own user-facing product end-to-end",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Product-minded craftsmanship: sweat details, iterate quickly",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "use data and user feedback to guide decisions",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience building and operating production systems",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "debugging, on-call/incident response, performance, and reliability",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Ability to work across ambiguous problem spaces, align stakeholders, and drive execution with high ownership",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "curious and willing to adopt AI tools",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Experience with LLM / applied AI product development (prompting, evals, model integrations, or quality measurement)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Experience with media / realtime pipelines (audio, transcription, diarization, streaming, low-latency processing)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Experience building for enterprise customers (permissions models, compliance, scale, and security)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "reliability & observability across the pipeline (SLOs, debugging workflows, incident response)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "speaker identification via audio waveforms",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "sharing/permissions, compliance, and scalability",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to mentor and set technical direction for other engineers",
+     "confidence": 0.65,
+     "why": "10+ years experience requirement combined with high ownership over an ambiguous, cross-functional problem space implies acting as a technical lead without an explicit management title."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Bachelor's or advanced degree in Computer Science or equivalent practical experience",
+     "confidence": 0.4,
+     "why": "Standard baseline for senior full-stack software engineering roles at well-funded tech companies like Notion, though not stated explicitly."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work on-site in San Francisco with limited remote flexibility",
+     "confidence": 0.8,
+     "why": "The '#LI-Onsite' tag signals a required physical presence not explicitly described in the body text."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Familiarity with distributed systems design for scaling realtime data pipelines",
+     "confidence": 0.6,
+     "why": "The emphasis on reliability, SLOs, and realtime meeting capture pipelines implies experience with distributed backend architectures beyond what is explicitly stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with cloud infrastructure and monitoring tools (e.g., Datadog, Prometheus, AWS/GCP)",
+     "confidence": 0.5,
+     "why": "Mention of observability, incident response, and SLOs for production systems implies familiarity with standard monitoring/cloud tooling, though no specific tools are named."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort operating in a fast-paced startup-like environment with rapidly evolving product scope",
+     "confidence": 0.55,
+     "why": "Notion's framing around ambiguous problem spaces and iterative craftsmanship at a high-growth company implies adaptability to fast-changing priorities not explicitly stated as a requirement."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Security-conscious engineering practices for handling sensitive meeting/audio data",
+     "confidence": 0.55,
+     "why": "The role involves capturing enterprise meeting content and mentions compliance/enterprise readiness, implying data security awareness beyond what's explicitly listed."
+    }
+   ]
+  },
+  {
+   "external_id": "bc9a9573-e963-48a7-b7b9-a32017f28916",
+   "title": "AI Applications Engineer",
+   "location": "San Francisco, California",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/notion/bc9a9573-e963-48a7-b7b9-a32017f28916",
+   "collected": "2026-07-06",
+   "description": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work. About The Role We’re looking for an AI Applications Engineer to help drive Notion’s business transformation efforts. In this role, you’ll be a strategic partner to our internal stakeholders (primarily GTM, Finance and People teams) and deliver and scale creative AI-driven solutions to multi-faceted problems with measurable business impact. You’ll also build reusable components, evaluation patterns, and operational guardrails that make AI delivery repeatable across teams. This role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days. What You’ll Achieve Work with stakeholders to discover opportunities from ambiguous problem statements, translate them into scoped solutions, and drive iterative releases from idea to adoption Build and ship end‑to‑end AI solutions—from problem framing through data readiness, modeling, evaluation, and production rollout Establish evaluation and production-readiness patterns (metrics, monitoring, human-in-the-loop, rollout plans) so solutions are reliable at scale Create reusable components, tooling, templates, and playbooks that accelerate future projects and enable other teams to ship safely Skills You’ll Need To Bring 4-8 years of experience as a Software Engineer or Data Engineer (or equivalent), with a track record of building and operating production systems end-to-end across application code, data, and infrastructure. Domain experience partnering with GTM and Finance is a plus. Experience building AI-enabled applications in production (LLMs and/or classical ML), including prompt + tool orchestration, retrieval, evaluation, and iteration based on real-world feedback. Strong production-readiness instincts, including observability, monitoring, quality gates, incident response, and safe rollouts/rollbacks in live business workflows. Systems and integration fluency across APIs, data pipelines, and enterprise tools (e.g., CRM, finance, ticketing, HRIS), with the ability to navigate messy systems and still deliver reliable outcomes. Impact-driven approach to technology: You use technology to drive measurable user and business outcomes, not as an end in itself. You stay current with tools like Cursor, Claude Code, and other AI-assisted development environments, and you’re pragmatic about choosing what delivers the most value. Thoughtful problem-solving: You start with a clear understanding of context, align technical and non-technical partners, and translate AI concepts into actionable business outcomes. You navigate ambiguity and decompose complex problems into clean solutions. Empathetic communication and collaboration: You communicate nuanced ideas clearly and enjoy collaborating across engineering, data, and business teams. Familiarity with security, privacy, and governance for AI (access controls, PII handling, vendor/tool risk, auditability). Notion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the candidate’s experience and expertise, and may vary from the range provided below. For roles based in San Francisco, the estimated base salary range for this role is $152,000 - $250,000 per year. By clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s Global Recruiting Privacy Policy . #LI-Onsite A Note on AI You don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on. Equal Opportunity & Accommodations We hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know. Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "4-8 years of experience as a Software Engineer or Data Engineer",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "track record of building and operating production systems end-to-end",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Domain experience partnering with GTM and Finance",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience building AI-enabled applications in production (LLMs and/or classical ML)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "prompt + tool orchestration",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "retrieval",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "evaluation, and iteration based on real-world feedback",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "observability, monitoring, quality gates, incident response",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "safe rollouts/rollbacks in live business workflows",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Systems and integration fluency across APIs, data pipelines, and enterprise tools",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "CRM, finance, ticketing, HRIS",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Cursor",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Claude Code",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "AI-assisted development environments",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Familiarity with security, privacy, and governance for AI",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "access controls, PII handling, vendor/tool risk, auditability",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "establish evaluation and production-readiness patterns",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "human-in-the-loop",
+     "confidence": 0.85,
+     "why": null
+    }
+   ]
+  },
+  {
+   "external_id": "e3944777-d4a8-41d2-88ab-32daef949d4e",
+   "title": "Application Security Engineer, AI Security",
+   "location": "San Francisco, California",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/notion/e3944777-d4a8-41d2-88ab-32daef949d4e",
+   "collected": "2026-07-06",
+   "description": "Who We Are Notion is the collaborative AI workspace where teams and agents think together . We're building one place where your knowledge, projects, meetings, and AI tools live side by side, so work is faster, clearer, and less fragmented. Millions of individuals, small teams, and large companies run their work on Notion. Notinos (our employees) are customer zero in bringing this future of work to life. We care about craft, building things that last, and the belief that great work is still fundamentally human. Our goal isn’t to ship the next feature. Each and every team of Notinos is working to set the standard for how humans work together in the AI era. From building a business’s system of record to making and managing AI agents to automating away the busy work, we care deeply about giving our customers more time for their life’s work. About The Role Millions of people use Notion — and this number is increasing every day. Our users depend on us to deliver a secure and trustworthy experience, and we value this more than anything. We want to keep building on that trust, while also continuing to amaze our users with the tools they can build in Notion. This is where you come in — to help us forge a strong, reliable path forward to the future. The Notion application is flexible, powerful and always evolving. With a product that needs to scale to meet the needs of many thousands of businesses globally. They rely on us to protect their data and that of their customers. Notion is looking for security engineers that have a passion for securing complex products. As an Application Security Engineer working on AI Security you will be a consultant, advocate and builder that is hyper focused on preventing and eliminating security risk for Notion’s AI products. This role can be based in either San Francisco or New York City. We work from our offices on Mondays, Tuesdays and Thursdays (our Anchor Days) because we do our best thinking and building together in person. We’re looking for someone who’s excited to work alongside the team during those days. What You'll Achieve Help define the security models for Notion’s products as they ship, giving guidance to engineering and product teams to ensure new features meet strict enterprise security requirements. Perform hands on testing and develop automated red teaming for AI and agentic features, especially focused on AI specific risks like prompt injection. Make the secure path the easy path for product teams by providing design guidance and finding architectural solutions that eliminate classes of vulnerabilities. Provide developers guidance and education on security and privacy best practices that prevent the authoring of vulnerabilities; leverage skills, MCP enabled tools, and hooks to help prevent vulnerabilities for developers using agentic coding tools. Participate in and drive mitigation strategies during AppSec related incident responses. Skills You'll Need to Bring Security Architecture expertise: You have at least 6+ years of experience working with product teams to design and/or build secure software. Thoughtful problem-solving: For you, problem-solving starts with a clear and accurate understanding of the context. You can decompose tricky problems and work towards a clean solution, by yourself or with teammates. You're comfortable asking for help when you get stuck. Impact-driven approach to technology: You use technology to drive measurable user and business outcomes, not as an end in itself. You stay current with tools like Cursor, Claude Code, and other AI-assisted development environments, and you’re pragmatic about choosing what delivers the most value. Pragmatic and business-oriented: You care about business impact and prioritize projects accordingly. As a product security expert you communicate and facilitate understand of the threat model and risks with the goal to balance the right security investments with the right bottom line outcomes. Empathetic communication: You communicate nuanced ideas clearly, whether you're explaining technical decisions in writing or brainstorming in real time. In disagreements, you engage thoughtfully with other perspectives and compromise when needed. Startup mentality: You are comfortable navigating the fast moving, unstructured nature of a hyper-growth startup. You are self-motivated to add value and bias towards action. You don’t need to be an AI expert, but you’re curious and willing to adopt AI tools to work smarter and deliver better results Nice To Haves Experience building AI-enabled applications in production (LLMs and/or classical ML), including prompt + tool orchestration, retrieval, evaluation, and iteration based on real-world feedback. Published reports of vulnerabilities you have found or AppSec related blog posts, especially anything AI related Participation in bug bounty programs or capture the flag exercises Involvement in local or regional security user groups or conferences Notion is committed to providing highly competitive cash compensation, equity, and benefits. The compensation offered for this role will be based on multiple factors such as location, the role’s scope and complexity, and the candidate’s experience and expertise, and may vary from the range provided below. For roles based in San Francisco and New York, the estimated base salary range for this role is $230,000 - $280,000 per year. For qualified candidates, Notion may consider a full-time remote candidate. By clicking “Submit Application”, I understand and agree that Notion and its affiliates and subsidiaries will collect and process my information in accordance with Notion’s Global Recruiting Privacy Policy . #LI-Onsite A Note on AI You don’t need deep AI expertise for every role, but we do expect every Notino to be intellectually curious, drawn to tinkering and discovery, and excited to use AI as a real collaborator in their work. For some roles, AI fluency is a core requirement — when that’s the case, we'll say so explicitly in the qualifications. People who thrive here don’t treat AI as a novelty. They use it to think better, and make their work easier for others to build on. Equal Opportunity & Accommodations We hire talented people from a wide range of backgrounds. If you’re excited about this role but don’t meet every bullet, we still encourage you to apply. Notion is an equal opportunity employer and does not discriminate on the basis of any legally protected characteristic. Consistent with applicable law, we will consider for employment qualified applicants with arrest and conviction records. Notion provides reasonable accommodations during the application process; if you need one, please let your recruiter know. Notion is proud to be an equal opportunity employer. We do not discriminate in hiring or any employment decision based on race, color, religion, national origin, age, sex (including pregnancy, childbirth, or related medical conditions), marital status, ancestry, physical or mental disability, genetic information, veteran status, gender identity or expression, sexual orientation, or other applicable legally protected characteristic. Notion considers qualified applicants with criminal histories, consistent with applicable federal, state and local law. Notion is also committed to providing reasonable accommodations for qualified individuals with disabilities and disabled veterans in our job application procedures. If you need assistance or an accommodation due to a disability, please let your recruiter know.",
+   "requirements": [
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience with threat modeling methodologies (e.g., STRIDE) for enterprise SaaS applications",
+     "confidence": 0.6,
+     "why": "Role explicitly requires defining security models and guiding product teams to meet enterprise security requirements, which typically relies on formal threat modeling frameworks not named in the text."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with SOC 2, ISO 27001, or similar compliance frameworks relevant to enterprise B2B SaaS customers",
+     "confidence": 0.55,
+     "why": "Notion serves 'thousands of businesses globally' and must meet 'strict enterprise security requirements,' implying compliance certification knowledge common in enterprise SaaS security roles."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Ability to write or review secure code in common backend languages (e.g., TypeScript/Node.js, Go, or Python)",
+     "confidence": 0.5,
+     "why": "Hands-on architecture and vulnerability elimination work with product engineering teams implies fluency in the languages/stack Notion likely uses for its product."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or influencing engineering teams without formal authority",
+     "confidence": 0.65,
+     "why": "6+ years experience combined with a consultative, advocate role guiding product/engineering teams implies informal technical leadership expected at senior IC level."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to participate in on-call or incident response rotations outside standard hours",
+     "confidence": 0.5,
+     "why": "Explicit mention of driving AppSec incident response mitigation implies readiness to respond outside normal working hours as is typical in security engineering roles at scaling startups."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with LLM application security tooling or frameworks (e.g., guardrails, LLM firewalls, prompt injection scanners)",
+     "confidence": 0.55,
+     "why": "The focus on automated red teaming for prompt injection and AI-specific risks implies familiarity with emerging AI security tooling beyond what's explicitly listed."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort working in a fast-paced, in-person collaborative environment with frequent context switching across multiple product teams",
+     "confidence": 0.4,
+     "why": "The 'Anchor Days' in-office requirement and hyper-growth startup framing implies adaptability to frequent in-person cross-team collaboration expected of senior hires."
+    }
+   ]
+  }
+ ]
+}

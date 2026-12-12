@@ -7,6 +7,7 @@ from dashboard.views.keywords import clear_report_cache
 from db.queries import archive_jobs_first_seen_before, count_archivable, unarchive_all
 from ingestion.discovery import MAX_PAGES, SearchSpec, build_query
 from ingestion.cleanup import clean_stored_html, count_html_postings
+from ingestion.job_bank import count_unloaded, load_bank
 from ingestion.pipeline import run_pipeline
 from ingestion.registry import ATS_REGISTRY
 from requirements_extraction.pipeline import (
@@ -164,6 +165,25 @@ def _archive_section() -> None:
         st.rerun()
 
 
+def _job_bank_section() -> None:
+    st.subheader("Load the job bank")
+    st.caption(
+        "Adds the public job descriptions that come with this project (job_bank/), requirements included. "
+        "Jobs you already have are left alone. Some postings may have closed since they were collected."
+    )
+    try:
+        count = count_unloaded()
+    except (OSError, ValueError, KeyError) as exc:
+        st.error(md_escape(f"The job bank can't be read: {exc}"))
+        return
+    if st.button(f"Load {count} job(s)", disabled=count == 0, width="stretch"):
+        with st.spinner("Loading..."):
+            added = load_bank()["added"]
+        clear_report_cache()
+        flash(f"Added {added} job(s) from the job bank.")
+        st.rerun()
+
+
 def _html_cleanup_section() -> None:
     st.subheader("Clean HTML from stored postings")
     count = count_html_postings()
@@ -188,6 +208,8 @@ def render() -> None:
         with st.container(border=True):
             st.header("Free, local")
             st.markdown(":green-badge[:material/home: No API cost]")
+            _job_bank_section()
+            st.divider()
             _archive_section()
             st.divider()
             _html_cleanup_section()

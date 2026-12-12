@@ -1,0 +1,349 @@
+{
+ "company": "ombud",
+ "ats_type": "greenhouse",
+ "board_token": "ombud",
+ "jobs": [
+  {
+   "external_id": "8599080002",
+   "title": "Senior Full Stack AI Engineer",
+   "location": "Denver, CO",
+   "remote": false,
+   "department": "Engineering",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/ombud/jobs/8599080002",
+   "collected": "2026-07-06",
+   "description": "Location: Denver, CO (hybrid — Tue/Wed/Thu in office)\n\nReports to: CEO\n\nThe role\n\nWe're hiring a senior full-stack engineer to build the next generation of Ombud's agentic AI platform. The work splits across two domains: building the agentic engine itself (LlamaIndex / agent orchestration / tool calling / evaluation pipelines) and the ML data engineering that supports it (embeddings, vector store operations, retrieval quality, RAG/CAG architectures).\n\nThese are high-output IC roles. You will ship production code, own systems end-to-end, and operate without a layer of engineering management between you and the product direction. You will work directly with the CEO on architectural decisions and directly with the platform engineer on production deployment. We are not hiring engineering managers and we are not hiring junior engineers.\n\nWhat you'll own\n\nOmbuddy Native: our next-generation agentic platform replacing the existing Chrome extension. Production agent orchestration, tool design, multi-step reasoning workflows.\n\nRAG and CAG architecture: embeddings, retrieval, re-ranking, caching strategies. We use LlamaIndex and Qdrant today; we will evolve the stack as needed.\n\nLLM integration with Anthropic Claude (primary), with multi-model routing where it makes sense.\n\nEvaluation pipelines: how we measure response quality, regression-test prompts, and ship LLM-dependent features with confidence.\n\nSelf-service infrastructure: customer onboarding flows, content ingestion automation, in-product setup experiences.\n\nFull-stack feature delivery across Python (primary backend), Node.js (legacy services), React (frontend), PostgreSQL, and Elasticsearch.\n\nProduction operations: own your features through deployment, monitoring, and customer-facing incidents.\n\nCode review and technical mentorship within a small, senior engineering team.\n\nMust-haves\n\n6+ years of professional full-stack software engineering experience, with demonstrated production system ownership.\n\nDeep Python fluency. JavaScript / TypeScript / React competence.\n\nHands-on production experience integrating LLMs into product (Anthropic, OpenAI, Google) — not academic, not prototype work, but features that customers use.\n\nWorking knowledge of RAG architectures, embeddings, vector databases, and the trade-offs between retrieval and context-caching approaches.\n\nFluency with Claude Code or similar AI-augmented development workflows. We expect our engineers to use AI as a force multiplier on their own output.\n\nStrong intuition for system design: can take a vague product goal, design the architecture, and ship the implementation without needing intermediate hand-holding.\n\nComfort operating in a small team without a layer of engineering management. You bring problems with proposed solutions, not just problems.\n\nWillingness to be in-office Tuesday through Thursday in Denver.\n\nNice-to-haves\n\nProduction experience with LlamaIndex, LangChain, LangGraph, or similar agent orchestration frameworks.\n\nExperience designing and operating evaluation pipelines for LLM applications (Langfuse, Braintrust, or custom).\n\nVector database operations at scale (Qdrant, Pinecone, Weaviate).\n\nBrowser extension or Office add-in development (Chrome extensions, Office365 / Excel add-ins).\n\nOpen source contributions, particularly in the AI tooling ecosystem.\n\nPrior experience in revenue operations, sales enablement, or response management software.\n\nWhat success looks like\n\nFirst 30 days\n\nShip your first production pull request within the first two weeks.\n\nDevelop a working mental model of the codebase across the agentic engine, frontend, and platform layers.\n\nTake ownership of one feature in flight.\n\nFirst 60 days\n\nOwn a feature end-to-end: design, implementation, deployment, observability.\n\nContribute meaningfully to an architectural decision (engine choice, retrieval strategy, eval design).\n\nBe on-call rotation capable.\n\nFirst 90 days\n\nDrive a substantive piece of the Ombuddy Native or self-service roadmap.\n\nEstablish yourself as a trusted technical voice on architectural decisions.\n\nShip measurable improvements to either response quality, system performance, or developer velocity.\n\nWhy Ombud\n\nThis is the engineering team that builds the actual product behind the agentic enterprise era. We use Claude as a teammate, not a feature checkbox. We deploy frequently, ship real customer value, and trust our engineers to operate as senior partners — not as cogs in a sprint. If you've been waiting for an environment where your AI fluency translates directly to product impact, this is it.\n\nABOUT OMBUD\n\nOmbud is a Denver-based B2B SaaS company building the agentic AI platform that powers Revenue Operations teams at enterprises like Workday, UKG, and Prudential. Our product, Ombuddy, automates the response work — RFPs, security questionnaires, proposals — that has historically eaten enterprise sales cycles. Our 2026 strategy is to extend this from response management into Orchestrated Revenue Operations: autonomous execution of the discrete sales processes that move revenue. Our 2035 BHAG is $1B ARR powering 80% of discrete B2B sales motions.\n\nWe run on EOS. We hire for output, not pedigree. We expect honesty over politeness, decisions over discussions, and execution over enthusiasm.\n\nHOW WE WORK — PIRCC VALUES\n\nProgressive — We grow. We learn. We push the model forward, not protect the status quo.\n\nIntegrity — We do the right thing and keep our commitments. Said and done are the same thing.\n\nResourceful — We turn constraints into creativity. We do more with less and bring solutions, not problems.\n\nCustomer-Centric — Our customers' success is the metric that matters. We anticipate their needs and earn their trust.\n\nCommunity — We build a team people want to be part of, and we invest in the communities we serve.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LlamaIndex / agent orchestration / tool calling / evaluation pipelines",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "embeddings, vector store operations, retrieval quality, RAG/CAG architectures",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "ship production code, own systems end-to-end",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "operate without a layer of engineering management",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "work directly with the CEO on architectural decisions",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "not hiring engineering managers and not hiring junior engineers",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Production agent orchestration, tool design, multi-step reasoning workflows",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "RAG and CAG architecture: embeddings, retrieval, re-ranking, caching strategies",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "use LlamaIndex and Qdrant today",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LLM integration with Anthropic Claude (primary)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "multi-model routing",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Evaluation pipelines: measure response quality, regression-test prompts",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Self-service infrastructure: customer onboarding flows, content ingestion automation",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Python (primary backend)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Node.js (legacy services)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "React (frontend)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "PostgreSQL",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Elasticsearch",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "own your features through deployment, monitoring, and customer-facing incidents",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Code review and technical mentorship within a small, senior engineering team",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "6+ years of professional full-stack software engineering experience",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "demonstrated production system ownership",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Deep Python fluency",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "JavaScript / TypeScript / React competence",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Hands-on production experience integrating LLMs into product (Anthropic, OpenAI, Google)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Working knowledge of RAG architectures, embeddings, vector databases",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "trade-offs between retrieval and context-caching approaches",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Fluency with Claude Code or similar AI-augmented development workflows",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong intuition for system design",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Comfort operating in a small team without a layer of engineering management",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "bring problems with proposed solutions, not just problems",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Willingness to be in-office Tuesday through Thursday in Denver",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Production experience with LlamaIndex, LangChain, LangGraph, or similar agent orchestration frameworks",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "evaluation pipelines for LLM applications (Langfuse, Braintrust, or custom)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Vector database operations at scale (Qdrant, Pinecone, Weaviate)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Browser extension or Office add-in development (Chrome extensions, Office365 / Excel add-ins)",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Open source contributions, particularly in the AI tooling ecosystem",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Prior experience in revenue operations, sales enablement, or response management software",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Be on-call rotation capable",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Ability to design and implement CI/CD pipelines and deployment automation for production services",
+     "confidence": 0.55,
+     "why": "Role requires 'owning features through deployment, monitoring' without a dedicated DevOps/platform team layer beyond one platform engineer, implying engineer must handle deployment tooling themselves."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with observability/monitoring tools (e.g., Datadog, Grafana, Sentry)",
+     "confidence": 0.6,
+     "why": "Explicit mention of owning 'deployment, monitoring, and customer-facing incidents' implies hands-on use of monitoring/alerting tooling not named in the text."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Experience with on-call incident response and debugging production outages under pressure",
+     "confidence": 0.65,
+     "why": "'Be on-call rotation capable' by day 60 and 'customer-facing incidents' ownership imply direct incident response duties typical of small startup teams without dedicated SRE."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Startup/small-team adaptability and comfort with ambiguity and limited process",
+     "confidence": 0.6,
+     "why": "Small senior team, no engineering management layer, reporting directly to CEO, and EOS/'execution over enthusiasm' culture imply need for self-direction in an unstructured, resource-constrained environment."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to communicate technical tradeoffs clearly to non-engineering executives (e.g., CEO)",
+     "confidence": 0.6,
+     "why": "Direct reporting line to CEO and 'work directly with the CEO on architectural decisions' implies strong executive-facing communication skills beyond pure engineering."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Understanding of SaaS security/compliance considerations relevant to enterprise customers (e.g., SOC2, data handling for security questionnaires)",
+     "confidence": 0.5,
+     "why": "Company serves large enterprises (Workday, UKG, Prudential) and product handles security questionnaires/RFPs, implying awareness of enterprise data security/compliance norms even though not explicitly stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or informally leading engineers despite being an IC",
+     "confidence": 0.55,
+     "why": "Posting lists 'code review and technical mentorship within a small, senior engineering team' as ownership, implying informal leadership expectations beyond just individual contribution."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with cost/performance tradeoffs of LLM API usage at scale",
+     "confidence": 0.5,
+     "why": "Production LLM integration with multi-model routing and RAG/CAG caching strategies implies need to manage inference cost and latency trade-offs, not explicitly mentioned."
+    }
+   ]
+  }
+ ]
+}

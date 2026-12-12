@@ -1,0 +1,522 @@
+{
+ "company": "palantir",
+ "ats_type": "lever",
+ "board_token": "palantir",
+ "jobs": [
+  {
+   "external_id": "53fb4c05-f949-4146-a046-5c063c36a628",
+   "title": "Forward Deployed Software Engineer - Spain",
+   "location": "Madrid, Spain",
+   "remote": false,
+   "department": "Delta",
+   "seniority": "Full-time",
+   "url": "https://jobs.lever.co/palantir/53fb4c05-f949-4146-a046-5c063c36a628",
+   "collected": "2026-07-06",
+   "description": "A World-Changing Company\n\nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\nThe Role\n\nForward Deployed Software Engineers (FDSEs) work directly with customers to quickly understand their greatest problems and design and implement solutions to use data against them. Our customers rely on Palantir’s platforms for some of their most critical operations, and projects often start with an open ended question like “Why are we delaying so many flights?” or “How can we better identify instances of money laundering?” As an FDSE, you’ll apply your problem solving ability, creativity, and technical skills to help organizations use their data to drive a real impact in the world. You’ll have the opportunity to gain rare insight into and contribute to some of the world’s most important industries and institutions.\n\nAs an FDSE your responsibilities look similar to those of a startup CTO: you’ll work in small teams with minimal supervision and own end-to-end execution of high stakes projects. Your day might span discussing architecture with fellow engineers, wrangling massive-scale data, coding a custom web app, speaking with customer executives, or establishing strategy for your team.\n\nWhether you aspire to be an entrepreneur or an engineering leader, we believe Palantir is the best place — with the best colleagues — to learn how. You’ll learn how to unpack a problem and understand the costs and consequences of its solution. You’ll learn new technologies and languages, and even develop them yourself. You’ll work autonomously and make decisions independently, within a community that will support and challenge you as you grow and develop.\n\nOur Principles\nImpact: We take on meaningful and challenging projects that change the world for the better.\nOwnership: We see projects through from beginning to end, working through any obstacles we may encounter.\nCollaboration: We work internally with people from a variety of backgrounds — such as other FDSEs, product teams, and Deployment Strategists. We also work externally with our customers, often on-site, to understand and solve their problems.\nTrust: We trust each other to effectively manage time and priorities and give people the space to think for themselves.\nGrowth: We encourage ourselves and our peers to seek new challenges and opportunities for growth, as well as find new ways to innovate and share knowledge.\nLearning: We often face entirely novel problems where we need to pick up a lot of new knowledge and learn how to use it to make progress. We believe experiential learning is one of the best teachers.\n\nWhat We Value\nA highly analytical mindset and eagerness to solve technical problems with data structures, storage systems, cloud infrastructure, front-end frameworks, and other technical tools.\nExperience or interest in working with and using large scale data to solve valuable business problems.\nDemonstrated ability to collaborate effectively in teams of technical and non-technical individuals, and comfortable working in a rapidly changing environment with dynamic objectives and iteration with users.\nAbility to continuously learn, work independently, and make decisions with minimal supervision.\n\nWhat We Require\n1+ years of relevant, post-college work experience.\nStrong engineering background, preferred in fields such as Computer Science, Mathematics, Software Engineering, Physics, and Data Science.\nStrong coder with shown proficiency in programming languages such as Python, Java, C++, TypeScript/JavaScript, or similar.\nAbility and interest to travel up to 25%, as needed to client sites, but flexible based on personal preferences.\nSecurity clearance or the ability to obtain a clearance.\nSpanish language fluency.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "1+ years of relevant, post-college work experience",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Strong engineering background",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Computer Science, Mathematics, Software Engineering, Physics, and Data Science",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong coder with shown proficiency in programming languages",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Java",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "C++",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "TypeScript/JavaScript",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Ability and interest to travel up to 25%",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Security clearance or the ability to obtain a clearance",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Spanish language fluency",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "data structures, storage systems, cloud infrastructure, front-end frameworks",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "work autonomously and make decisions independently",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "own end-to-end execution of high stakes projects",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "work in small teams with minimal supervision",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "collaborate effectively in teams of technical and non-technical individuals",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "working with and using large scale data to solve valuable business problems",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Willingness to work with sensitive government or defense-related data given security clearance requirement",
+     "confidence": 0.7,
+     "why": "The explicit requirement for security clearance implies work involves government/defense or highly sensitive data domains."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with data privacy and handling regulations (e.g., GDPR) applicable in Spain/EU",
+     "confidence": 0.6,
+     "why": "Location in Madrid, Spain (EU) working with large-scale customer data implies need to understand EU data protection law like GDPR."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "English language proficiency for internal collaboration and documentation",
+     "confidence": 0.6,
+     "why": "Palantir is a US-based multinational company; despite requiring Spanish fluency for local clients, internal engineering communication and tooling are typically in English."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or informally leading small technical teams",
+     "confidence": 0.55,
+     "why": "Description of role responsibilities 'similar to those of a startup CTO' and working with minimal supervision implies leadership expectations despite only 1+ years experience required."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort with frequent travel and time away from home, including possible short-notice trips",
+     "confidence": 0.5,
+     "why": "The 25% travel requirement to client sites combined with startup-like autonomy suggests adaptability to unpredictable travel schedules."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Ability to work with cloud infrastructure platforms such as AWS, Azure, or GCP",
+     "confidence": 0.55,
+     "why": "The 'What We Value' section mentions 'cloud infrastructure' as an area of technical problem solving, implying hands-on cloud platform experience is expected even though not explicitly named."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Adaptability to work within regulated or classified environments requiring discretion and confidentiality",
+     "confidence": 0.55,
+     "why": "Security clearance requirement combined with critical operations context (e.g., defense, finance) implies need for discretion in handling sensitive information."
+    }
+   ]
+  },
+  {
+   "external_id": "636fc05c-d348-4a06-be51-597cb9e07488",
+   "title": "Forward Deployed AI Engineer",
+   "location": "New York, NY",
+   "remote": false,
+   "department": "Delta",
+   "seniority": "Full-time",
+   "url": "https://jobs.lever.co/palantir/636fc05c-d348-4a06-be51-597cb9e07488",
+   "collected": "2026-07-06",
+   "description": "A World-Changing Company\n\nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\nThe Role\n\nForward Deployed AI Engineers work directly with customers owning Gen AI strategy and implementation. On a daily basis, you will build end-to-end workflows, take them to production, and solve real world problems at the largest scale. You will have ample opportunity to contribute learnings from the field back to the Palantir AIP product suite.\n\nYou will be on the forefront of extending Palantir's existing footprint and strategy into new markets and problem spaces opened up by Gen AI.\n\nCore Responsibilities\n\nForward Deployed AI Engineers’ responsibilities look similar to those of a hands-on AI startup CTO: you’ll work in small teams to own delivery of high stakes projects with clients. A day’s work may include building LLM workflows on a large scale, interacting with customers to understand their needs and set their AI strategy, but the most impact will be driven by implementing solutions into the real world of our partner's organizations.\n\nDo you aspire to be an entrepreneur or an Applied AI leader? We believe Palantir is the best place — with the best colleagues — to learn how!\n\nWhat We Value\nEngineering mindset, focused on delivering production solutions with Gen AI, data processing pipelines, and advanced analytics tools.\nSolving real business problems, not academic benchmarks.\nAbility to collaborate efficiently in teams of technical and non-technical individuals.\nComfort working in a dynamic environment with evolving objectives and direct iteration with users.\n\nWhat We Require\nPast experience building solutions with LLMs and a deep understanding of overall Gen AI landscape.\nStrong foundation in Machine Learning basics (Evaluation, Training, Problem Decomposition).\nStrong engineering background. Preferred fields include but are not limited to Computer Science, Mathematics, Software Engineering, Physics, and Machine Learning.\nStrong coder with demonstrated proficiency in programming languages such as Python, Java, C++, TypeScript/JavaScript, or similar.\nAbility and interest in traveling up to 25%, as needed to client sites, but flexible based on personal preferences.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Past experience building solutions with LLMs",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "deep understanding of overall Gen AI landscape",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong foundation in Machine Learning basics (Evaluation, Training, Problem Decomposition)",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong engineering background",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "fields include Computer Science, Mathematics, Software Engineering, Physics, and Machine Learning",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "proficiency in Python",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "proficiency in Java",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "proficiency in C++",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "proficiency in TypeScript/JavaScript",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "ability and interest in traveling up to 25%",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "own delivery of high stakes projects with clients",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "work in small teams",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "building LLM workflows on a large scale",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "interacting with customers to understand their needs and set their AI strategy",
+     "confidence": 0.88,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Engineering mindset, focused on delivering production solutions with Gen AI",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "data processing pipelines",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "advanced analytics tools",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Ability to collaborate efficiently in teams of technical and non-technical individuals",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Comfort working in a dynamic environment with evolving objectives",
+     "confidence": 0.8,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to obtain or hold a U.S. government security clearance",
+     "confidence": 0.6,
+     "why": "Palantir's government/defense client base and forward-deployed nature of the role commonly require clearance eligibility even though not stated explicitly."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with cloud infrastructure and deployment (e.g., AWS, Azure, GCP)",
+     "confidence": 0.55,
+     "why": "Building and deploying LLM workflows to production at scale implies familiarity with cloud platforms, standard for forward deployed engineering roles."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Client-facing communication and consulting skills",
+     "confidence": 0.75,
+     "why": "The role explicitly involves direct customer interaction and 'owning delivery' like a startup CTO, implying strong stakeholder management and presentation skills beyond pure engineering."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work irregular hours or be on-call during client engagements",
+     "confidence": 0.5,
+     "why": "Forward deployed, high-stakes client delivery work with evolving objectives typically requires flexible, non-standard working hours to meet client needs."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Leadership/ownership mindset akin to a startup CTO, including mentoring less experienced engineers",
+     "confidence": 0.6,
+     "why": "The posting compares the role to a 'hands-on AI startup CTO' working in small teams, implying informal leadership and ownership responsibilities despite no formal seniority title in the raw field."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with data security, privacy, and compliance considerations when handling sensitive client data",
+     "confidence": 0.55,
+     "why": "Palantir's work with sensitive government and enterprise data (e.g., drug development, supply chains) implies awareness of data governance and compliance even though not explicitly mentioned."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Bachelor's or advanced degree in a technical field",
+     "confidence": 0.5,
+     "why": "Listed preferred fields (CS, Math, Physics, ML) imply a formal degree requirement even though not explicitly stated as a minimum qualification."
+    }
+   ]
+  },
+  {
+   "external_id": "ff1029bd-bb6d-4d78-a03e-5f9744d0b798",
+   "title": "Forward Deployed AI Engineer",
+   "location": "London, United Kingdom",
+   "remote": false,
+   "department": "Delta",
+   "seniority": "Full-time",
+   "url": "https://jobs.lever.co/palantir/ff1029bd-bb6d-4d78-a03e-5f9744d0b798",
+   "collected": "2026-07-06",
+   "description": "A World-Changing Company\n\nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\nThe Role\n\nForward Deployed AI Engineers work directly with customers owning Gen AI strategy and implementation. On a daily basis, you will build end-to-end workflows, take them to production, and solve real world problems at the largest scale. You will have ample opportunity to contribute learnings from the field back to the Palantir AIP product suite.\n\nYou will be on the forefront of extending Palantir's existing footprint and strategy into new markets and problem spaces opened up by Gen AI.\n\nCore Responsibilities\n\nForward Deployed AI Engineers’ responsibilities look similar to those of a hands-on AI startup CTO: you’ll work in small teams to own delivery of high stakes projects with clients. A day’s work may include building LLM workflows on a large scale, interacting with customers to understand their needs and set their AI strategy, but the most impact will be driven by implementing solutions into the real world of our partner's organisations.\n\nDo you aspire to be an entrepreneur or an Applied AI leader? We believe Palantir is the best place — with the best colleagues — to learn how!\n\nWhat We Value\nEngineering mindset, focused on delivering production solutions with Gen AI, data processing pipelines, and advanced analytics tools.\nSolving real business problems, not academic benchmarks.\nAbility to collaborate efficiently in teams of technical and non-technical individuals.\nComfort working in a dynamic environment with evolving objectives and direct iteration with users.\n\nWhat We Require\nPast experience building solutions with LLMs and a deep understanding of overall Gen AI landscape.\nStrong foundation in Machine Learning basics (Evaluation, Training, Problem Decomposition).\nStrong engineering background. Preferred fields include but are not limited to Computer Science, Mathematics, Software Engineering, Physics, and Machine Learning.\nStrong coder with demonstrated proficiency in programming languages such as Python, Java, C++, TypeScript/JavaScript, or similar.\nAbility and interest in travelling up to 25%, as needed to client sites, but flexible based on personal preferences.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Past experience building solutions with LLMs",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Deep understanding of overall Gen AI landscape",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong foundation in Machine Learning basics (Evaluation, Training, Problem Decomposition)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong engineering background",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Preferred fields: Computer Science, Mathematics, Software Engineering, Physics, Machine Learning",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Proficiency in Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Proficiency in Java",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Proficiency in C++",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Proficiency in TypeScript/JavaScript",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Ability and interest in travelling up to 25%",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Own delivery of high stakes projects with clients",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Own Gen AI strategy and implementation",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Building LLM workflows on a large scale",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Building end-to-end workflows and taking them to production",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Data processing pipelines",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Advanced analytics tools",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Ability to collaborate efficiently in teams of technical and non-technical individuals",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Comfort working in a dynamic environment with evolving objectives",
+     "confidence": 0.9,
+     "why": null
+    }
+   ]
+  }
+ ]
+}

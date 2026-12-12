@@ -1,0 +1,244 @@
+{
+ "company": "blacksky",
+ "ats_type": "greenhouse",
+ "board_token": "blacksky",
+ "jobs": [
+  {
+   "external_id": "8535559002",
+   "title": "Staff Engineer, AI",
+   "location": "Herndon, VA",
+   "remote": false,
+   "department": "Technology/AI & ML 60-110",
+   "seniority": null,
+   "url": "https://boards.greenhouse.io/blacksky/jobs/8535559002?gh_jid=8535559002",
+   "collected": "2026-07-06",
+   "description": "Staff AI Engineer\n\nAbout Us:\n\nBlackSky is a real-time intelligence company. We own and operate the world's most advanced space-based intelligence platform and provide customers satellite imagery, automated analytics and high-frequency monitoring of strategic locations, economic assets and events from around the globe. BlackSky is trusted by the most demanding allied military and intelligence organizations and commercial companies to deliver foresight into critical matters that affect national security and the economy. BlackSky's data enables governments and businesses to see, understand and anticipate change as it happens, giving them the ultimate strategic advantage so they can act quickly. Our global team works with cutting-edge technology to make a difference around the world and prides itself on being people-first, customer-focused and fun.\n\nBlackSky is seeking a Staff AI Engineer to lead the architecture, development, and delivery of mission-critical AI solutions within customer environments. This is a hands-on role and an opportunity to develop and shape an exciting new growth area. The ideal candidate for this role blends deep technical ownership (roadmap, R&D, AI/ML systems) with customer-facing solution delivery (scoping, prototype-to-production, and executive communication). This senior individual contributor role will partner with CV, MLOps, Data QA, Solutions, and BD teams to ensure BlackSky delivers reliable and actionable insights. The role will be full-time based out of Herndon, VA working in our SCIF with occasional customer site commitments and will report to the Senior Manager of AI.\n\nResponsibilities:\n\nPartner with CV and MLOps to design and extend components needed to ensure models are trained, versioned, deployed, monitored, and maintained reliably in customer environments.\n\nCollaborate with the Data QA team to define annotation standards, resolve taxonomy issues, and identify data-quality improvements based on model failure modes.\n\nIndependently prototype, evaluate, and deploy AI capabilities in a secure development environment.\n\nCommunicate technical strategy, progress, risks, and opportunities clearly to leadership, cross-functional partners, and other stakeholders.\n\nContribute to proposals, white papers, and long-term strategy, shaping future mission-aligned geospatial AI investments.\n\nOwn and architect the mission-aligned roadmap for geospatial CV and applied AI, partnering with customers to translate mission requirements into technical designs and implementing core components.\n\nOther job-related duties as assigned.\n\nRequired Qualifications:\n\nMinimum of 10 years of hands-on software engineering experience, including at least 4+ years developing and deploying applied AI/ML systems and pipelines.\n\nBachelor’s degree in CS/EE/math/statistics or a related quantitative field.\n\nStrong proficiency in Python and modern ML/CV libraries such as PyTorch or TensorFlow.\n\nExperience researching, building, and evaluating production-ready CV models for detection, segmentation, change detection, or related tasks.\n\nExperience working with remote sensing imagery including geometry, radiometric normalization, augmentation, and sensor-specific challenges.\n\nHands-on experience with geospatial tools such as GDAL, Rasterio, GeoPandas, Shapely, xarray, or Zarr.\n\nExperience with modern ML infrastructure, including cloud services (e.g., AWS), containerization and orchestration platforms (e.g., Kubernetes), and the ability to adapt these systems to customer-specific or offline environments such as secure enclaves, on-prem systems, or air-gapped deployments.\n\nStrong ability to communicate complex technical concepts to diverse audiences including leadership and technical teams.\n\nMust have an active US Top Secret clearance with an SCI.\n\nPreferred Qualifications:\n\nM.S. or Ph.D. in CS/EE/math/statistics or a related quantitative field.\n\nAt least 2 years of experience designing, building, and operating AI/ML systems in secure, on-prem and/or air-gapped systems.\n\nExperience working in DoD, IC, or Fed/Civ environments.\n\nExperience designing and executing large-scale CV experiments, including dataset construction, synthetic/augmented data generation, and evaluation protocols tailored to mission needs.\n\nFamiliarity with remote sensing data sources including BlackSky, Airbus, Planet, and Vantor.\n\nDemonstrated experience designing CV/ML systems and pipelines that meet or exceed benchmarks and are optimized for production constraints such as latency and efficiency.\n\nExposure to foundation models, VLMs, and other multimodal approaches for geospatial imagery.\n\nLife at BlackSky for full-time US benefits eligible employees includes :\n\nMedical, dental, vision, disability, group term life and AD&D, voluntary life and AD&D insurance\n\nBlackSky pays 100% of employee-only premiums for medical, dental and vision and contributes $100/month for out-of-pocket expenses!\n\n15 days of PTO, 11 Company holidays, four Floating Holidays (pro-rated based on hire date), one day of paid volunteerism leave per year, parental leave and more\n\n401(k) pre-tax and Roth deferral options with employer match\n\nFlexible Spending Accounts\n\nEmployee Stock Purchase Program\n\nEmployee Assistance and Travel Assistance Programs\n\nEmployer matching donations\n\nProfessional development\n\nMac or PC? Your choice!\n\nAwesome swag\n\nBlackSky is committed to hiring and retaining a diverse workforce. We are proud to be an Equal Opportunity/Affirmative Action Employer All Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, age, national origin, sexual orientation, gender identity, disability, protected veteran status or any other characteristic protected by law.\n\nTo conform to U.S. Government space technology export regulations, including the International Traffic in Arms Regulations (ITAR) you must be a U.S. citizen, lawful permanent resident of the U.S., protected individual as defined by 8 U.S.C. 1324b(a)(3), or eligible to obtain the required authorizations from the U.S. Department of State.\n\nEEO/AAP/ Pay Transparency Statements:\n\nhttps://www.dol.gov/ofccp/regs/compliance/posters/pdf/eeopost.pdf\n\nhttps://www.dol.gov/ofccp/regs/compliance/posters/pdf/OFCCP_EEO_Supplement_Final_JRF_QA_508c.pdf",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "10 years of hands-on software engineering experience",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "4+ years developing and deploying applied AI/ML systems and pipelines",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Bachelor’s degree in CS/EE/math/statistics or related quantitative field",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong proficiency in Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "modern ML/CV libraries such as PyTorch or TensorFlow",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "building and evaluating production-ready CV models for detection, segmentation, change detection",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "working with remote sensing imagery including geometry, radiometric normalization, augmentation, and sensor-specific challenges",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "geospatial tools such as GDAL, Rasterio, GeoPandas, Shapely, xarray, or Zarr",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "modern ML infrastructure, including cloud services (e.g., AWS)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "containerization and orchestration platforms (e.g., Kubernetes)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "adapt systems to secure enclaves, on-prem systems, or air-gapped deployments",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "communicate complex technical concepts to diverse audiences including leadership",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "active US Top Secret clearance with an SCI",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "M.S. or Ph.D. in CS/EE/math/statistics or related quantitative field",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "2 years of experience designing, building, and operating AI/ML systems in secure, on-prem and/or air-gapped systems",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "experience working in DoD, IC, or Fed/Civ environments",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "designing and executing large-scale CV experiments, including dataset construction, synthetic/augmented data generation, and evaluation protocols",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "familiarity with remote sensing data sources including BlackSky, Airbus, Planet, and Vantor",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "designing CV/ML systems and pipelines optimized for production constraints such as latency and efficiency",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "exposure to foundation models, VLMs, and other multimodal approaches for geospatial imagery",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "senior individual contributor role",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "own and architect the mission-aligned roadmap for geospatial CV and applied AI",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "partner with CV, MLOps, Data QA, Solutions, and BD teams",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "reports to the Senior Manager of AI",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to work on-site in a SCIF and comply with physical/personnel security procedures for classified facilities",
+     "confidence": 0.85,
+     "why": "Role requires active TS/SCI and is based in a SCIF, implying familiarity with classified facility security protocols not explicitly detailed"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Willingness to undergo a polygraph or additional government background investigation",
+     "confidence": 0.5,
+     "why": "TS/SCI clearance requirement in an IC-adjacent government contracting environment often entails polygraph screening even though not stated"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or informally guiding junior engineers despite being an individual contributor role",
+     "confidence": 0.6,
+     "why": "Staff-level IC roles at small AI teams typically involve informal technical leadership and mentorship even though title says 'individual contributor'"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to operate with significant autonomy and set technical direction with minimal oversight",
+     "confidence": 0.7,
+     "why": "Reporting directly to a Senior Manager with broad ownership of roadmap and architecture implies high autonomy expected of a Staff-level engineer on a lean team"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with satellite/space systems data pipelines and imagery tasking workflows",
+     "confidence": 0.55,
+     "why": "Company operates a satellite intelligence platform, implying candidates should understand space-based imagery collection and tasking beyond generic remote sensing"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Understanding of government contracting deliverables (e.g., proposal writing formats, DoD/IC documentation standards)",
+     "confidence": 0.5,
+     "why": "Responsibilities include contributing to proposals and white papers within a DoD/IC-serving company, implying familiarity with government contracting norms"
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Ability to travel occasionally, including to customer sites that may have varying security and logistical requirements",
+     "confidence": 0.4,
+     "why": "Posting mentions occasional customer site commitments, implying flexibility and travel readiness for secure government/customer sites"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience collaborating cross-functionally with business development (BD) teams to support sales cycles",
+     "confidence": 0.45,
+     "why": "Explicit mention of partnering with BD teams for a technical staff role implies some experience supporting pre-sales or capture activities, a leadership-adjacent skill uncommon at junior levels"
+    }
+   ]
+  }
+ ]
+}

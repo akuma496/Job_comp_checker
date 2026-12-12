@@ -1,0 +1,1038 @@
+{
+ "company": "Distyl",
+ "ats_type": "ashby",
+ "board_token": "Distyl",
+ "jobs": [
+  {
+   "external_id": "13aa2aa1-e5e4-4bab-b2ea-7d8ff5658076",
+   "title": "AI Engineer, Evaluation",
+   "location": "San Francisco",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/13aa2aa1-e5e4-4bab-b2ea-7d8ff5658076",
+   "collected": "2026-07-06",
+   "description": "About Distyl AI Distyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations. We research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys. Distyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s. The results reflect this approach: a 100% production deployment success rate for our customers and one of the few enterprise AI companies to run a profitable business. What We Are Looking For At Distyl, we build AI systems using Evaluation-Driven Development —an approach where evaluation is not an afterthought, but the primary mechanism for iterating, improving, and trusting AI behavior in production. AI Evaluation Engineers focus on designing and implementing the evaluation systems that drive this process. They are hands-on engineers who write production Python code, build evaluation pipelines, and use structured signals to guide system design, prompt iteration, and deployment decisions for real customer-facing AI systems. This role is for engineers who believe that AI systems only improve when measurement is tightly coupled to development—and who want to apply that philosophy directly to systems that matter. Key Responsibilities Design and implement evaluation frameworks that enable Evaluation-Driven Development for AI systems deployed in customer environments Define how system quality is measured in each domain, ensuring that evaluation signals reflect real user needs, domain constraints, and business objectives Build and maintain golden test cases and regression suites in Python, using both human-authored and AI-assisted test generation to capture critical behaviors and edge cases. These test suites are treated as first-class system components that evolve alongside the AI system itself Develop and maintain evaluation pipelines—offline and online—that integrate directly into system iteration loops. Evaluation results inform prompt design, agent logic, model selection, and release readiness, ensuring that system changes are driven by measurable improvements rather than intuition alone Define, calibrate, and operate LLM-based graders, aligning automated judgments with expert human assessments. They investigate where evaluation signals diverge from real-world outcomes and refine grading approaches to maintain signal quality as systems and domains evolve Work closely with Forward Deployed AI Engineers, Architects, Product Engineers, AI Strategists, and domain experts to ensure evaluation frameworks meaningfully guide system development and deployment in production What We Require 2+ years of software engineering experience Strong Python Engineering Skills: Write clean, maintainable Python and are comfortable building evaluation and experimentation pipelines that run in production environments. You treat evaluation code with the same rigor as application code Experience with Evaluation-Driven or Experiment-Driven Development: Experience using structured evaluation or experimentation frameworks to drive system iteration, and understand the pitfalls of overfitting to metrics that don’t reflect real outcomes Ability to Translate Human Judgment into Code: Work with subject matter experts to elicit high-quality judgments and encode them into test cases, scoring functions, and graders that scale Systems-Oriented Mindset: Understand how evaluation interacts with prompts, agents, data, and deployment. You design evaluation systems that support fast iteration while maintaining trust and safety in production AI-Native Working Style: Use AI tools to generate tests, analyze failures, explore edge cases, and accelerate debugging and iteration Travel: Travel between 10-50% of the time, depending on the project, your role and level of interest in doing so What We Offer The base salary range for this role is $150K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package 100% covered medical, dental, and vision for employees and dependents 401(k) with additional perks (e.g., commuter benefits, in‑office lunch) Access to state‑of‑the‑art models, generous usage of modern AI tools, and real‑world business problems Ownership of high‑impact projects across top enterprises A mission‑driven, fast‑moving culture that prizes curiosity, pragmatism, and excellence Distyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office. . #LI-Hybrid We believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "2+ years of software engineering experience",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong Python Engineering Skills",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Write clean, maintainable Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "building evaluation and experimentation pipelines",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience with Evaluation-Driven or Experiment-Driven Development",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "using structured evaluation or experimentation frameworks to drive system iteration",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "understand the pitfalls of overfitting to metrics",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Ability to Translate Human Judgment into Code",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "encode them into test cases, scoring functions, and graders",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Systems-Oriented Mindset",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Understand how evaluation interacts with prompts, agents, data, and deployment",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "AI-Native Working Style",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Use AI tools to generate tests, analyze failures, explore edge cases",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "build evaluation pipelines",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Build and maintain golden test cases and regression suites in Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "human-authored and AI-assisted test generation",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Develop and maintain evaluation pipelines—offline and online",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Define, calibrate, and operate LLM-based graders",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "aligning automated judgments with expert human assessments",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Travel between 10-50% of the time",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience with LLM prompt engineering and prompt iteration workflows",
+     "confidence": 0.75,
+     "why": "Responsibilities mention evaluation results informing 'prompt design' and 'prompt iteration', implying hands-on prompt engineering skill even though not explicitly listed as a requirement."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with LLM APIs and frameworks (e.g., OpenAI, Anthropic, LangChain, or similar)",
+     "confidence": 0.6,
+     "why": "Role involves calibrating LLM-based graders and building evaluation pipelines for AI systems, implying practical experience with major LLM provider APIs/tooling common in applied AI companies."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work directly with enterprise customers and adapt to client-specific domain constraints",
+     "confidence": 0.65,
+     "why": "Company description emphasizes deployment across telecom, healthcare, insurance, manufacturing customers and cross-functional work with Forward Deployed Engineers, implying client-facing adaptability despite no explicit client-facing requirement stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort operating in a fast-paced startup environment with ambiguous, evolving processes",
+     "confidence": 0.6,
+     "why": "Venture-backed early-stage AI startup context (Lightspeed, Khosla-backed) implies need for adaptability and self-direction not explicitly stated in requirements."
+    },
+    {
+     "type": "context_inferred",
+     "category": "core_skill",
+     "text": "Understanding of statistical evaluation concepts (e.g., inter-rater reliability, precision/recall) for calibrating automated graders",
+     "confidence": 0.6,
+     "why": "The responsibility to 'align automated judgments with expert human assessments' and investigate signal divergence implies underlying statistical/measurement knowledge not explicitly named."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work in-office in San Francisco 3+ days per week and travel to client sites",
+     "confidence": 0.7,
+     "why": "Location metadata (San Francisco) combined with stated hybrid model and travel requirement implies geographic/onsite flexibility expectations beyond the literal role description."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Exposure to healthcare, insurance, or regulated industry compliance considerations when designing evaluation frameworks",
+     "confidence": 0.5,
+     "why": "Company serves healthcare, insurance, and other regulated industries with 'patient journeys,' implying evaluators must be sensitive to compliance/safety nuances even though not explicitly required."
+    }
+   ]
+  },
+  {
+   "external_id": "26cc59d5-af3c-4ae7-9ee9-f70733e68dd7",
+   "title": "AI Engineer",
+   "location": "London, UK",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/26cc59d5-af3c-4ae7-9ee9-f70733e68dd7",
+   "collected": "2026-07-06",
+   "description": "About Distyl AI Distyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations. We research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys. Distyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s. The results reflect this approach: a 100% production deployment success rate for our customers and one of the few enterprise AI companies to run a profitable business. What We’re Looking For We’re opening an office in London, UK and looking for AI Engineers to design and deploy production-grade AI systems powered by LLMs. At Distyl, AI Engineers work directly with Fortune 500 companies to transform complex workflows using cutting-edge AI. You’ll build and ship real-world AI applications — from intelligent agents to full-stack AI products — and see them operate at scale in mission-critical environments. This role is highly hands-on. You’ll collaborate closely with customers, define system architectures, and build reliable, high-impact AI systems from prototype to production. Engineers at Distyl also help shape technical direction across major customer engagements, guiding enterprise teams through AI adoption and deployment. Key Responsibilities Build Production AI Systems: Design, develop, and deploy robust AI applications using LLMs, including prompt engineering, agent workflows, tool use, and full-stack AI products Work Directly with Customers: Partner closely with enterprise stakeholders to understand complex problems and translate them into impactful AI solutions Lead System Architecture: Design scalable architectures for production AI systems, balancing performance, reliability, cost, and maintainability Develop Our Internal Platform: Contribute to Distillery, our internal LLM application platform, by building reusable infrastructure, tools, and workflows used across customer deployments Evaluate AI Systems Rigorously: Develop evaluation frameworks that measure model performance across accuracy, latency, cost, reliability, and safety Ship Production-Grade Systems: Ensure systems meet high standards for observability, reliability, security, and maintainability Raise the Engineering Bar: Improve development workflows, evaluation practices, and deployment strategies as our AI platform continues to evolve Who You Are 3+ years of professional software engineering experience Strong proficiency in Python or TypeScript Experience building and deploying LLM-powered applications or AI agents in production Experience with modern LLM tooling such as LangChain, LlamaIndex, Guardrails, MCP, or agent frameworks Experience implementing RAG pipelines, tool use, or multi-step AI workflows Strong understanding of AI system evaluation, debugging, and observability Experience building reliable production systems with modern DevOps practices Experience deploying AI systems in enterprise environments is a plus Experience working across cloud platforms (AWS, GCP, or Azure) is a plus Experience with agent architectures and long-horizon task execution is a plus Familiarity with responsible AI practices, including auditability and governance is a plus What We Offer Competitive salary, meaningful equity, and a comprehensive benefits package Workplace Pension Scheme with employer contributions Private Medical Insurance (PMI) offered Flexible Time Off + Holidays Lunch provided on office days Access to state-of-the-art models, generous usage of modern AI tools, and real-world business problems Ownership of high-impact projects across top enterprises A mission-driven, fast-moving culture that prizes curiosity, pragmatism, and excellence #LI-Hybrid We believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "3+ years of professional software engineering experience",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong proficiency in Python or TypeScript",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience building and deploying LLM-powered applications or AI agents in production",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Experience with modern LLM tooling such as LangChain, LlamaIndex, Guardrails, MCP, or agent frameworks",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LangChain",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LlamaIndex",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Guardrails",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "MCP",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience implementing RAG pipelines, tool use, or multi-step AI workflows",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong understanding of AI system evaluation, debugging, and observability",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience building reliable production systems with modern DevOps practices",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Experience deploying AI systems in enterprise environments is a plus",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Experience working across cloud platforms (AWS, GCP, or Azure) is a plus",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "AWS",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "GCP",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Azure",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience with agent architectures and long-horizon task execution is a plus",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Familiarity with responsible AI practices, including auditability and governance is a plus",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Design, develop, and deploy robust AI applications using LLMs, including prompt engineering, agent workflows, tool use, and full-stack AI products",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Design scalable architectures for production AI systems",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Develop evaluation frameworks that measure model performance across accuracy, latency, cost, reliability, and safety",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Ensure systems meet high standards for observability, reliability, security, and maintainability",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Contribute to Distillery, our internal LLM application platform",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "help shape technical direction across major customer engagements",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to communicate effectively with enterprise/non-technical stakeholders and present technical work to executives",
+     "confidence": 0.75,
+     "why": "The posting emphasizes working directly with Fortune 500 customers and guiding enterprise teams through adoption, implying strong client-facing communication skills not explicitly listed as a requirement."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to travel to customer sites or client offices occasionally",
+     "confidence": 0.4,
+     "why": "Direct partnership with Fortune 500 enterprise stakeholders across multiple industries suggests occasional travel for on-site engagement, though not stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or influencing engineering practices across teams",
+     "confidence": 0.55,
+     "why": "The responsibility to 'raise the engineering bar' and 'shape technical direction' implies informal leadership/mentorship expectations beyond an individual contributor role, despite only 3+ years experience being stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with data privacy and security regulations relevant to healthcare, insurance, and telecom industries (e.g., HIPAA, GDPR)",
+     "confidence": 0.6,
+     "why": "Customer base includes healthcare, insurance, and telecom Fortune 500s, implying regulatory compliance awareness even though not explicitly mentioned."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Understanding of UK/EU data protection regulations (GDPR) given London-based office and European customer engagements",
+     "confidence": 0.5,
+     "why": "Location is London, UK and company serves global enterprises, implying need for GDPR awareness not explicitly stated in posting."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work flexibly across time zones to support US-based headquarters and global customers",
+     "confidence": 0.45,
+     "why": "Company is opening a new London office while likely being headquartered elsewhere (US-based investors), implying cross-timezone collaboration expectations."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort working in a small, early-stage team with limited established processes",
+     "confidence": 0.55,
+     "why": "This is a newly opened London office for a fast-moving startup, implying the need for adaptability and ownership in an unstructured, early-stage environment."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with containerization and orchestration tools (e.g., Docker, Kubernetes) for deploying production systems",
+     "confidence": 0.5,
+     "why": "The role requires 'modern DevOps practices' and production-grade deployment, implying familiarity with standard containerization/orchestration tooling not explicitly named."
+    }
+   ]
+  },
+  {
+   "external_id": "46728319-c47a-48c8-bbfb-af0d9bff2ea2",
+   "title": "AI Engineer",
+   "location": "San Francisco",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/46728319-c47a-48c8-bbfb-af0d9bff2ea2",
+   "collected": "2026-07-06",
+   "description": "About Distyl AI Distyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations. We research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys. Distyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s. The results reflect this approach: a 100% production deployment success rate for our customers and one of the few enterprise AI companies to run a profitable business. What We Are Looking For AI Engineers build and operate production AI systems that deliver business value inside customer environments. This role is for engineers who thrive in ambiguous problem spaces, take ownership of outcomes, and want to work directly on AI systems that must perform reliably under enterprise constraints. AI Engineers are hands-on builders. They design, implement, deploy, and iterate on end-to-end AI systems in close partnership with customers, subject matter experts, and other Distyl engineers. They translate messy operational needs into concrete system behavior, build the software and AI workflows required to support that behavior, and continuously improve systems through evaluation, feedback, integration, and production iteration. This is not a demo-building role. AI Engineers are expected to make AI systems work in practice: with users, data, constraints, and accountability for production outcomes. Key Responsibilities Build and operate AI systems deployed in customer environments, taking ownership of system behavior, reliability, and usefulness in production Design and implement compound AI workflows that combine models, prompts, agents, tools, retrieval, evaluation, feedback loops, and execution into coherent production systems aligned with user and SME needs Develop clean, maintainable Python services and application logic that integrate AI capabilities into customer workflows, data platforms, APIs, and existing applications Operate on live systems by measuring behavior, identifying failure modes, debugging issues, and iterating rapidly to improve quality, reliability, and user value Build evaluation frameworks, test cases, feedback mechanisms, and observability patterns that help teams understand and improve AI system performance over time Work directly with customer stakeholders and subject matter experts to understand workflows, clarify requirements, reason about tradeoffs, and adapt systems as needs evolve Use AI-native engineering tools to accelerate implementation, debugging, experimentation, data analysis, and system improvement Collaborate with other AI Engineers, AI Strategists, and other Distillers to make pragmatic system design decisions that balance speed, robustness, maintainability, and customer impact Take accountability for the production outcomes of the components, workflows, and systems you build What We Require 2+ years of software engineering experience Ownership mentality for AI systems. You take responsibility for whether the systems you build deliver their intended value in production. You are comfortable making technical decisions, learning from system behavior, and owning the results of your work Experience building AI systems. You have built applications powered by LLMs or other AI models and are comfortable composing multiple components — prompts, agents, tools, retrieval, evaluators, workflows, and integrations — into end-to-end systems. You reason about system behavior holistically rather than treating models as black boxes Strong engineering fundamentals. You write clean, maintainable Python and are comfortable building production software systems. You understand core engineering concepts like versioning, debugging, testing, performance, code review, and production readiness AI-native working style. You use AI tools daily to write and debug code, explore designs, analyze data, and automate repetitive work. You are curious about new model capabilities and techniques, and actively incorporate them into how you build and iterate on systems Comfort in customer environments. You are able to work directly with customer teams, ask good questions, and adapt quickly to new domains. You communicate clearly about system behavior, limitations, and tradeoffs, and can operate effectively in high-trust, high-visibility situations Pragmatic delivery mindset. You can navigate ambiguity, make progress with incomplete information, and balance speed with robustness when building systems that need to work for production users Willingness to travel. Travel is typically 10–30%, depending on the project, customer needs, and your role on the engagement What We Offer The base salary range for this role is $150K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package 100% covered medical, dental, and vision for employees and dependents 401(k) with additional perks (e.g., commuter benefits, in‑office lunch) Access to state‑of‑the‑art models, generous usage of modern AI tools, and real‑world business problems Ownership of high‑impact projects across top enterprises A mission‑driven, fast‑moving culture that prizes curiosity, pragmatism, and excellence Distyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office. #LI-Hybrid We believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "2+ years of software engineering experience",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Ownership mentality for AI systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Experience building AI systems powered by LLMs or other AI models",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Composing prompts, agents, tools, retrieval, evaluators, workflows, and integrations into end-to-end systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Write clean, maintainable Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Comfortable building production software systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Understand versioning, debugging, testing, performance, code review, production readiness",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Use AI tools daily to write and debug code, explore designs, analyze data, automate repetitive work",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Comfort in customer environments",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Communicate clearly about system behavior, limitations, and tradeoffs",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Pragmatic delivery mindset, navigate ambiguity",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Willingness to travel 10-30%",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Design and implement compound AI workflows combining models, prompts, agents, tools, retrieval, evaluation, feedback loops, and execution",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Develop clean, maintainable Python services and application logic",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Build evaluation frameworks, test cases, feedback mechanisms, and observability patterns",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Work directly with customer stakeholders and subject matter experts",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with LLM orchestration frameworks and vector databases (e.g., LangChain, LlamaIndex, Pinecone, Weaviate)",
+     "confidence": 0.6,
+     "why": "The posting describes building compound AI workflows with retrieval, agents, and tools, which in practice requires familiarity with common orchestration/vector-store tooling even though none are named explicitly."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with cloud infrastructure and deployment (e.g., AWS/GCP/Azure, Docker, Kubernetes) for production AI services",
+     "confidence": 0.55,
+     "why": "Responsibilities mention operating live production systems integrated with customer data platforms and APIs, implying cloud deployment and containerization skills not explicitly stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Ability to handle sensitive enterprise data (e.g., patient, financial, supply chain data) with security and compliance awareness",
+     "confidence": 0.65,
+     "why": "Customer base spans healthcare, insurance, and telecom with millions of patient journeys, implying regulatory/compliance sensitivity (HIPAA-like awareness) not explicitly mentioned."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work variable/on-call hours to support production systems across multiple enterprise customers",
+     "confidence": 0.5,
+     "why": "The emphasis on 'accountability for production outcomes' and operating live systems for large enterprise clients implies some on-call or urgent response expectations despite not being stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or informally guiding less experienced engineers despite being a non-managerial IC role",
+     "confidence": 0.4,
+     "why": "Given the 2+ years minimum but salary range up to $250K, the role likely spans junior-to-senior levels, implying senior hires would be expected to informally lead or mentor within small customer-facing pods."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to travel independently and manage logistics for customer on-site engagements without dedicated travel support staff",
+     "confidence": 0.35,
+     "why": "Small startup context (backed by VC, no mention of large operations/logistics team) implies engineers must self-manage travel arrangements for the stated 10-30% travel requirement."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Comfort working in a fast-paced startup environment with limited process/documentation compared to large enterprises",
+     "confidence": 0.45,
+     "why": "Company is a venture-backed startup ('mission-driven, fast-moving culture') contrasted with enterprise customers, implying adaptability to less mature internal processes."
+    }
+   ]
+  },
+  {
+   "external_id": "553bd8ed-25f2-4bcf-817a-f17ddc816896",
+   "title": "AI Engineer, Lead",
+   "location": "San Francisco",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/553bd8ed-25f2-4bcf-817a-f17ddc816896",
+   "collected": "2026-07-06",
+   "description": "About Distyl AI Distyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations. We research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys. Distyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s. The results reflect this approach: a 100% production deployment success rate for our customers and one of the few enterprise AI companies to run a profitable business. What We Are Looking For AI Engineers are hands-on technical leaders who own the architecture, execution, and delivery of critical production AI systems for large enterprise customers. They make technical decisions, lead project delivery, coach engineers, and partner closely with customer stakeholders and Distyl’s AI strategy team to ensure systems deliver real business value. This role is for engineers who want ownership over production outcomes: shaping system architecture, leading technical execution, working directly with customers, and improving AI systems under real-world constraints. Key Responsibilities Lead and mentor a team of AI Engineers—owning technical direction, code quality, execution standards, and individual growth Design and implement AI systems that combine models, agents, retrieval, evaluation, and execution into coherent, production-ready systems aligned with real business outcomes Work directly with customer stakeholders, often in high-visibility settings, and communicate clearly about system behavior, tradeoffs, limitations, and paths to improvement Operate and improve live AI systems by measuring behavior, identifying failure modes, debugging issues, and rapidly iterating on quality, reliability, and usefulness Integrate AI systems into customer data platforms, APIs, and existing applications. Make pragmatic system design decisions that balance speed, robustness, maintainability, and long-term operability Take accountability for outcomes in production and adapt systems as requirements evolve Who You Are 5+ years of engineering experience, including experience as a tech lead or engineering lead on customer-facing or production AI projects Ownership mentality for AI systems. You take responsibility for whether an AI system delivers its intended value in production. You are comfortable making independent technical decisions across system design, evaluation, integration, and iteration Technical leadership in teams. Management experience is not required, but you should have led engineers through technical decision-making, execution, mentorship, and delivery. Growth in this role includes taking on broader technical and leadership scope over time Strong solutions architecture fundamentals: You have experience with cloud systems, system integrations, API design, and data engineering. You can understand how an AI system fits into a broader enterprise ecosystem and operate as a peer to customer architecture and engineering teams AI-Native Working Style: You use AI tools daily to write and debug code, explore designs, analyze data, and automate repetitive work. You are curious about new model capabilities and techniques, and actively incorporate them into how you build and iterate on systems Willingness to travel: Travel is typically 10–30%, depending on the project, customer needs, and your role on the engagement What We Offer The base salary range for this role is $180K-$250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package 100% covered medical, dental, and vision for employees and dependents 401(k) with additional perks (e.g., commuter benefits, in‑office lunch) Access to state‑of‑the‑art models, generous usage of modern AI tools, and real‑world business problems Ownership of high‑impact projects across top enterprises A mission‑driven, fast‑moving culture that prizes curiosity, pragmatism, and excellence Distyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office. #LI-Hybrid We believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "5+ years of engineering experience",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "experience as a tech lead or engineering lead on customer-facing or production AI projects",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Lead and mentor a team of AI Engineers",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "owning technical direction, code quality, execution standards",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "led engineers through technical decision-making, execution, mentorship, and delivery",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Ownership mentality for AI systems",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Take accountability for outcomes in production",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Design and implement AI systems that combine models, agents, retrieval, evaluation, and execution",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "measuring behavior, identifying failure modes, debugging issues",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Integrate AI systems into customer data platforms, APIs, and existing applications",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "experience with cloud systems, system integrations, API design, and data engineering",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong solutions architecture fundamentals",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "use AI tools daily to write and debug code",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "explore designs, analyze data, and automate repetitive work",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "operate as a peer to customer architecture and engineering teams",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "understand how an AI system fits into a broader enterprise ecosystem",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Willingness to travel",
+     "confidence": 0.8,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with cloud provider platforms (AWS, GCP, or Azure) for deploying production systems",
+     "confidence": 0.7,
+     "why": "Posting mentions 'experience with cloud systems' and enterprise integration, implying hands-on familiarity with major cloud platforms typical for enterprise AI deployments"
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Proficiency with LLM orchestration frameworks (e.g., LangChain, LlamaIndex) and vector databases for retrieval-augmented generation",
+     "confidence": 0.65,
+     "why": "Description of combining 'models, agents, retrieval, evaluation, and execution' implies familiarity with common RAG/agent tooling used in industry"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience with client-facing enterprise sales-engineering or solutions consulting motions",
+     "confidence": 0.6,
+     "why": "Frequent high-visibility direct customer stakeholder interaction plus company's consulting/applied-AI partnership model implies pre-sales/solutions engineering exposure"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with regulated-industry data handling practices (HIPAA, PCI, etc.)",
+     "confidence": 0.55,
+     "why": "Customers span healthcare, insurance, and telecom—industries with strict data compliance regimes—implying need for compliance-aware system design"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to travel and work effectively across distributed/remote customer teams while maintaining hybrid in-office presence",
+     "confidence": 0.5,
+     "why": "Hybrid 3-day office requirement combined with 10-30% travel implies need to balance on-site leadership with customer travel logistics"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or informally leading engineers without formal management authority",
+     "confidence": 0.75,
+     "why": "Explicit statement that 'management experience is not required' but leadership through mentorship is expected implies informal leadership skill inferred from small-team lead-title context"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfort operating in a fast-paced startup environment with ambiguous or evolving requirements",
+     "confidence": 0.6,
+     "why": "Company is VC-backed, fast-moving applied AI startup; lead engineers at such stage companies typically must adapt to shifting scope and rapid iteration"
+    }
+   ]
+  },
+  {
+   "external_id": "a5d2b03b-61e2-4a83-9e74-beea1e3e7e72",
+   "title": "AI Engineer, Enterprise Lead",
+   "location": "San Francisco",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/a5d2b03b-61e2-4a83-9e74-beea1e3e7e72",
+   "collected": "2026-07-06",
+   "description": "About Distyl AI Distyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations. We research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys. Distyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s. The results reflect this approach: a 100% production deployment success rate for our customers and one of the few enterprise AI companies to run a profitable business. What We Are Looking For AI Engineers, Enterprise Lead are senior technical leaders accountable for the technical success of Distyl’s most complex enterprise AI deployments. They may own one large customer engagement or provide technical oversight across multiple smaller accounts, maintaining technical coherence across workstreams, developing technical leaders, and ensuring production AI systems deliver durable business value in complex customer environments. This role is for leaders who can operate across altitudes: reasoning with customer executives about tradeoffs and delivery risk, setting architecture across multiple teams, developing AI Engineer Leads and senior engineers, and staying close enough to the work to make sound technical judgments about AI system behavior, code quality, evaluations, integrations, and production reliability. Key Responsibilities Lead the technical success of complex enterprise AI deployments, either across one large customer engagement or a portfolio of smaller accounts, often spanning multiple use cases, production systems, workstreams, and teams Set technical direction across engagements, ensuring architecture, system behavior, evaluation strategy, integrations, and operational practices remain coherent as deployments grow Develop AI Engineer Leads, senior ICs, and emerging technical leaders, raising the bar for technical judgment, code quality, customer communication, and production ownership Serve as the senior technical partner to customer executives, enterprise architects, and business partners, building trust through clear communication, sound judgment, and reliable delivery Maintain technical proximity to live systems by reviewing designs, interrogating system behavior, debugging critical issues, guiding evaluation strategy, and participating in incident reviews and production quality improvements Use AI-native engineering practices to increase your own leverage and model effective use of AI tools for design, implementation, debugging, analysis, experimentation, and operational improvement Partner with company leadership on staffing, organizational design, leadership development, and customer expansion as engagements grow from pilot to enterprise-scale deployment What We Require 8+ years of software engineering experience , including experience leading technical teams through ambiguous, high-stakes production delivery Multi-team technical leadership. You have led technical execution across multiple teams, workstreams, accounts, or senior engineers. You know how to create clarity, set standards, develop leaders, and keep teams aligned without becoming a bottleneck Talent development. You raise the capability of the engineers around you. You can coach Tech Leads, senior ICs, and emerging leaders, and you know how to build a talent-dense engineering team over time. Prior people management experience is strongly preferred, but not required if you have demonstrated organizational leadership across multi-team engineering efforts Enterprise technical ownership. You take responsibility for whether complex technical deployments deliver durable customer value. You can reason across architecture, delivery risk, team capability, customer constraints, system behavior, and production operations Technical proximity and judgment. You can still reason deeply about production software. You understand architecture, debugging, testing, observability, performance, maintainability, security, and code quality. While you mostly operate through your teams, you are willing and able to do selective, high-leverage technical work when it materially improves outcomes Customer and executive judgment. You can operate effectively in high-trust, high-visibility customer environments. You communicate clearly with executives, IT leaders, data teams, and operational SMEs about system behavior, delivery tradeoffs, risks, and limitations AI-native working style. You use AI tools daily to write and debug code, explore designs, analyze data, automate repetitive work, and improve your own leverage. You are curious about new model capabilities and actively incorporate them into how you lead and build Willingness to travel. Travel is typically 20–40%, depending on the project, customer needs, and your role on the engagement What We Offer The base salary range for this role is $180K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package 100% covered medical, dental, and vision for employees and dependents 401(k) with additional perks (e.g., commuter benefits, in‑office lunch) Access to state‑of‑the‑art models, generous usage of modern AI tools, and real‑world business problems Ownership of high‑impact projects across top enterprises A mission‑driven, fast‑moving culture that prizes curiosity, pragmatism, and excellence Distyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office. #LI-Hybrid We believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "8+ years of software engineering experience",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "experience leading technical teams through ambiguous, high-stakes production delivery",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "led technical execution across multiple teams, workstreams, accounts, or senior engineers",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "set standards, develop leaders, and keep teams aligned",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "coach Tech Leads, senior ICs, and emerging leaders",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "build a talent-dense engineering team over time",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "prior people management experience is strongly preferred",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "demonstrated organizational leadership across multi-team engineering efforts",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "take responsibility for whether complex technical deployments deliver durable customer value",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "reason across architecture, delivery risk, team capability, customer constraints, system behavior, and production operations",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "understand architecture, debugging, testing, observability, performance, maintainability, security, and code quality",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "willing and able to do selective, high-leverage technical work",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "communicate clearly with executives, IT leaders, data teams, and operational SMEs",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "use AI tools daily to write and debug code, explore designs, analyze data, automate repetitive work",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "curious about new model capabilities and actively incorporate them",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Willingness to travel",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Travel is typically 20–40%",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "AI-native engineering practices",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "guiding evaluation strategy",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "participating in incident reviews and production quality improvements",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "reviewing designs, interrogating system behavior, debugging critical issues",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Set technical direction across engagements",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "ensuring architecture, system behavior, evaluation strategy, integrations, and operational practices remain coherent",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with cloud infrastructure platforms (e.g., AWS, GCP, or Azure) for deploying production AI systems",
+     "confidence": 0.6,
+     "why": "Enterprise AI deployments at scale across telecom, healthcare, insurance customers implies work on major cloud platforms even though not explicitly named."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with LLM orchestration frameworks and MLOps tooling (e.g., LangChain, vector databases, model monitoring tools)",
+     "confidence": 0.6,
+     "why": "The role centers on production AI system deployment and evaluation strategy, which in current industry practice relies on these tool categories."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Understanding of enterprise data security, compliance, and privacy requirements (e.g., HIPAA, SOC2)",
+     "confidence": 0.65,
+     "why": "Customers include healthcare and insurance companies handling patient and sensitive data, implying compliance-awareness for production deployments."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience with system design and integration into legacy enterprise IT environments",
+     "confidence": 0.55,
+     "why": "Working with F500 enterprise customers and IT/enterprise architects implies familiarity with legacy systems integration challenges."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "On-call or incident response availability for production system issues",
+     "confidence": 0.55,
+     "why": "Responsibility for 'incident reviews' and 'debugging critical issues' in production systems implies readiness for on-call escalations given mission-critical customer operations."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience presenting to and influencing C-level executives",
+     "confidence": 0.6,
+     "why": "Role explicitly serves as 'senior technical partner to customer executives,' implying prior experience in executive-level presentations, typical for senior/staff+ leadership hires."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Prior startup or high-growth company experience",
+     "confidence": 0.4,
+     "why": "Small, fast-moving, VC-backed company context (Series-stage startup with named VC investors) implies comfort with ambiguity and fast iteration typical of startup veterans."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience with formal evaluation frameworks/metrics for LLM or AI system quality",
+     "confidence": 0.5,
+     "why": "Explicit mention of 'evaluation strategy' as a responsibility implies deeper background in AI evaluation methodologies beyond what's stated."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "company": "collate",
+ "ats_type": "lever",
+ "board_token": "collate",
+ "jobs": [
+  {
+   "external_id": "377f2cf3-6285-42c1-8130-dd3dd2c866cb",
+   "title": "AI Engineer",
+   "location": "San Francisco",
+   "remote": false,
+   "department": "Engineering",
+   "seniority": null,
+   "url": "https://jobs.lever.co/collate/377f2cf3-6285-42c1-8130-dd3dd2c866cb",
+   "collected": "2026-07-06",
+   "description": "About Collate\n\nCollate is an AI document generation platform for life sciences. We automate paperwork with AI, helping our customers get life-saving innovations to patients years faster. Collate is an end-to-end solution, powering every step of drug, diagnostic, and medical device development—from concept to market.\n\nOur CEO Surbhi Sarna is a former General Partner at Y Combinator. Surbhi founded nVision Medical, which developed a new method to detect ovarian cancer and was acquired by Boston Scientific. Our CTO Nate Smith is a former Visiting Partner at Y Combinator and founder of Lever. Our AI researchers, engineers, and designers have worked at Google, Nvidia, Meta, Netflix, Amazon, AirBnB, Hippocratic AI, and Grail, and 40% of our team are former founders.\n\nWe’re an elite team, with $125M in funding from top investors (Redpoint, First Round Capital, CRV, Conviction, Y Combinator) and leaders in healthcare and AI. This is a rare chance to join an early-stage company with world-changing potential, experienced founders, and resources to execute at scale.\n\nAbout the Role\n\nWe’re looking for an AI Engineer to help build and productionize the models and systems that power Collate’s products. You’ll work at the intersection of machine learning, software engineering, and product — turning cutting-edge research into reliable, user-facing capabilities.\n\nThis is an opportunity to shape how advanced AI is applied in Life sciences — a space where performance, safety, and trust matter as much as innovation. As one of the first AI-focused engineers at Collate, you’ll define the standards for how we evaluate, and deploy models that directly impact drug and medical device development.\n\nWhat You’ll Do\nPrompt optimization, red-teaming, and improving robustness of LLMs for life-science NLP applications within Collate’s products.\nBuild pipelines and infrastructure to deploy AI systems reliably, safely, and at scale.\nCollaborate with product, design, and engineering teams to translate user needs into AI-driven features.\nDevelop evaluation frameworks to ensure models are accurate, fair, and trustworthy in real-world life science settings.\nExperiment rapidly, while balancing iteration speed with the rigor required for high-stakes applications.\nCreate tools and workflows that make AI development more efficient across the team.\n\nWhat We’re Looking For\nHands-on experience building and deploying ML/AI systems in production.\nStrong foundation in deploying search and retrieval systems and NLP applications.\nAbility to bridge research and engineering — from prototyping models to shipping them in user-facing products.\nComfort working in an early-stage startup where ambiguity is high and ownership is expected.\nMotivation to apply AI to life sciences in a way that prioritizes reliability, safety, and impact.",
+   "requirements": [
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience with regulated or compliance-sensitive industries (e.g., FDA, GxP, HIPAA) due to life sciences/medical device context",
+     "confidence": 0.7,
+     "why": "Company operates in drug/diagnostic/medical device development, an FDA-regulated space, implying familiarity with regulatory/compliance constraints even though not explicitly stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Proficiency with Python and modern ML frameworks (e.g., PyTorch, Hugging Face)",
+     "confidence": 0.7,
+     "why": "Role involves building/deploying LLM and NLP systems, which in current industry practice almost universally requires Python and standard ML libraries despite not being named."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with cloud infrastructure and MLOps tooling (e.g., AWS/GCP, Docker, Kubernetes, CI/CD) for deploying models at scale",
+     "confidence": 0.65,
+     "why": "Posting mentions building pipelines/infrastructure to deploy AI systems reliably and at scale, implying cloud/MLOps tooling knowledge."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work independently and take ownership with minimal oversight, acting as a technical leader among early hires",
+     "confidence": 0.75,
+     "why": "Described as 'one of the first AI-focused engineers' at an early-stage startup, implying leadership/ownership expectations beyond a typical IC role despite unspecified seniority level."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Willingness to work on-site or be available in San Francisco for close collaboration with founders and small team",
+     "confidence": 0.5,
+     "why": "Location listed as San Francisco for an early-stage, tightly-knit team (40% former founders) suggests in-person/on-site expectation not explicitly stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or setting technical standards/processes for future AI hires",
+     "confidence": 0.6,
+     "why": "Being one of the first AI engineers who 'defines the standards' implies future responsibility to guide and onboard additional engineers, a leadership-adjacent expectation."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with vector databases and embedding-based retrieval architectures",
+     "confidence": 0.6,
+     "why": "Requirement to build search and retrieval systems for NLP implies use of vector search/embedding infrastructure common in such systems, though not explicitly named."
+    }
+   ]
+  }
+ ]
+}

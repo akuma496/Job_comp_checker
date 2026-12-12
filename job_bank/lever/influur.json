@@ -1,0 +1,599 @@
+{
+ "company": "influur",
+ "ats_type": "lever",
+ "board_token": "influur",
+ "jobs": [
+  {
+   "external_id": "3961c84a-6dd4-45b4-a1a1-b177427186cb",
+   "title": "AI Data Engineer",
+   "location": "London",
+   "remote": true,
+   "department": "Tech",
+   "seniority": "Full time",
+   "url": "https://jobs.lever.co/influur/3961c84a-6dd4-45b4-a1a1-b177427186cb",
+   "collected": "2026-07-06",
+   "description": "About Influur\n\nWe're building the world's first viral agent. An AI purpose-built for influencer marketing.\n\nNot a tool. Not a platform. An autonomous agent that goes from \"I need this campaign to break\" to \"50 influencers live next week\" with minimal human intervention.\n\nWhy this matters: We have 3 years of proprietary data on what makes influencer content go viral. Warner, Sony, and Universal trust us to break their biggest artists. We're backed by the biggest names in entertainment, including Sofia Vergara, Karol G, Tommy Mottola, and Tier 1 VCs like Point72 Ventures. We're not building for hypothetical use cases. We're shipping production AI that drives millions in revenue today.\n\nWhy we'll win: We have what no one else has: both the data and the distribution. We have proprietary data on thousands of influencers and what makes content go viral, plus direct relationships with the influencers themselves. In the AI era, having both is the moat. Everyone else has one or the other. We have both.\n\nWhat we're looking for:\nElite builders who want full ownership, not a narrow role.\nThis is not a “data engineer” job in the traditional sense. It’s an opportunity to own the full lifecycle: from raw video ingestion to the decisions made by autonomous AI agents in production. We offer meaningful equity to people who want to define the future of agentic AI and own a real piece of it.\n\nYour Skillset\n\nExpert-level Python engineering with clean, modular, reusable code.\n\nExperience building scalable data pipelines for unstructured data (video, audio, multimodal).\n\nStrong understanding of video/sound processing (codecs, frame extraction, batch & streaming workflows).\n\nExperience with embeddings, multimodal models, and LLM-powered workflows.\n\nHands-on experience building AI agents: memory, planning, tool use, and execution loops.\n\nAbility to design systems that go from raw data → insight → autonomous action.\n\nStrong grasp of performance, scalability, and reliability in data-heavy systems.\n\nComfortable owning architecture decisions end-to-end, from ingestion to production agents.\n\nExperience working with cloud infrastructure (GCP / AWS) and scalable compute setups.\n\nYou’re the Type Who\n\nIs a full-stack AI generalist: you don’t believe “that’s someone else’s job”.\n\nThrives in ambiguity and sees lack of structure as an opportunity to define standards.\n\nShips fast and values real-world impact over academic perfection.\n\nIs obsessed with turning data into leverage through automation and agents.\n\nWants to build systems that actually run the business, not just dashboards or models.\n\nBonus: Expertise in working with social media data",
+   "requirements": [
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfortable working in a fast-paced startup environment with high autonomy and minimal process/structure",
+     "confidence": 0.75,
+     "why": "Small startup context ('elite builders', 'thrives in ambiguity') implies working without established engineering processes typical of larger orgs."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work extended or flexible hours to ship production features quickly",
+     "confidence": 0.55,
+     "why": "Startup backed by VCs shipping production AI 'driving millions in revenue today' implies high-intensity delivery expectations common in early-stage venture-backed companies."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or setting technical standards for future hires",
+     "confidence": 0.5,
+     "why": "Phrase 'sees lack of structure as an opportunity to define standards' implies the role will set technical direction for others as the team grows."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Familiarity with data privacy and content rights considerations when handling influencer/social media video and audio data",
+     "confidence": 0.6,
+     "why": "Working with influencer content data at scale for major entertainment labels (Warner, Sony, Universal) implies need to handle licensing/privacy-sensitive media responsibly."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with vector databases for storing and querying embeddings",
+     "confidence": 0.65,
+     "why": "Explicit mention of 'embeddings' and 'multimodal models' for production AI agents implies need for vector storage/retrieval infrastructure not explicitly named."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with MLOps/production monitoring tools for deployed AI agents",
+     "confidence": 0.55,
+     "why": "Since the role owns 'production AI that drives millions in revenue,' reliable deployment monitoring tooling is implied by the emphasis on performance/reliability in production systems."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work independently with minimal onboarding/support given small team size",
+     "confidence": 0.6,
+     "why": "Early-stage startup (implied by equity offer, VC backing, and full lifecycle ownership) suggests a lean team lacking dedicated support staff."
+    }
+   ]
+  },
+  {
+   "external_id": "87c7c91b-09b7-46e5-b641-944d64cd15f1",
+   "title": "AI Engineer",
+   "location": "New York",
+   "remote": true,
+   "department": "Tech",
+   "seniority": null,
+   "url": "https://jobs.lever.co/influur/87c7c91b-09b7-46e5-b641-944d64cd15f1",
+   "collected": "2026-07-06",
+   "description": "About Influur\n\nWe're building the world's first viral agent. An AI purpose built for influencer marketing.\n\nNot a tool. Not a platform. An autonomous agent that goes from \"I need this campaign to break\" to \"50 influencers live next week\" with minimal human intervention.\n\nWhy this matters: We have 3 years of proprietary data on what makes influencer content go viral. Warner, Sony, and Universal trust us to break their biggest artists. We're backed by the biggest names in entertainment including Sofia Vergara, Karol G, Tommy Mottola, and Tier 1 VCs like Point72 Ventures. We're not building for hypothetical use cases. We're shipping production AI that drives millions in revenue today.\n\nWhy we'll win: We have what no one else has: both the data and the distribution. We have proprietary data on thousands of influencers and what makes content go viral, plus direct relationships with the influencers themselves. In the AI era, having both is the moat. Everyone else has one or the other. We have both.\n\nWhy now: AGI agents will replace middle level work by 2027. We have a 12 to 18 month window before the market floods with agents. We're building the category defining social media viral agent right now.\n\nWhat we're looking for: Young talent ready to go all in. We're offering significant equity to people who want to build something that matters. This isn't a job. It's an opportunity to define the future of AI in influencer marketing and own a meaningful piece of it.\n\nYour Skillset\nSolid experience designing multi AI agent architectures with memory, tool use, and feedback loops (LangChain, CrewAI, or custom orchestration), using LLMs such as those from OpenAI, Anthropic, Gemini, etc. Expertise in full-stack development (Node.js, Next.js) and scalable systems. Strong proficiency in Python is a plus. Ability to reason about API orchestration, error handling, integration complexity. Experience building RAG systems. Experience building and integrating APIs (REST) in Node.js. Hands-on experience using AI-powered IDE tools such as Cursor. Experience properly using LLMs in different parts of a greater system. Deep knowledge of which models to be used whenCreating and using embeddings. Strong grasp of API architecture, performance tuning, and database optimization (SQL). Technical leadership: from design to deployment. Deep code quality standards: automation, testing, reviews, and focus on end-to-end ownership. Effective communicator across product, design, and business. Familiarity with cloud infra (AWS/GCP) and container tools (Docker, Kubernetes). Knowledge on social media (especially TikTok), both in a tech perspective and a consumer perspective. Past experience in video content classification/embeddings/tagging.\n\nYou’re the Type Who\nBuilds like an AI native, automates, experiments, and ships at lightning speed. Brings a generalist mindset, curious, versatile, hands-on, and comfortable across the stack. Moves fast, builds with precision, and expects high standards. Thrives in early-stage startups where nothing is “someone else’s job”. Sees ambiguity as an opportunity to lead and learn. Thinks like a product builder, not just writing code, but shaping how AI enhances user experience and business outcomes. Is obsessed with pushing what’s possible with AI and scalable systems.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Designing multi AI agent architectures with memory, tool use, and feedback loops",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LangChain",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "CrewAI",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "custom orchestration",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LLMs such as OpenAI, Anthropic, Gemini",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Full-stack development (Node.js, Next.js)",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Node.js",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Next.js",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Scalable systems",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong proficiency in Python",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "API orchestration, error handling, integration complexity",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Building RAG systems",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Building and integrating APIs (REST) in Node.js",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "AI-powered IDE tools such as Cursor",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Using LLMs in different parts of a greater system",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Deep knowledge of which models to be used when",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Creating and using embeddings",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "API architecture, performance tuning, and database optimization (SQL)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "SQL",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Technical leadership: from design to deployment",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Deep code quality standards: automation, testing, reviews",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "End-to-end ownership",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Effective communicator across product, design, and business",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Familiarity with cloud infra (AWS/GCP)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Container tools (Docker, Kubernetes)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Knowledge on social media (especially TikTok)",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Past experience in video content classification/embeddings/tagging",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfortable working in a fast-paced, resource-constrained early-stage startup environment with high ambiguity and minimal process",
+     "confidence": 0.75,
+     "why": "Company describes itself as early-stage (backed by VCs, 'this isn't a job', equity-heavy compensation), implying startup grit is required though not explicitly stated as a requirement."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work on-site or hybrid in New York with extended hours common in high-growth startups",
+     "confidence": 0.5,
+     "why": "Location listed as New York with startup urgency ('ship at lightning speed', '12-18 month window') suggests in-person collaboration and long hours expectation."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to operate with significant autonomy and take on de facto technical leadership despite no formal 'senior' title",
+     "confidence": 0.7,
+     "why": "Posting lists 'Technical leadership: from design to deployment' and 'end-to-end ownership' despite seniority being marked unknown, implying the role functions at a senior/lead level."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience with equity-based compensation and comfort with startup risk/reward tradeoffs",
+     "confidence": 0.55,
+     "why": "The posting emphasizes 'significant equity' and 'not a job' framing, implying candidates should be comfortable with startup-stage compensation structures rather than fixed salary expectations."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Understanding of entertainment/music industry workflows and talent relationships",
+     "confidence": 0.5,
+     "why": "Company context mentions partnerships with Warner, Sony, Universal, and celebrity backers, implying familiarity with entertainment industry dynamics is valuable even though not explicitly required."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work directly with founders/executives in a flat organizational structure",
+     "confidence": 0.6,
+     "why": "Small early-stage team size (implied by 'nothing is someone else's job') suggests direct interaction with founders rather than layered management."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience handling sensitive user/influencer data responsibly given marketing and personal data use",
+     "confidence": 0.4,
+     "why": "Proprietary influencer data and social media integration imply data privacy awareness even though not explicitly mentioned."
+    }
+   ]
+  },
+  {
+   "external_id": "e799f7bf-9280-4d22-8f1c-387d322f1011",
+   "title": "AI Engineer",
+   "location": "San Francisco Bay Area",
+   "remote": true,
+   "department": "Tech",
+   "seniority": null,
+   "url": "https://jobs.lever.co/influur/e799f7bf-9280-4d22-8f1c-387d322f1011",
+   "collected": "2026-07-06",
+   "description": "About Influur\n\nWe're building the world's first viral agent. An AI purpose built for influencer marketing.\n\nNot a tool. Not a platform. An autonomous agent that goes from \"I need this campaign to break\" to \"50 influencers live next week\" with minimal human intervention.\n\nWhy this matters: We have 3 years of proprietary data on what makes influencer content go viral. Warner, Sony, and Universal trust us to break their biggest artists. We're backed by the biggest names in entertainment including Sofia Vergara, Karol G, Tommy Mottola, and Tier 1 VCs like Point72 Ventures. We're not building for hypothetical use cases. We're shipping production AI that drives millions in revenue today.\n\nWhy we'll win: We have what no one else has: both the data and the distribution. We have proprietary data on thousands of influencers and what makes content go viral, plus direct relationships with the influencers themselves. In the AI era, having both is the moat. Everyone else has one or the other. We have both.\n\nWhy now: AGI agents will replace middle level work by 2027. We have a 12 to 18 month window before the market floods with agents. We're building the category defining social media viral agent right now.\n\nWhat we're looking for: Young talent ready to go all in. We're offering significant equity to people who want to build something that matters. This isn't a job. It's an opportunity to define the future of AI in influencer marketing and own a meaningful piece of it.\n\nYour Skillset\nSolid experience designing multi AI agent architectures with memory, tool use, and feedback loops (LangChain, CrewAI, or custom orchestration), using LLMs such as those from OpenAI, Anthropic, Gemini, etc. Expertise in full-stack development (Node.js, Next.js) and scalable systems. Strong proficiency in Python is a plus. Ability to reason about API orchestration, error handling, integration complexity. Experience building RAG systems. Experience building and integrating APIs (REST) in Node.js. Hands-on experience using AI-powered IDE tools such as Cursor. Experience properly using LLMs in different parts of a greater system. Deep knowledge of which models to be used whenCreating and using embeddings. Strong grasp of API architecture, performance tuning, and database optimization (SQL). Technical leadership: from design to deployment. Deep code quality standards: automation, testing, reviews, and focus on end-to-end ownership. Effective communicator across product, design, and business. Familiarity with cloud infra (AWS/GCP) and container tools (Docker, Kubernetes). Knowledge on social media (especially TikTok), both in a tech perspective and a consumer perspective. Past experience in video content classification/embeddings/tagging.\n\nYou’re the Type Who\nBuilds like an AI native, automates, experiments, and ships at lightning speed. Brings a generalist mindset, curious, versatile, hands-on, and comfortable across the stack. Moves fast, builds with precision, and expects high standards. Thrives in early-stage startups where nothing is “someone else’s job”. Sees ambiguity as an opportunity to lead and learn. Thinks like a product builder, not just writing code, but shaping how AI enhances user experience and business outcomes. Is obsessed with pushing what’s possible with AI and scalable systems.",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Designing multi AI agent architectures with memory, tool use, and feedback loops",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LangChain",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "CrewAI",
+     "confidence": 0.98,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "custom orchestration",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LLMs such as OpenAI, Anthropic, Gemini",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Full-stack development (Node.js, Next.js)",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Node.js",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Next.js",
+     "confidence": 0.97,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Scalable systems",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Strong proficiency in Python",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "API orchestration, error handling, integration complexity",
+     "confidence": 0.92,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Building RAG systems",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Building and integrating APIs (REST) in Node.js",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "AI-powered IDE tools such as Cursor",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Using LLMs in different parts of a greater system",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Deep knowledge of which models to use when",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Creating and using embeddings",
+     "confidence": 0.92,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "API architecture, performance tuning, and database optimization (SQL)",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "SQL",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Technical leadership: from design to deployment",
+     "confidence": 0.95,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Deep code quality standards: automation, testing, reviews, and end-to-end ownership",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Effective communicator across product, design, and business",
+     "confidence": 0.85,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Familiarity with cloud infra (AWS/GCP)",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "AWS",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "GCP",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Container tools (Docker, Kubernetes)",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Docker",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Kubernetes",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Knowledge on social media (especially TikTok)",
+     "confidence": 0.93,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Past experience in video content classification/embeddings/tagging",
+     "confidence": 0.9,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Willingness to work on-site or hybrid in San Francisco Bay Area",
+     "confidence": 0.5,
+     "why": "Location listed as San Francisco Bay Area suggests in-person or hybrid presence expected at an early-stage startup."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Comfortable with high-risk equity-heavy compensation and startup instability",
+     "confidence": 0.7,
+     "why": "Posting emphasizes 'significant equity' and 'this isn't a job' framing typical of early-stage startups with limited cash compensation."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work extended/flexible hours including nights and weekends",
+     "confidence": 0.6,
+     "why": "Phrases like 'moves fast', 'ships at lightning speed', and '12 to 18 month window' signal high-intensity startup pace requiring extended hours."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience acting as a technical lead or mentoring junior engineers despite no formal 'senior' title",
+     "confidence": 0.6,
+     "why": "Explicit mention of 'Technical leadership: from design to deployment' combined with unknown seniority implies de facto senior-level ownership expected."
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to independently define technical roadmap without dedicated management or DevOps support",
+     "confidence": 0.55,
+     "why": "Small early-stage team ('nothing is someone else's job') implies engineer must own architecture, deployment, and operations end-to-end without specialized support staff."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience with data privacy/compliance considerations when handling influencer and social media data",
+     "confidence": 0.4,
+     "why": "Handling proprietary influencer and social media data at scale (TikTok, etc.) implies awareness of platform ToS and data privacy regulations even though not stated."
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Ability to set up CI/CD pipelines and monitoring for production AI systems",
+     "confidence": 0.5,
+     "why": "Mention of 'shipping production AI that drives millions in revenue' implies need for robust deployment and monitoring infrastructure beyond just coding skill."
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Experience working with venture-backed startup stakeholders and investor relations expectations",
+     "confidence": 0.3,
+     "why": "Mentions of Tier 1 VC backing (Point72 Ventures) and celebrity investors imply exposure to high-visibility stakeholder communication."
+    }
+   ]
+  }
+ ]
+}

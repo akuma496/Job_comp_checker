@@ -24,6 +24,24 @@ eligibility checks and the Keyword Scanner are fully local. Three things go out:
 to Serper.dev, reads of public job boards, and, when you ask for extraction or "Parse
 structure", the posting or resume text to the Anthropic API.
 
+## Two sets of data
+
+| | Where | On GitHub? |
+|---|---|---|
+| **Your data**: resumes, eligibility facts, scores, job statuses, jobs you paste in, API keys | `data/` and `.env` | **Never** (git-ignored) |
+| **Job description bank**: public postings from company job boards and their requirements | `job_bank/` | Yes, every clone gets it |
+
+Cloning this repo gives you the bank and an empty database of your own. To add postings you
+have pulled to the bank:
+
+```powershell
+python scripts/job_bank.py export       # writes board postings only, nothing about you
+python scripts/check_private.py         # confirms nothing personal is tracked
+```
+
+Jobs you pasted in, or that the tab watcher saved, are never exported: they show where you
+are applying.
+
 ## Setup
 
 1. Create and activate a virtual environment, then install dependencies:
@@ -35,9 +53,12 @@ structure", the posting or resume text to the Anthropic API.
 2. Copy `.env.example` to `.env` and fill in:
    - `ANTHROPIC_API_KEY` — used for requirement extraction and resume structuring
    - `SERPER_API_KEY` — used to discover company ATS boards (Greenhouse/Lever/Ashby/Workable/SmartRecruiters)
-3. One-time: seed the skills taxonomy (from `reference/skills_seed.csv`) and download
-   the O*NET reference data:
+   Both keys are optional to start with: scoring the job bank against an uploaded resume
+   is free and local.
+3. One-time: load the job bank, seed the skills taxonomy (from `reference/skills_seed.csv`)
+   and download the O*NET reference data:
    ```powershell
+   python scripts/job_bank.py load
    python scripts/load_taxonomy.py
    python scripts/fetch_reference_data.py
    python scripts/build_reference_stats.py
@@ -70,7 +91,7 @@ until you do, nothing counts as a dealbreaker.
   across archived or all postings, next to what one resume says (local, free)
 - **Resumes** — upload PDF/DOCX/TXT/MD/TEX (multiple at once), parse into structured
   data (experience, education, projects, skills), re-parse or delete versions
-- **Pipeline Controls** — free, local actions (archive old jobs, clean HTML left in
+- **Pipeline Controls** — free, local actions (load the job bank, archive old jobs, clean HTML left in
   older postings, rebuild skill links) next to paid ones (pull new jobs, extract
   requirements), which confirm their cost first
 
@@ -112,5 +133,6 @@ db/                      SQLite schema, connection helper, shared queries
 scripts/                 CLI entry points
 reference/               Curated skills taxonomy seed CSV (tracked)
 tests/                   pytest suite (python -m pytest)
-data/                    Database, resumes, O*NET data, backups (gitignored)
+job_bank/                Public job descriptions and their requirements (tracked)
+data/                    Your database, resumes, notes, backups, O*NET data (gitignored, never pushed)
 ```

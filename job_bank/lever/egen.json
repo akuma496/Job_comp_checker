@@ -1,0 +1,237 @@
+{
+ "company": "egen",
+ "ats_type": "lever",
+ "board_token": "egen",
+ "jobs": [
+  {
+   "external_id": "1b870652-5768-45e9-b55b-4420e6402314",
+   "title": "Senior AI/ML Engineer",
+   "location": "Remote",
+   "remote": true,
+   "department": "Engineering and Product Management",
+   "seniority": "Full Time",
+   "url": "https://jobs.lever.co/egen/1b870652-5768-45e9-b55b-4420e6402314",
+   "collected": "2026-07-06",
+   "description": "About Egen:\n\nEgen is a fast-growing and entrepreneurial company with a data-first mindset. We bring together the best engineering talent working with the most advanced technology platforms, including Google Cloud and Salesforce, to help clients drive action and impact through data and insights. We are committed to being a place where the best people choose to work so they can apply their engineering and technology expertise to envision what is next for how data and platforms can change the world for the better. We are dedicated to learning, thrive on solving tough problems, and continually innovate to achieve fast, effective results. If this describes you, we want you on our team.\n\nWant to learn more about life at Egen? Check out these resources in addition to the job description.\n\nMeet Egen\nLife at Egen\nCulture and Values at Egen\nCareer Development at Egen\nBenefits at Egen\n\nAbout the opportunity:\n\nAs a Senior AI Engineer, you will be at the forefront of our Generative AI initiatives. We treat AI as a software engineering discipline. You will be responsible for the full lifecycle of our AI features—specifically document intelligence and RAG pipelines—taking them from initial prototype to robust, scalable production services. You will solve for real-world constraints like latency, error handling, and cost optimization.\n\nYou’ll collaborate with a diverse range of clients to translate business needs into high-performance AI architectures. This role requires a blend of deep technical expertise in LLMs and a disciplined Software Engineering approach to ensure our solutions are robust, ethical, and scalable.\n\nWhat You Will Do:\nArchitect & Build: Design and implement end-to-end GenAI applications using Python, LangChain, and LlamaIndex on Google Cloud\nEngineer for Precision: Develop advanced RAG (Retrieval-Augmented Generation) pipelines and Semantic Search systems using Google Cloud Vector Search or Pinecone\nOptimize Models: Lead efforts in LLM and Embedding fine-tuning to improve domain-specific performance\nAgentic Ops: Build and manage agentic workflows that automate complex multi-step reasoning tasks\nCollaborate & Innovate: Work directly with customers to understand requirements, suggest novel features, and implement state-of-the-art AI techniques\nProductionize: Apply MLOps best practices to ensure models are served efficiently, monitored, and continuously improved\n\nYour Technical Toolkit:\nCore Languages: Mastery of Python and shell scripting\nAI/LLM Ecosystem: Extensive experience with Google Gemini, GPT-4, or LLaMA; deep knowledge of Prompt Engineering and Fine-tuning\nData & Search: Expertise in Vector Databases (Vertex AI Vector Search, pgvector, etc.) and implementing Semantic Search\nInfrastructure: Hands-on experience with Google Cloud (Vertex AI) and building scalable software architectures\nFrameworks: Proficiency in LangChain, LlamaIndex, or similar orchestration layers\nMindset: A strong software engineering foundation—you write clean, maintainable code and understand the full SDLC\n\nBasic Qualifications:\nBachelor’s or Master’s degree in Computer Science, Engineering, or a related technical field\n5+ years of experience in AI/ML\nProven track record of deploying GenAI products to a production environment\nExperience with Classic Machine Learning (neural nets, training, tuning) is a strong plus\nKnowledge of Data Engineering and SQL\n\nPersonal Attributes:\nOwnership: You take pride in your code and see projects through from concept to deployment\nCuriosity: The AI landscape changes weekly; you are a lifelong learner who stays ahead of the curve\nConsultative Spirit: You enjoy interacting with clients and can translate technical complexity into business value\nEthics: You prioritize responsible AI development and data privacy",
+   "requirements": [
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Python",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LangChain",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "LlamaIndex",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Google Cloud",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "RAG pipelines",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Semantic Search systems",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Google Cloud Vector Search",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Pinecone",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "LLM and Embedding fine-tuning",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "agentic workflows",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "MLOps best practices",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "shell scripting",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Google Gemini, GPT-4, or LLaMA",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Prompt Engineering",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "Fine-tuning",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Vector Databases (Vertex AI Vector Search, pgvector, etc.)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "tool",
+     "text": "Vertex AI",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "core_skill",
+     "text": "building scalable software architectures",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Bachelor’s or Master’s degree in Computer Science, Engineering, or a related technical field",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "5+ years of experience in AI/ML",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Proven track record of deploying GenAI products to a production environment",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Classic Machine Learning (neural nets, training, tuning)",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "domain_knowledge",
+     "text": "Knowledge of Data Engineering and SQL",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "explicit",
+     "category": "seniority_leadership",
+     "text": "Senior AI Engineer",
+     "confidence": 1.0,
+     "why": null
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to communicate with and manage client stakeholders directly, including expectation-setting and requirements gathering across multiple simultaneous engagements",
+     "confidence": 0.6,
+     "why": "Egen is a consulting/services company working with 'a diverse range of clients', implying senior engineers must handle client relationships independently"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Experience mentoring or technically guiding junior engineers on GenAI projects",
+     "confidence": 0.55,
+     "why": "Senior title plus small entrepreneurial engineering org implies informal leadership/mentoring responsibilities beyond stated IC duties"
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Familiarity with CI/CD pipelines and containerization (Docker/Kubernetes) for deploying ML services",
+     "confidence": 0.55,
+     "why": "Productionizing GenAI apps on Google Cloud with MLOps best practices implies standard deployment tooling not explicitly named"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Working knowledge of cloud cost management and optimization practices on GCP",
+     "confidence": 0.5,
+     "why": "Explicit mention of solving for 'cost optimization' in a cloud-native GenAI stack implies familiarity with GCP billing/cost tools"
+    },
+    {
+     "type": "context_inferred",
+     "category": "seniority_leadership",
+     "text": "Ability to work across US time zones despite fully remote setup, to align with distributed client and team schedules",
+     "confidence": 0.4,
+     "why": "Remote location combined with client-facing consulting model implies need for overlapping availability with clients/teams"
+    },
+    {
+     "type": "context_inferred",
+     "category": "domain_knowledge",
+     "text": "Understanding of data privacy regulations (e.g., GDPR/CCPA) relevant to handling client document data in RAG pipelines",
+     "confidence": 0.45,
+     "why": "Emphasis on 'ethical' AI and 'data privacy' in an enterprise consulting context implies awareness of formal compliance frameworks not explicitly named"
+    },
+    {
+     "type": "context_inferred",
+     "category": "tool",
+     "text": "Experience with monitoring/observability tools for production ML systems (e.g., logging, alerting, dashboards)",
+     "confidence": 0.5,
+     "why": "Requirement that models be 'served efficiently, monitored, and continuously improved' implies use of specific observability tooling beyond what's stated"
+    }
+   ]
+  }
+ ]
+}
