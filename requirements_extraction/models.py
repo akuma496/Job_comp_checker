@@ -15,13 +15,14 @@ _NEGATION_RE = re.compile(
     r"\b(?:is|are|isn't|aren't)\s+not\s+(?:required|necessary|needed|mandatory|a\s+requirement|a\s+must)\b"
     r"|\b(?:isn't|aren't|not)\s+(?:required|necessary|needed|mandatory)\b"
     r"|\bno\s+(?!less\b|fewer\b|more\b|later\b|sooner\b)(?:\S+\s+){0,3}?(?:is\s+|are\s+)?(?:required|necessary|needed)\b"
-    r"|\b(?:do|does|don't|doesn't)\s+(?:not\s+)?need\b",
+    # "You don't need a degree", but not "you do need Python" or "doesn't need hand-holding".
+    r"|\b(?:(?:do|does)\s+not|don't|doesn't)\s+need\b(?!\s+(?:hand|micro|much|constant|close|a\s+lot|to\s+be\s+told))",
     re.IGNORECASE,
 )
 
 
 def is_negated(text: str) -> bool:
-    return bool(_NEGATION_RE.search(text or ""))
+    return bool(_NEGATION_RE.search((text or "").replace("\u2019", "'")))
 
 
 @dataclass

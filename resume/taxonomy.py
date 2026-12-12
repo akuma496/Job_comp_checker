@@ -46,6 +46,13 @@ _CASE_SENSITIVE: dict[str, re.Pattern] = {
     "chroma": re.compile(r"(?<!\w)Chroma(?!\w)"),
     "codex": re.compile(r"(?<!\w)Codex(?!\w)"),
     "copilot": re.compile(r"(?<!\w)Copilot(?!\w)"),
+    # "react quickly" and "the confluence of" are English; job security isn't AppSec, and
+    # a security clearance is its own skill.
+    "react": re.compile(r"(?<!\w)(?:React|REACT|react(?!\s+(?:to|quickly|fast|well|appropriately|calmly)\b))(?!\w)(?!\s+to\b)"),
+    "confluence": re.compile(r"(?<!\w)Confluence(?!\w)(?!\s+of\b)"),
+    "security": re.compile(
+        r"(?<!\w)(?<!social )(?<!job )security(?!\w)(?!\s+(?:clearance|deposit|guard|number)s?\b)", re.IGNORECASE
+    ),
     "shell": re.compile(r"(?<!\w)[Ss]hell(?!\w)(?!\s+(?:company|game)\b)"),
 }
 

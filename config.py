@@ -16,6 +16,8 @@ class Settings(BaseSettings):
     # Only stored in the local users table. Never sent anywhere.
     user_email: str = ""
 
+    # Extraction forces one tool call (tool_choice "tool"). The 5.5 and Fable models
+    # reject that with a 400, so switching to one also needs a change in claude_client.py.
     claude_model: str = "claude-sonnet-5"
     embedding_model: str = "all-MiniLM-L6-v2"
 

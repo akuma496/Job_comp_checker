@@ -166,17 +166,26 @@ STRUCTURE_INPUT_SCHEMA = {
 }
 
 
+_MONTH_NAMES = ("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec")
+_YEAR_RE = re.compile(r"\b(?:19|20)\d{2}\b")
+
+
 def _parse_partial_date(value: str | None) -> date | None:
-    if not value:
+    """First of the month. The prompt asks for "YYYY-MM" or "YYYY", but "May 2024" and
+    "05/2024" are read too: an end date that fails to parse becomes None, which means
+    "present", so a finished job would keep adding years of experience."""
+    text = str(value or "").strip()
+    year = _YEAR_RE.search(text)
+    if not year:
+        if text and text.lower() not in ("present", "current", "now", "ongoing"):
+            logger.warning("could not parse date %r, treating as unknown", value)
         return None
-    parts = value.strip().split("-")
-    try:
-        year = int(parts[0])
-        month = int(parts[1]) if len(parts) > 1 else 1
-        return date(year, month, 1)
-    except (ValueError, IndexError):
-        logger.warning("could not parse date %r, treating as unknown", value)
-        return None
+    rest = (text[: year.start()] + " " + text[year.end() :]).lower()
+    month = next((i for i, name in enumerate(_MONTH_NAMES, 1) if re.search(rf"\b{name}", rest)), None)
+    if month is None:
+        number = re.search(r"\d{1,2}", rest)
+        month = int(number.group()) if number and 1 <= int(number.group()) <= 12 else 1
+    return date(int(year.group()), month, 1)
 
 
 def _strings(value) -> list[str]:
@@ -202,8 +211,8 @@ def structure_resume(raw_text: str) -> ParsedResume:
             continue
         experience.append(
             ExperienceEntry(
-                title=item["title"],
-                company=item["company"],
+                title=item["title"] or "",
+                company=item["company"] or "",
                 start_date=_parse_partial_date(item.get("start_date")),
                 end_date=_parse_partial_date(item.get("end_date")),
                 bullets=_strings(item.get("bullets")),
@@ -217,8 +226,8 @@ def structure_resume(raw_text: str) -> ParsedResume:
             continue
         education.append(
             EducationEntry(
-                degree=item["degree"],
-                institution=item["institution"],
+                degree=item["degree"] or "",
+                institution=item["institution"] or "",
                 field_of_study=item.get("field_of_study"),
                 graduation_date=_parse_partial_date(item.get("graduation_date")),
                 start_date=_parse_partial_date(item.get("start_date")),
@@ -261,28 +270,28 @@ def parsed_resume_from_json(raw_json: str) -> ParsedResume:
     return ParsedResume(
         experience=[
             ExperienceEntry(
-                title=e.get("title", ""),
-                company=e.get("company", ""),
+                title=e.get("title") or "",
+                company=e.get("company") or "",
                 start_date=_iso_date(e.get("start_date")),
                 end_date=_iso_date(e.get("end_date")),
                 bullets=e.get("bullets") or [],
             )
-            for e in data.get("experience", [])
+            for e in data.get("experience") or []
         ],
         education=[
             EducationEntry(
-                degree=e.get("degree", ""),
-                institution=e.get("institution", ""),
+                degree=e.get("degree") or "",
+                institution=e.get("institution") or "",
                 field_of_study=e.get("field_of_study"),
                 graduation_date=_iso_date(e.get("graduation_date")),
                 start_date=_iso_date(e.get("start_date")),
             )
-            for e in data.get("education", [])
+            for e in data.get("education") or []
         ],
         skills_claimed=data.get("skills_claimed") or [],
         projects=[
-            ProjectEntry(name=p.get("name", ""), bullets=p.get("bullets") or [])
-            for p in data.get("projects", [])
+            ProjectEntry(name=p.get("name") or "", bullets=p.get("bullets") or [])
+            for p in data.get("projects") or []
         ],
     )
 
