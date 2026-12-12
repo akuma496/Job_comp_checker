@@ -16,10 +16,13 @@ For any job posting it tracks, it splits requirements into three signal types:
 Matching is a hybrid of exact keyword/taxonomy hits and local sentence-embedding
 similarity for paraphrases, plus a resume credibility check (timeline consistency,
 seniority-vs-experience plausibility backed by O*NET occupational data, buzzword
-density, unsupported skill claims). Everything is diagnosis-only — no auto-rewrites,
-no application-lifecycle tracking.
+density, unsupported skill claims). It diagnoses and keeps a simple status per job; it
+never rewrites your resume or applies for you.
 
-Runs entirely local (Windows), Python end-to-end, SQLite for storage.
+Runs on your own computer (Windows), Python end-to-end, SQLite for storage. Scoring,
+eligibility checks and the Keyword Scanner are fully local. Three things go out: searches
+to Serper.dev, reads of public job boards, and, when you ask for extraction or "Parse
+structure", the posting or resume text to the Anthropic API.
 
 ## Setup
 
@@ -49,7 +52,8 @@ streamlit run dashboard/app.py
 Opens at `http://localhost:8501` (this computer only; see `.streamlit/config.toml`)
 with six pages. The sidebar has an **Add a job** button (paste a posting from LinkedIn,
 Workday or a company site) and a **My eligibility** summary (citizenship, clearance,
-sponsorship, on-site, countries) used to flag jobs you can't take.
+sponsorship, on-site, countries) used to flag jobs you can't take. **Fill it in first**:
+until you do, nothing counts as a dealbreaker.
 
 - **Apply queue** (home) — jobs ranked by fit for one resume, filterable by status,
   fit, search, dealbreakers and jobs that still need extraction, with a summary line
@@ -81,7 +85,7 @@ python scripts/paste_job.py --company "Acme" --title "AI Engineer" --file postin
 python scripts/list_jobs.py
 python scripts/show_requirements.py --job-id 49
 python scripts/load_taxonomy.py                            # local only, no API cost
-python scripts/watch_tabs.py                               # Firefox tab watcher
+python scripts/watch_tabs.py                               # Firefox tab watcher: notifies on fits, skips dealbreakers
 python -m pytest                                           # tests
 ```
 

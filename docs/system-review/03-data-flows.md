@@ -1,5 +1,9 @@
 # 03 · Data flows
 
+> **Snapshot of commit `2886ff4`.** Much of this has changed since: see the fix logs
+> [17](17-fixes-2026-12-11.md), [19](19-ui-accessibility-and-corpus-2026-12-11.md) and
+> [20](20-second-adversarial-review-2026-12-11.md), which win where they differ.
+
 The six workflows, in the order a new user runs them. Each is triggered from the
 dashboard or the CLI (see [09-dashboard-and-cli.md](09-dashboard-and-cli.md)).
 

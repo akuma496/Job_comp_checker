@@ -67,7 +67,8 @@ Streamlit rather than as a separate frontend.
 - **Apply queue** (`views/apply_queue.py`, home page `/`) replaces Portfolio's table
   and the Single Job Match page: the ranked list and the selected job's card side by
   side. The selection is kept by job id, so a status change that drops a job from the
-  list never silently shows another job's card in its place. Summary line: ready to
+  list never silently shows another job's card in its place (the code only did this
+  from [20](20-second-adversarial-review-2026-12-11.md) on). Summary line: ready to
   apply, dealbreakers hidden, applied, not scored yet.
 - **Job card** (`dashboard/job_card.py`): header with "Open <company> posting" and a
   status segmented control; 1) eligibility, 2) best resume (fit, stated gaps and

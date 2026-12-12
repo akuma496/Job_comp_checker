@@ -1,0 +1,3 @@
+# Third-party agent skills, not this project's code.
+.agents/skills/** linguist-vendored
+.claude/skills/** linguist-vendored
