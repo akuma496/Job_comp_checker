@@ -20,7 +20,7 @@ longer hold.
 | 2026-07-09 | Full review (security, correctness with 7 finder agents, spec check), then a 14-task fix pass | design session |
 | 2026-12-05 | Firefox tab watcher built (`firefox_tabs.py`, `watch_tabs.py`) | tab-watcher session |
 | 2026-12-07 | "jobhub" MCP server designed and adversarially reviewed (Claude and Gemini). Not built. See [16](16-roadmap-jobhub.md). | jobhub session |
-| 2026-12-11 | Discovery extended (boolean queries, paging, Workable, SmartRecruiters, Greenhouse host fix, whole-word titles, location filter), `companies` migration, tab watcher committed. Commits `e328c7d`, `2886ff4`. | this session |
+| 2026-12-11 | Discovery extended (boolean queries, paging, Workable, SmartRecruiters, Greenhouse host fix, whole-word titles, location filter), `companies` migration, tab watcher committed. Commits `6ddbc25`, `cb26259`. | this session |
 
 ## Requirements the user set (design interview, 2026-07-06)
 - Pull jobs from ATS boards **and** accept pasted postings. Both go through the same

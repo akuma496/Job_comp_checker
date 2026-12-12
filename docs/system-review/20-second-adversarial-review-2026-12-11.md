@@ -1,6 +1,6 @@
 # 20 · Second adversarial review (2026-12-11)
 
-A fresh pass over all the code at `697978b`, after the fixes in [17](17-fixes-2026-12-11.md)
+A fresh pass over all the code at `eaca18e`, after the fixes in [17](17-fixes-2026-12-11.md)
 and the dashboard work in [19](19-ui-accessibility-and-corpus-2026-12-11.md). Every finding
 below was reproduced before it was fixed. Parser and eligibility changes were compared, old
 against new, on every stored posting (123) and requirement (2,215 distinct), so their side
@@ -50,7 +50,7 @@ duplicate-label message in S-08, S-17 and the Markdown escaping in S-16.
 | Greenhouse EU boards | `job-boards.eu.greenhouse.io` isn't searched or recognised in tabs. |
 | Boards answering with an error status | Logged as "returned no postings", not listed in `errors`: the adapters can't tell them from empty boards. |
 | K-17, K-24, K-30, R-04, `get_or_create` race, unused O*NET file | Unchanged, see [17](17-fixes-2026-12-11.md). |
-| Owner's old email address in git history | Still there (K-10). Removing it means rewriting published history. |
+| Owner's old email address in git history (K-10) | Closed on 2026-12-11: the history was rewritten to remove personal details, so commit ids from before then no longer exist. |
 
 ## After updating
 

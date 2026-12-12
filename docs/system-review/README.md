@@ -10,7 +10,7 @@ checked.
 
 | Item | Value |
 |---|---|
-| Commit described | `2886ff4` on `main` (2026-12-11) |
+| Commit described | `cb26259` on `main` (2026-12-11) |
 | Code size | ~3,900 lines across ~50 tracked files (Python, SQL schema, README) |
 | Runtime | Python 3.14.6 on Windows 11, SQLite 3.50.4 |
 | Key libraries (installed) | streamlit 1.58.0, anthropic 0.116.0, sentence-transformers 5.6.0, rapidfuzz 3.14.5, pandas 3.0.3, plotly 6.8.0 |
