@@ -10,6 +10,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+from db.connection import init_db  # noqa: E402
 from requirements_extraction.pipeline import process_all_jobs, process_job  # noqa: E402
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
@@ -22,6 +23,7 @@ def main() -> None:
     group.add_argument("--job-id", type=int, help="Process a single job by id (always reprocesses)")
     parser.add_argument("--force", action="store_true", help="With --all, reprocess jobs that already have requirements")
     args = parser.parse_args()
+    init_db()
 
     if args.job_id:
         stats = process_job(args.job_id)

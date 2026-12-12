@@ -5,7 +5,7 @@ python scripts/watch_tabs.py --once       # check the current tabs and exit
 python scripts/watch_tabs.py --dry-run    # print only: no notifications, nothing saved
 
 Runs locally with no Anthropic or Serper calls. Fit is a quick screen (title,
-required years, taxonomy skill overlap), not the dashboard's full match score.
+eligibility, required years, taxonomy skill overlap), not the dashboard's full match score.
 """
 
 import argparse
@@ -23,9 +23,11 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from config import BASE_DIR  # noqa: E402
 from db.connection import get_conn, get_or_create, init_db  # noqa: E402
+from db.queries import load_profile  # noqa: E402
 from ingestion.firefox_tabs import JobTab, classify, find_session_file, read_open_tabs  # noqa: E402
 from ingestion.pipeline import upsert_job  # noqa: E402
 from ingestion.registry import ATS_REGISTRY  # noqa: E402
+from matching.eligibility import assess_job  # noqa: E402
 from matching.experience import years_asked  # noqa: E402
 from matching.engine import resume_phrases  # noqa: E402
 from resume.credibility import check_internal_consistency  # noqa: E402
@@ -115,6 +117,7 @@ class Resume:
                 raise SystemExit("No resume found. Upload one on the dashboard's Resumes page first.")
             self.candidates = _load_candidates(conn)
         self.id = row["id"]
+        self.profile = load_profile()  # your eligibility facts; unset ones never rule a job out
         # Same evidence the dashboard's matching uses (structured phrases when parsed).
         self.skills = find_all_skills("\n".join(resume_phrases(dict(row))), candidates=self.candidates)
         self.years = None
@@ -168,10 +171,15 @@ def evaluate(tab: JobTab, resume: Resume) -> dict | None:
     wanted_skills = find_all_skills(posting.raw_text, candidates=resume.candidates)
     overlap = len(wanted_skills & resume.skills) / len(wanted_skills) if wanted_skills else 0.0
     asked = years_asked(posting.raw_text)
+    _, gates = assess_job(posting.raw_text, posting.location, posting.remote_flag, resume.profile)
+    dealbreakers = [g.kind.replace("_", " ") for g in gates if g.status == "blocker"]
+    to_check = [g.kind.replace("_", " ") for g in gates if g.status in ("warning", "unknown")]
 
     problem = None
     if not title_wanted(posting.title):
         problem = "title not wanted"
+    elif dealbreakers:
+        problem = f"dealbreaker: {', '.join(dealbreakers)}"
     elif asked and resume.years is not None and asked > resume.years + MAX_EXTRA_YEARS:
         problem = f"asks {asked}+ years"
     elif len(wanted_skills) < MIN_SKILLS_IN_POSTING:
@@ -182,6 +190,8 @@ def evaluate(tab: JobTab, resume: Resume) -> dict | None:
     detail = f"{len(wanted_skills & resume.skills)}/{len(wanted_skills)} skills"
     if posting.location:
         detail += f", {posting.location}"
+    if to_check:
+        detail += f", check: {', '.join(to_check)}"
     return {
         "fits": problem is None,
         "score": overlap,

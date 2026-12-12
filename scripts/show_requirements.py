@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from db.connection import get_conn  # noqa: E402
+from db.connection import get_conn, init_db  # noqa: E402
 
 SECTION_TITLES = {
     "explicit": "Explicit",
@@ -20,6 +20,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--job-id", type=int, required=True)
     args = parser.parse_args()
+    init_db()
 
     with get_conn() as conn:
         job = conn.execute("SELECT title FROM jobs WHERE id = ?", (args.job_id,)).fetchone()

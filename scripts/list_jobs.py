@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from db.connection import get_conn  # noqa: E402
+from db.connection import get_conn, init_db  # noqa: E402
 
 
 def main() -> None:
@@ -14,6 +14,7 @@ def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--status", default=None, help="Filter by job status (active/closed/removed)")
     args = parser.parse_args()
+    init_db()
 
     query = """
         SELECT jobs.id, companies.name AS company, jobs.title, jobs.location,
