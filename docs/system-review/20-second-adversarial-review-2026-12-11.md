@@ -52,11 +52,10 @@ duplicate-label message in S-08, S-17 and the Markdown escaping in S-16.
 | K-17, K-24, K-30, R-04, `get_or_create` race, unused O*NET file | Unchanged, see [17](17-fixes-2026-12-11.md). |
 | Owner's old email address in git history | Still there (K-10). Removing it means rewriting published history. |
 
-## What the live database needs
+## After updating
 
-1. Sidebar → **Edit eligibility**. No facts are stored yet, so nothing counts as a
-   dealbreaker.
+Do these once on a database from before this review (all free):
+
+1. Sidebar → **Edit eligibility**. Until facts are stored, nothing counts as a dealbreaker.
 2. Pipeline Controls → **Rebuild skill links**, then score from the Apply queue or Gap
-   insights (both free). Stored scores predate the fixes in 17 and here.
-3. The 11 jobs that aren't archived have no extracted requirements, so the Apply queue is
-   empty until they are extracted (11 Claude calls, paid).
+   insights. Scores stored earlier predate the fixes in 17 and here.

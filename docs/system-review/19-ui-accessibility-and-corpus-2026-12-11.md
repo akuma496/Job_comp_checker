@@ -1,6 +1,6 @@
 # 19 · Dashboard accessibility pass, archiving and Keyword Scanner (2026-12-11)
 
-Follows the UI/UX and WCAG 2.2 AA review in [18](18-adversarial-review-2026-12-11.md)
+Follows the UI/UX and WCAG 2.2 AA review in the first adversarial review (18, not published)
 and the chat audit that came with it. Overrides [09](09-dashboard-and-cli.md) where they differ.
 
 ## Accessibility (WCAG 2.2 AA)

@@ -1,14 +1,24 @@
+# Private: everything personal lives in data/ and never goes to GitHub (database,
+# resumes, backups, tab watcher logs, private notes). The public job descriptions are in
+# job_bank/.
+/data/
 .env
+.env.*
+!.env.example
+
+# Personal documents and databases, wherever they land
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.pdf
+*.docx
+*.tex
+
+.claude/settings.local.json
 __pycache__/
 *.pyc
 .venv/
 venv/
-data/*.db
-data/tab_watch_*
-data/reference/
-data/resumes/
 *.egg-info/
 .pytest_cache/
-data/*.db-wal
-data/*.db-shm
-data/backups/

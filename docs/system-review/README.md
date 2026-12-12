@@ -20,6 +20,9 @@ checked.
 Docs 01–14 describe that snapshot and carry a note saying so. For the code as it is now,
 read the logs 17, 19 and 20 alongside them.
 
+Personal data (`data/`) and the public job descriptions (`job_bank/`) are kept apart since
+2026-12-11: see "Two sets of data" in the [main README](../../README.md).
+
 ## Reading order
 
 | # | File | What it covers |
@@ -41,7 +44,7 @@ read the logs 17, 19 and 20 alongside them.
 | 15 | [15-history-and-decisions.md](15-history-and-decisions.md) | Timeline, the user's original requirements, design decisions and their reasons, plan vs. reality |
 | 16 | [16-roadmap-jobhub.md](16-roadmap-jobhub.md) | The planned (unbuilt) MCP "jobhub" server and its agreed guardrails |
 | 17 | [17-fixes-2026-12-11.md](17-fixes-2026-12-11.md) | **Read first if reviewing current code:** status of every finding after the external reviews, and the new behavior. Overrides 04–13 where they differ. |
-| 18 | [18-adversarial-review-2026-12-11.md](18-adversarial-review-2026-12-11.md) | The adversarial review (Antigravity) that 17 and 19 respond to |
+| 18 | *Not published* | The first adversarial review (Antigravity). It quotes the owner's resume and database, so it stays private. Its findings and their status are in 17. |
 | 19 | [19-ui-accessibility-and-corpus-2026-12-11.md](19-ui-accessibility-and-corpus-2026-12-11.md) | Dashboard WCAG 2.2 AA pass, job archiving and the Keyword Scanner. Overrides 09 where they differ. |
 | 20 | [20-second-adversarial-review-2026-12-11.md](20-second-adversarial-review-2026-12-11.md) | **Newest.** Second adversarial review: eligibility, degree parsing, ingestion and dashboard bugs found and fixed, and what is still open. |
 | — | [diagrams/](diagrams/) | Every diagram as a standalone Mermaid `.mmd` file |

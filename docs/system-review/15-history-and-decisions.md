@@ -12,7 +12,7 @@ longer hold.
 | 2026-07-06 | Design interview (no code), then the approved 4-milestone plan | design session |
 | 2026-07-06 | M1 ingestion built and verified on live boards (GitLab Greenhouse 143 postings, Lever demo 388, Ashby 64). First full run: 30 companies, 1,457 postings scanned, 112 "AI Engineer" jobs stored. | design session |
 | 2026-07-06 | M2 extraction built. Two real bugs hit mid-batch: malformed Claude output crashed the batch, and a requirements list returned as a JSON **string** was iterated character by character. Led to `coerce_items`. Matrix reached 16,917 pairs. | design session |
-| 2026-07-06 | GUI pulled forward at the user's request ("this need to be a gui application"): Jobs Browser and Resumes pages | design session |
+| 2026-07-06 | GUI pulled forward at the user's request: Jobs Browser and Resumes pages | design session |
 | 2026-07-09 | M3: taxonomy (fixed a self-matching bug), matching engine (fixed multi-skill phrases matching only their longest term), credibility checks, structured parsing | design session |
 | 2026-07-09 | M4: Single Job Match (radar and gaps) and Portfolio (heatmap and gap bars) | design session |
 | 2026-07-09 | Cost cut: explicit and inferred extraction merged into one Claude call (input tokens −46%); retries 3→2 | design session |
@@ -32,8 +32,7 @@ longer hold.
 - Single user for now.
 - It must be a **GUI** application.
 - The user commits manually at each milestone (later relaxed).
-- Budget-conscious: Anthropic credit ran out twice during the build ($5 top-ups),
-  which shaped cost decisions.
+- Budget-conscious: API cost shaped several decisions.
 
 ## Key decisions and their reasons
 
