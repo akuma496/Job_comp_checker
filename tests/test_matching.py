@@ -137,3 +137,18 @@ def test_start_date_gates():
     assert evaluate_gates(gates, {}, today=_date(2026, 12, 11))[0].status == "blocker"
     assert evaluate_gates(gates, {}, today=_date(2026, 1, 1))[0].status == "warning"
     assert is_gate_text("Must be able to start full time prior to July 27, 2026")
+
+
+@pytest.mark.parametrize("text, expected", [
+    ("This position requires an active U.S. government clearance (TS/SCI preferred).", "blocker"),
+    ("Clearance Level: Secret, Must Have Clearance to Start", "blocker"),
+    ("This role requires active UK Security Check (SC) clearance at the start date.", "blocker"),
+    ("Active clearance (or immediate eligibility).", "blocker"),
+    ("This role will require the individual to hold a clearance.", "blocker"),
+    ("Active Top Secret clearance strongly preferred", "ok"),
+    ("Active, recent, or eligibility for a U.S. security clearance (TS preferred)", "ok"),
+    ("Existing clearance would count in your favour.", "ok"),
+    ("You must understand customs clearance and mechanical fits and clearances.", "ok"),
+])
+def test_clearance_wordings(text, expected):
+    assert assess_job(text, "Austin, TX", False, US_PROFILE)[0] == expected

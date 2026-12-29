@@ -43,7 +43,10 @@ _CLEARANCE_RE = re.compile(
     rf"\b(?:active|current|existing|possess(?:ion\s+of)?|obtain|maintain|eligib\w*\s+(?:for|to\s+obtain))\b[^;]{{0,60}}?"
     rf"\b(?:security\s+clearance|top\s+secret|TS/SCI|secret\s+clearance|public\s+trust\s+clearance)\b"
     rf"|\b(?:security\s+clearance|top\s+secret|TS/SCI)\b[^;]{{0,40}}?\b(?:required|must|obtain)\b"
-    rf"|\b(?:must|requires?)\b[^;]{{0,40}}?\b(?:security\s+clearance|top\s+secret|TS/SCI|secret\s+clearance)\b",
+    rf"|\b(?:must|requires?)\b[^;]{{0,60}}?\b(?:security\s+clearance|top\s+secret|TS/SCI|secret\s+clearance)\b"
+    # The word alone ("customs clearance", "fits and clearances") only counts when you must hold one.
+    r"|\bactive\s+(?:[\w()/.-]+\s+){0,6}?clearance\b"
+    r"|\b(?:must|requires?)\s+(?:\w+\s+){0,4}?(?:have|hold|possess|obtain|maintain)\s+(?:[\w/-]+\s+){0,4}?clearance\b",
     re.IGNORECASE,
 )
 _CAN_OBTAIN_RE = re.compile(r"\b(?:obtain|eligib)", re.IGNORECASE)
@@ -55,7 +58,7 @@ _NOT_NEEDED_RE = re.compile(
     re.IGNORECASE,
 )
 # "... is a plus", unless the sentence also requires something ("TS/SCI required, polygraph preferred")
-_OPTIONAL_RE = re.compile(r"^(?!.*\b(?:required|must)\b).*\b(?:preferred|a\s+plus|nice[- ]to[- ]have|bonus)\b", re.IGNORECASE)
+_OPTIONAL_RE = re.compile(r"^(?!.*\b(?:required|requires|must)\b).*\b(?:preferred|a\s+plus|nice[- ]to[- ]have|bonus)\b", re.IGNORECASE)
 # Equal-opportunity text mentions citizenship without asking for it.
 _EQUAL_OPPORTUNITY_RE = re.compile(
     r"\b(?:regardless|without\s+regard|discriminat\w+|equal\s+opportunity|protected\s+(?:class|status|characteristic)\w*)\b",

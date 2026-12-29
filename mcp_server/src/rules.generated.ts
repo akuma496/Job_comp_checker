@@ -10,7 +10,7 @@ export const RULES = {
       "ignoreCase": true
     },
     "CLEARANCE": {
-      "source": "\\b(?:active|current|existing|possess(?:ion\\s+of)?|obtain|maintain|eligib\\w*\\s+(?:for|to\\s+obtain))\\b[^;]{0,60}?\\b(?:security\\s+clearance|top\\s+secret|TS/SCI|secret\\s+clearance|public\\s+trust\\s+clearance)\\b|\\b(?:security\\s+clearance|top\\s+secret|TS/SCI)\\b[^;]{0,40}?\\b(?:required|must|obtain)\\b|\\b(?:must|requires?)\\b[^;]{0,40}?\\b(?:security\\s+clearance|top\\s+secret|TS/SCI|secret\\s+clearance)\\b",
+      "source": "\\b(?:active|current|existing|possess(?:ion\\s+of)?|obtain|maintain|eligib\\w*\\s+(?:for|to\\s+obtain))\\b[^;]{0,60}?\\b(?:security\\s+clearance|top\\s+secret|TS/SCI|secret\\s+clearance|public\\s+trust\\s+clearance)\\b|\\b(?:security\\s+clearance|top\\s+secret|TS/SCI)\\b[^;]{0,40}?\\b(?:required|must|obtain)\\b|\\b(?:must|requires?)\\b[^;]{0,60}?\\b(?:security\\s+clearance|top\\s+secret|TS/SCI|secret\\s+clearance)\\b|\\bactive\\s+(?:[\\w()/.-]+\\s+){0,6}?clearance\\b|\\b(?:must|requires?)\\s+(?:\\w+\\s+){0,4}?(?:have|hold|possess|obtain|maintain)\\s+(?:[\\w/-]+\\s+){0,4}?clearance\\b",
       "ignoreCase": true
     },
     "CAN_OBTAIN": {
@@ -22,7 +22,7 @@ export const RULES = {
       "ignoreCase": true
     },
     "OPTIONAL": {
-      "source": "^(?!.*\\b(?:required|must)\\b).*\\b(?:preferred|a\\s+plus|nice[- ]to[- ]have|bonus)\\b",
+      "source": "^(?!.*\\b(?:required|requires|must)\\b).*\\b(?:preferred|a\\s+plus|nice[- ]to[- ]have|bonus)\\b",
       "ignoreCase": true
     },
     "EQUAL_OPPORTUNITY": {
