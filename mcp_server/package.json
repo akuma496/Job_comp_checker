@@ -1,0 +1,30 @@
+{
+  "name": "job-comp-checker-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only MCP server over the public job bank, with the owner's resumes behind a sign-in.",
+  "engines": {
+    "node": ">=22.22.2"
+  },
+  "scripts": {
+    "bundle-bank": "node scripts/bundle-bank.mjs",
+    "dev": "mcp-use dev --entry src/index.ts --no-open",
+    "build": "mcp-use build --entry src/index.ts",
+    "start": "mcp-use start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-force-exit \"test/*.test.ts\"",
+    "prepare-resumes": "node scripts/prepare-resumes.mjs"
+  },
+  "dependencies": {
+    "mcp-use": "2.14.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  },
+  "overrides": {
+    "vite": "^8.1.7"
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "company": "apiiro",
+ "ats_type": "greenhouse",
+ "board_token": "apiiro",
+ "jobs": [
+  {
+   "external_id": "7683988003",
+   "title": "AI Engineer",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "remote": false,
+   "department": "Engineering",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/apiiro/jobs/7683988003",
+   "collected": "2026-12-26",
+   "description": "What We're About\n\nApiiro is the Agentic AppSec Platform built to transform how development teams design, develop, and deliver secure software. Powered by Deep Code Analysis, we give security and engineering teams the risk context they need to ship fast without cutting corners. As pioneers in ASPM, we're not just keeping up with the AI era. We're defining what secure development looks like inside it.\n\nAbout the Team\n\nOur R&D teams build and own the features that power Apiiro's platform — from deep code analysis to risk detection to developer-facing workflows. AI isn't a separate initiative here; it's how we build. Every engineering team at Apiiro is actively embedding LLMs, AI agents, and generative AI into the products they own, moving from experimentation to production and keeping things running reliably once they're there.\n\nWhat You Will Do\n\nBuild and ship end-to-end AI-driven features and agentic workflows- from experimentation through validation to production deployment (Python and C#).\n\nDesign scalable backend services that support production-grade agentic AI capabilities.\n\nDevelop and improve solutions powered by LLMs, AI agents, multi-agent systems, and generative AI frameworks.\n\nEvaluate agentic architectures and model performance, owning monitoring, reliability, and continuous improvement in production.\n\nCollaborate cross-functionally with software engineers, data scientists, and analysts to drive AI innovation across the platform.\n\nWhat You're About\n\n5+ years of hands-on backend software engineering experience.\n\nB.Sc. in Computer Science or equivalent practical experience.\n\nProven experience building LLM-powered applications, AI agents, or generative AI systems using modern AI/ML frameworks.\n\nSelf-driven and comfortable operating in a fast-paced environment — you don't wait to be told what to do next.\n\nStrong collaborator with clear communication skills; you thrive in diverse, cross-functional teams.\n\nHands-on experience with multi-agent architectures or agentic evaluation frameworks (preferred) .\n\nFamiliarity with C# or polyglot engineering environments (a plus) .\n\nWhat We Stand For at Apiiro\n\nCustomer-First. Our customers are partners, not just clients. We anticipate their needs, go above and beyond to prove business outcomes, and measure our success by theirs.\n\nExcellence Mindset. We set the bar high, embrace challenges with curiosity, and never settle. Good enough isn't in our vocabulary.\n\nOneTeam. One mission, collective ownership, no silos. Our strength is in how we show up for each other and for our customers.\n\nAccountability. We own our actions, our commitments, and our results. Integrity and follow-through are built-in.",
+   "requirements": []
+  }
+ ]
+}

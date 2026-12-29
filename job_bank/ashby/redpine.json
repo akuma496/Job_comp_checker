@@ -1,0 +1,19 @@
+{
+ "company": "redpine",
+ "ats_type": "ashby",
+ "board_token": "redpine",
+ "jobs": [
+  {
+   "external_id": "d9e7b88f-31a5-49d4-bceb-b0200eafc40e",
+   "title": "Applied AI Engineer",
+   "location": "Redpine HQ, central Stockholm",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/redpine/d9e7b88f-31a5-49d4-bceb-b0200eafc40e",
+   "collected": "2026-12-26",
+   "description": "We're hiring an Applied AI Engineer to join our engineering team. You'll turn our licensed expert data into RL environments, reward signals, and training runs that make models measurably better at real expert tasks. It's a hands-on role where you'll work closely with our CPTO and fellow engineers.\nRedpine is the knowledge layer for agentic AI, unlocking access to licensed premium, non-public data in health, science, finance, and physical AI. We work with some of the world's largest AI companies, and we've raised $9.4M from VCs and founders and leaders at OpenAI, Perplexity, Spotify, Sana, and SiloAI.\nWhat you'll do\nTurn licensed domain data into RL environments and tasks with verifiable outcomes, from single questions to multi-step agent work with tools and retrieval\n\nDesign reward functions, verifiers, and reward models, and find the ways a policy can game them before it does\n\nRun efficient, reproducible post-training (PPO, GRPO, DPO) on open-weight models across multi-GPU clusters, and build the evals that show whether it worked\n\nWork with product and customers to package environments, datasets, and evals into something AI companies can use\n\nWho you are\n3+ years building and shipping production software, not prototypes someone else has to finish\n\nStrong Python and backend fundamentals, with experience running large-scale data pipelines in the cloud\n\nAI-native: coding agents do most of your typing. You know how to brief them, check their work, and stand behind what ships\n\nOwnership by default. You take a broad goal, work out what it requires, and say so when the spec is wrong\n\nA track record of high ambition and figuring things out, with a bias for action\n\nA plus is experience of hands-on RL training of language models (RLHF, RLAIF, or RL with verifiable rewards)\n\nWhy Redpine\nAccess to quality data is one of the biggest bottlenecks in advancing AI where it matters most, from drug discovery to robotics. The company that builds the licensed layer underneath will define the next decade. Redpine will be that company. Joining now means ownership and impact from day one, working alongside a diverse core team from McKinsey, VC, Spotify, Sana, iZettle, Deloitte and more.\nThe pace is high and so is the bar. We offer competitive salary, meaningful equity, and benefits. We're English-first and office-first in a beautiful space in central Stockholm. We hire for talent, drive, and attitude over a perfect CV. If this excites you, apply.",
+   "requirements": []
+  }
+ ]
+}

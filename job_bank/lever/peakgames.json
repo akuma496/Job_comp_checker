@@ -1,0 +1,31 @@
+{
+ "company": "peakgames",
+ "ats_type": "lever",
+ "board_token": "peakgames",
+ "jobs": [
+  {
+   "external_id": "5ec3c72f-47a3-4aaa-963a-8a7620f8039d",
+   "title": "Software Engineer, Games (New Grad)",
+   "location": "Full-time",
+   "remote": false,
+   "department": "Engineering",
+   "seniority": "New Grad",
+   "url": "https://jobs.lever.co/peakgames/5ec3c72f-47a3-4aaa-963a-8a7620f8039d",
+   "collected": "2026-12-26",
+   "description": "We are looking for a recent Software Engineer graduate to join our Engineering Team. Together with your team, you will be crafting code that brings to life game features, items and levels in our games, which are enjoyed by a community of over 40 million monthly active players. This scale comes with very interesting engineering challenges which we solve together, using a technology-agnostic approach. Alongside with our games, we continue to grow as software engineers and as a team.\n\nHere’s what you'll do\nBuild an amazing experience for the millions of users who play every day\n\nDesign, implement, test and maintain our casual gaming products\n\nWrite clean, sustainable code and participate in peer code-reviews\n\nYou will have ownership of a primary work stream, which you will own end-to-end, but you’ll also work in close collaboration with your fellow mobile engineers\n\nBrainstorm new ideas together with your team to continuously iterate and improve our games’ user experience\n\nDesired skills and experiences\nUniversity degree in Computer Science, Software Engineering, or any equivalent subject\n\nHaving game projects in Unity is an advantage\n\nThere’s no need to have prior game development experience. If you are an engineer and value a holistic and technology-agnostic approach to software engineering, we’d like to hear from you!\n\nWhat you’ll learn in this role\nHow to develop, release and maintain high quality code\n\nStrong engineering skills and programming fundamentals\n\nA good command of various programming languages (such as C# and Java) and hands-on experience of best practices and idioms of these languages\n\nSoftware architecture design, OOP, and design patterns and principles on various scales\n\nWorking at Peak\nFast-paced environment with a tight-knit and collaborative culture\n\nNever-ending learning and development opportunities\n\nRelevant conferences abroad to stay up to date with the latest industry trends\n\nTeam events and trips\n\nWe support your personal and professional development with challenging projects and regular feedback\n\nFull health benefits\n\nSorting\n51",
+   "requirements": []
+  },
+  {
+   "external_id": "cfaf2251-1472-4e73-b0a3-e3e88df7aa91",
+   "title": "Software Engineer, Backend (New Grad)",
+   "location": "Full-time",
+   "remote": false,
+   "department": "Engineering",
+   "seniority": null,
+   "url": "https://jobs.lever.co/peakgames/cfaf2251-1472-4e73-b0a3-e3e88df7aa91",
+   "collected": "2026-12-26",
+   "description": "We are looking for a Software Engineer, Backend (New Grad) to join our Engineering Team with a focus on backend development that drives gameplay. You will architect the core systems that bring game features to life by connecting the server-side logic and the player experience. With a community of 40 million monthly active users, you will solve unique engineering challenges and build scalable game logic using a technology-agnostic approach, growing alongside your team and our games.\n\nHere's what you'll do\nDesign and implement scalable, low-latency backend services that deliver core game features to millions of users\n\nManage API’s and tools required to support new game and platform functionality and releases\n\nMaintain and enhance existing code base using best practices in Software Engineering\n\nBrainstorm new ideas with your team to continually iterate and improve the user experience of our games\n\nMonitor the system and implement and check features, through collaboration with game players\n\nSecure and improve game performance, reliability and security\n\nWhat we're looking for\nUniversity degree in Computer Science or any equivalent department\n\nGood command of various programming languages (such as Java, JavaScript, or C#) and experience with best practices and idioms of these languages\n\nExperience in Java Spring Boot based software development and backend systems\n\nHaving experience in casual mobile games is a big advantage\n\nKnowledge of relational and non-relational databases\n\nFamiliarity with Memcache, Redis, Elasticsearch and Docker is a plus\n\nStrong engineering skills and programming fundamentals\n\nApart from language and technology, an understanding of software architecture design, OOP and principles of design patterns on various scales\n\nMeticulous attention to detail and a passion for developing, releasing, and maintaining high-quality code\n\nSorting\n54",
+   "requirements": []
+  }
+ ]
+}

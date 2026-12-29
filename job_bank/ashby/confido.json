@@ -1,0 +1,19 @@
+{
+ "company": "confido",
+ "ats_type": "ashby",
+ "board_token": "confido",
+ "jobs": [
+  {
+   "external_id": "e3d42ff2-4ab4-4469-9091-d249b2c7519d",
+   "title": "Forward Deployed Engineer",
+   "location": "NYC Office",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/confido/e3d42ff2-4ab4-4469-9091-d249b2c7519d",
+   "collected": "2026-12-26",
+   "description": "The brands on your kitchen shelf are run by people doing extraordinary work that nobody sees.\n\nWe're building the platform they run on, and a brand they'll be proud to be part of.\n\nConfido is the AI operating system that runs cash application, deductions, trade and planning in one place for CPG brands. That means Finance, Sales, and Ops finally work on the same number.\n\nWe’re trusted by 250+ brands managing $30B+ in revenue, including Daisy, OLIPOP, Simple Mills, Idahoan, and more. We've achieved best-in-class growth and recently raised a $55M Series B led by Insight Partners to accelerate our momentum.\nIf you want your work on shelves everywhere — and outsized ownership while you build — we'd love to meet you.\nThe Role\n\nWe are looking for a Forward Deployed Engineer to work directly with enterprise customers to turn real-world financial workflows into production software.\nThis role sits at the intersection of engineering, product, and customer implementation.\nYou’ll help customers go from kickoff → live while shaping the core platform.\nCheck out this site for more info about Engineering @ Confido .\n\nWhat You'll Do\nWork directly with enterprise customers during onboarding and implementation\n\nTranslate operational workflows into scalable Confido product features\n\nBuild integrations with customer systems and data sources\n\nExtend the platform to support complex financial workflows\n\nIdentify product gaps and collaborate with product/engineering to close them\n\nTypical projects include:\nAI-powered document ingestion for financial data\n\nRetailer and freight portal integrations (ex: Kroger)\n\nFinancial analytics and forecasting pipelines\n\nInternal tools and customer-facing product features\n\nWhat We're Looking For\nRequired\n2+ years of software engineering experience\n\nComfort working directly with customers and ambiguous problems\n\nNice to Have\nExperience with data pipelines, AI systems, or integrations\n\nStrong communication and product intuition\n\nInterest in early-stage startups and high ownership roles\n\nCS degree or equivalent experience\n\nStack\nBackend: Rails, Python\n\nFrontend: Typescript, React, Vue\n\nData: Postgres, Snowflake\n\nInfra: AWS, Datadog, Appsignal, Mezmo\n\nProduct Analytics: PostHog\n\nAI: Claude SDK + foundation models\n\n🌴 Perks + Benefits\nEquity — own a meaningful piece of the company you’re helping build\n\nFully paid health coverage through Aetna — we cover 100% of employee premiums\n\nTop-tier dental and vision coverage through Guardian\n\nCarrot Fertility Pro — comprehensive fertility and family-forming support\n\n12 weeks of paid parental leave\n\nUnlimited PTO — plus regular 4-day holiday weekends we actually take\n\n401(k) through Vestwell\n\nPaid relocation support — we’ll help you make the move to NYC\n\nFully equipped workspace from day one — laptop, monitor, keyboard, and a $200 stipend to personalize your setup\n\nTeam perks — catered Friday lunches, team dinners, and unlimited coffee + snacks featuring products from the brands we work with\n\nConfido provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.",
+   "requirements": []
+  }
+ ]
+}

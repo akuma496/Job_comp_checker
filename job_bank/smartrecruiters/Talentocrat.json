@@ -1,0 +1,19 @@
+{
+ "company": "Talentocrat",
+ "ats_type": "smartrecruiters",
+ "board_token": "Talentocrat",
+ "jobs": [
+  {
+   "external_id": "744000168489015",
+   "title": "Founding Engineer",
+   "location": "London, , United Kingdom",
+   "remote": false,
+   "department": null,
+   "seniority": "Mid-Senior Level",
+   "url": "https://jobs.smartrecruiters.com/Talentocrat/744000168489015-founding-engineer",
+   "collected": "2026-12-26",
+   "description": "Job Description\nOwn backend projects end to end, from architecture to deployment, often running several in parallel\nDesign, build and operate scalable services in a public cloud environment\nManage infrastructure as code and keep CI/CD pipelines reliable\nDedicate around 80% of your time to backend engineering, 10% to direct customer interaction and 10% to other work\nReporting line to the Director of Engineering\nCollaborate closely with a small team in a lean setup with fast decision-making\nMake use of modern AI tooling to build and ship efficiently\n\nQualifications\n6 + years of experience in a similar role\nDegree in Computer Science, Mathematics, Physics or a related technical field\nStrong experience with an object-oriented language (e.g. Python, Java, Go or similar) and the ability to pick up new ones quickly\nExperience with AWS, GCP or Azure, infrastructure as code (e.g. Terraform or CloudFormation) and CI/CD pipelines\nExperience working in start-ups/scale-ups\nExperience working in cybersecurity or gaming industry\n\nAdditional Information\nWork on a problem that is now a board-level priority for companies, with a product that makes a real, measurable difference\nShip new features daily in an environment with very little process and fast decisions\nJoin a team that values high ownership and product-minded engineers",
+   "requirements": []
+  }
+ ]
+}

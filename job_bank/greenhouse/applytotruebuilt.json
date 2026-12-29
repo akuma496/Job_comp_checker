@@ -1,0 +1,19 @@
+{
+ "company": "applytotruebuilt",
+ "ats_type": "greenhouse",
+ "board_token": "applytotruebuilt",
+ "jobs": [
+  {
+   "external_id": "4588866004",
+   "title": "Founding Engineer ",
+   "location": "Remote - US based",
+   "remote": true,
+   "department": "TrueBuilt",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/applytotruebuilt/jobs/4588866004",
+   "collected": "2026-12-26",
+   "description": "The Opportunity\n\nConstruction accounts for 4.2% of GDP and employs over 7 million people. Year over year, the amount of new construction increases and the industry needs modern software to help builders manage their increasingly complex operations.\n\nAs a founding engineer, you will work directly with the CTO to design and develop an industry-leading platform. You will be tasked with becoming deeply familiar with the construction industry in order to build transformative software that meets the needs of a diverse customer base.\n\nTrueBuilt is looking for engineers who:\n\nPut the customer’s needs first\n\nTake ownership of their decisions\n\nLove to work on any part of the software stack\n\nConstruction is the backbone of America, and TrueBuilt aims to be the backbone of the construction industry.\n\nThe Tech Stack\n\nThe basis of the platform is NextJS & Typescript. Prisma acts as our ORM to connect to a Postgres database.\n\nGithub Actions and Vercel power our CI/CD pipeline for rapid development.\n\nQualifications\n\nExperienced - You have a proven track record of delivering high quality software\n\n0 to 1 - You can take an idea and transform it into working software\n\nLearning Mindset - You are eager to learn and contribute to all parts of the stack\n\nFrontend Capable - Break down a design into its component parts and code it\n\nExperience in one or more: database design, DevOps, CI/CD, UI/UX design\n\nExperience with NextJS is a plus\n\nExperience working in a startup is a plus\n\nYour First 30 Days\n\nRoutine pair programming sessions with the CTO\n\nMeet with our advisers to learn first-hand about their challenges\n\nDesign and implement key features of the MVP\n\nBenefits\n\nCompetitive salary, equity, and the opportunity to build an amazing company from the ground up\n\nRemote-first workplace\n\nRoutine team meetups\n\nUnlimited PTO\n\nMedical, Dental, and Vision Coverage",
+   "requirements": []
+  }
+ ]
+}

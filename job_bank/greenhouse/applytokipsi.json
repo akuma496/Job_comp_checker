@@ -1,0 +1,19 @@
+{
+ "company": "applytokipsi",
+ "ats_type": "greenhouse",
+ "board_token": "applytokipsi",
+ "jobs": [
+  {
+   "external_id": "4605034004",
+   "title": "Founding Engineer",
+   "location": "San Francisco Bay Area",
+   "remote": false,
+   "department": "Kipsi",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/applytokipsi/jobs/4605034004",
+   "collected": "2026-12-26",
+   "description": "Who We Are\n\nKipsi is a venture-backed bespoke technology platform for accounting firms looking to streamline and automate their client engagements. Our software helps firms of all sizes complete client engagements efficiently and effectively. Kipsi is based in the Bay Area but we are a remote-first company.\n\nKipsi is founded by product, accounting and engineering leaders with extensive software experience from companies like Apple, Netflix, Deloitte and BlackLine. We are passionate about using technology to improve the accounting profession and make the lives of accountants easier.\n\nKipsi is based in the Bay Area but we are a remote-first company.\n\nWho You Are\n\nWe are looking for a Founding Engineer to join our growing engineering team. As an early member of the team, you’ll have the opportunity to influence everything including engineering, culture, product roadmap, architecture and strategy. You will work directly with our CEO, CTO, and other engineers to influence every aspect of the platform.\n\nYou will be a great fit if you value:\n\nWorking across the entire stack using cutting edge frameworks and tools\n\nTaking true ownership of your work and leading key components of product roadmap, design and development\n\nExecuting fast to quickly convert design into functional components\n\nGrowing professionally and learning every day\n\nRequirements\n\nBachelor's degree in computer science or related field\n\nFluency in Typescript, Javascript, React\n\nGood product intuition and user empathy\n\nSolid engineering fundamentals and passion for high quality code\n\nStrong communication skills\n\nEnjoy the fast pace of a startup and be able to work independently\n\nBonus: SQL, terraform, k8s, java, golang, cloud infrastructure knowledge\n\nWhat We Offer\n\nflexible work-from-home policy\n\nUnlimited PTO + holidays\n\nComprehensive dental, vision and PPO health insurance\n\nBrand new MacBook Pro\n\nSalary & Equity\n\nCompetitive Compensation\n\nFounding Engineers receive significant and meaningful equity\n\nOpportunities for all employees to grow in their career whether that is becoming a principal engineer, manager or founder of your own company.\n\nWe’re an equal opportunity employer. All applicants will be considered for employment without attention to race, color, religion, sex, sexual orientation, gender identity, national origin, veteran or disability status.",
+   "requirements": []
+  }
+ ]
+}

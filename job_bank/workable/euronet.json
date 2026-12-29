@@ -1,0 +1,19 @@
+{
+ "company": "euronet",
+ "ats_type": "workable",
+ "board_token": "euronet",
+ "jobs": [
+  {
+   "external_id": "3C913C2F0F",
+   "title": "Software Engineer, Applied AI",
+   "location": "Leawood, Kansas, United States",
+   "remote": false,
+   "department": "epay US",
+   "seniority": "Associate",
+   "url": "https://apply.workable.com/j/3C913C2F0F",
+   "collected": "2026-12-26",
+   "description": "epay North America, a Euronet Worldwide company\nLeawood, KS | Hybrid\n\nepay, a business segment of Euronet Worldwide is hiring a Software Engineer, Applied AI to build and deploy AI agents, tools, and automations that improve how our teams work and help shape our products. You’ll work directly with engineering and business teams, including Finance, to understand their workflows, find where people lose time, and build solutions they can rely on.\nYou’ll report to the Director and Principal Architect at epay North America. As one of a small number of engineers focused on AI, you’ll work directly with senior leadership and have the autonomy to choose which problems to tackle and see your solutions through to production.\nWhat you’ll do\nWork alongside engineering and business teams to identify where AI can make a measurable difference, then design, build, and deploy solutions.\nBuild single- and multi-agent systems that use tools, retrieve relevant information, maintain context and memory, and bring in human review where needed.\nTest new models, agent frameworks, coding agents, and protocols. Share what the experiments show and turn successful approaches into reusable templates and testing tools.\nBuild evaluations, monitoring, and guardrails to make agents reliable in production. Design for the access controls, audit trails, and data handling requirements of a regulated payments business.\nPair with engineers on AI-assisted development and help business teams use agents in their day-to-day work.\nStep into urgent, high-priority projects when needed and help deliver them.\n\nRequirements\nHands-on experience building and deploying AI agents, LLM-powered tools, or workflow automation that people rely on.\n\nStrong Python or TypeScript skills and working knowledge of APIs, data stores, and cloud deployment.\nFluency with current AI development tools, including daily use of coding agents, and the ability to reason through and debug problems independently.\nThe ability to learn new technology quickly, test it against real problems, and make sound engineering decisions based on the results.\nThe ability to understand how nontechnical colleagues work and explain technical trade-offs clearly.\nComfort owning a problem from discovery through deployment, even when the requirements are still taking shape.\n\nPreferred experience\nMulti-agent orchestration, evaluation frameworks, or protocols such as the Model Context Protocol (MCP).\nPayments, fintech, or another regulated industry where you worked with compliance, security, or audit requirements.\nForward-deployed engineering, solutions engineering, or internal tools development.\nPublic examples of your work, such as open-source projects, technical writing, or demos.\n\nBenefits\n401(k) Plan with 6% Match\nHealth/Dental/Vision Insurance\nEmployee Stock Purchase Plan\nCompany-paid Life Insurance\nCompany-paid disability insurance\nTuition Reimbursement\nPaid Time Off\nPaid Volunteer Days\nPaid Holidays\nTuition Reimbursement\nCasual Office Attire\nPlus many more employee perks & incentives!\n\nWe are an Equal Opportunity Employer, and all qualified applicants will receive consideration for employment without regard to race, color, religion, gender, sexual orientation, gender identity, or national origin, age, disability status, genetic information, protected veteran status, or any other characteristic protected by law.",
+   "requirements": []
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "company": "weekdayworks",
+ "ats_type": "lever",
+ "board_token": "weekdayworks",
+ "jobs": [
+  {
+   "external_id": "12c1fb13-d6d1-4d5e-9cdc-0e2701d1038d",
+   "title": "Senior AI Engineer/Tech Lead",
+   "location": "Bengaluru",
+   "remote": false,
+   "department": "Technology, Information and Media",
+   "seniority": "Full-time",
+   "url": "https://jobs.lever.co/weekdayworks/12c1fb13-d6d1-4d5e-9cdc-0e2701d1038d",
+   "collected": "2026-12-26",
+   "description": "This role is for one of our clients\n\nSeniority level: Mid-Senior Level\nLocation: Bangalore, India\nDepartment: Engineering\nEmployment Type: Full-time\nExperience: 10+ years",
+   "requirements": []
+  },
+  {
+   "external_id": "196363a5-0284-45e5-8e02-b88df94936c1",
+   "title": "AI Creative Engineer",
+   "location": "India",
+   "remote": true,
+   "department": "Technology, Information and Media",
+   "seniority": "Full-time",
+   "url": "https://jobs.lever.co/weekdayworks/196363a5-0284-45e5-8e02-b88df94936c1",
+   "collected": "2026-12-26",
+   "description": "This role is for one of our clients\n\nSeniority level: Mid-Senior level\nEmployment: Full-time basis (contract positions may be considered)\nMin Experience: 4+ years\nLocation: India\nJobType: full-time",
+   "requirements": []
+  }
+ ]
+}

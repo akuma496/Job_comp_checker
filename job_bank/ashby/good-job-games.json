@@ -1,0 +1,31 @@
+{
+ "company": "good-job-games",
+ "ats_type": "ashby",
+ "board_token": "good-job-games",
+ "jobs": [
+  {
+   "external_id": "3dc77126-d5e2-4649-baaa-fd6eb5edb5ac",
+   "title": "AI Engineer ",
+   "location": "Good Job Games",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/good-job-games/3dc77126-d5e2-4649-baaa-fd6eb5edb5ac",
+   "collected": "2026-12-26",
+   "description": "About us\nWe were founded in 2017 with the motivation to reach people globally by giving them unique and unforgettable experiences with disruptive products. Our games have reached over 3.5 billion people. This could only be done by gathering exceptional talent and creating a culture to enhance team spirit and creativity. We are looking for passionate teammates to join our team!\nAbout the role\nThe more technology evolves, the more it shapes our lives. We’re looking for AI enthusiasts who are passionate about exploring new technologies and creating innovative, effective solutions to improve the way we work.\nIf you thrive on a “how can we do it better” mindset, we’d love to have you on our team!\nWhat you’ll be doing\nLeading AI research and development for internal product and management solutions (RL agents, segmentation, regression models)\n\nAnalyzing big data to extract features, segment, and provide actionable insights for management\n\nResearching, implementing, and experimenting with self-learning agents in diverse RL environments for product development\n\nFollowing and deploying cutting-edge generational models (including finetuning) for tailored, multi-modal use cases\n\nBeing at the forefront of ML/DL research and gaining valuable expertise\n\nDesired skills and experience\nBachelor's degree in Computer Science, Mathematics or a related engineering field\n\nProficiency in Python (TensorFlow or PyTorch)\n\nInterest in Generative AI techniques (Diffusers, LoRAs, GANs, Transformer models, etc.) and a desire to develop in this area\n\nAn always-looking-for-better-ways mindset and the ability to understand team needs to proactively generate solutions\n\nAbility to combine technical and business mindsets effectively\n\nPassion for Match Villains and mobile puzzle games in general\n\nWhat makes our team so unique\nFeedback and transparency are at the heart of everything we do\n\nExceptional and passionate people/team members\n\nEvery idea counts\n\nNever-ending learning\n\nWe never stop asking the questions “why” and “how”\n\nOur Perks\nTeam events and trips\n\nGreat food\n\nOn-site gym\n\nFull health benefits\n\nCompensation for paid military service\n\nRelocation support\n\nGood Job Games Coin Program that lets you have unforgettable experiences (e.g. Going on a cruise trip to Norway or seeing the Northern Lights)\n\nThis is an on-site role in Istanbul, Sarıyer. We do not offer a fully-remote working option.",
+   "requirements": []
+  },
+  {
+   "external_id": "4dab6971-0518-4b6a-862a-209508ce1017",
+   "title": "Software Engineer - New Grad",
+   "location": "Good Job Games",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/good-job-games/4dab6971-0518-4b6a-862a-209508ce1017",
+   "collected": "2026-12-26",
+   "description": "About us\nWe were founded in 2017 with the motivation to reach people globally by giving them unique and unforgettable experiences with disruptive products. Our games have reached over 3.5 billion people. This could only be done by gathering exceptional talent and creating a culture to enhance team spirit and creativity. We are looking for passionate teammates to join our team!\nWhat you'll be doing\nWe are looking for a passionate Backend Developer who is excited to architect and implement technology, tools and infrastructure that empower Good Job Games!\nBuilding distributed, high-performance shared game services\n\nDeveloping internal tools for operations, data analysis and automation\n\nSupporting and empowering teams across Good Job Games\n\nLearning, teaching and growing within a strong engineering culture\n\nDesired skills and experiences\nBachelor's degree in Computer Science or other engineering departments\n\nUnderstanding distributed, highly scalable, low latency, fault tolerant backend architecture fundamentals\n\nKnowledge of the Go programming language at an entry-level, including experience with basic Go syntax and concepts such as goroutines and channels\n\nStrong engineering, design and architecture skills\n\nFamiliarity with AWS, NoSQL/in-memory databases, DevOps practices and CI/CD tools\n\nPassion for Match Villains and mobile puzzle games in general\n\nWhat makes our team so unique\nFeedback and transparency are at the heart of everything we do\n\nExceptional and passionate people/team members\n\nEvery idea counts\n\nNever-ending learning\n\nWe never stop asking the questions “why” and “how”\n\nOur Perks\nTeam events and trips\n\nGreat food\n\nOn-site gym\n\nFull health benefits\n\nCompensation for paid military service\n\nRelocation support\n\nGood Job Games Coin Program that lets you have unforgettable experiences (e.g. Going on a cruise trip to Norway or seeing the Northern Lights)\n\nThis is an on-site role in Istanbul, Sarıyer. We do not offer a fully-remote working option.",
+   "requirements": []
+  }
+ ]
+}

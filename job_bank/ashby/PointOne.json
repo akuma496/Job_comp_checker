@@ -1,0 +1,19 @@
+{
+ "company": "PointOne",
+ "ats_type": "ashby",
+ "board_token": "PointOne",
+ "jobs": [
+  {
+   "external_id": "834a8648-5581-4d69-80cb-41382928d220",
+   "title": "Forward Deployed Engineer",
+   "location": "New York City",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/PointOne/834a8648-5581-4d69-80cb-41382928d220",
+   "collected": "2026-12-26",
+   "description": "About PointOne\nThe most valuable knowledge in a firm is in how its people work, and almost none of it is written down. PointOne builds the record of that work, capturing what people do each day and turning it into data that AI can understand.\nMore than 250 firms already rely on us, whether they use PointOne Time to turn the data into time entries, or PointOne Intelligence to understand their margin, profitability, and the ROI of their AI adoption.\nPointOne is building toward a future where firms run on the record of their own work. We're a Series A company backed by YC, 8VC, General Catalyst, and Bessemer, based in New York City and working in person.\nWho you are\nYou have:\n2-8 years of experience at hyper-growth startups\n\nA CS degree from a top university\n\nStrong product sense\n\nHigh degree of ownership and the ability to operate autonomously\n\nYou're excited to work in-person, collaborate directly with customers, and build products that professionals rely on every day.\nWhy you should join\nGrowth: As an early member of the team, you will shape your own role and directly inform the fundamental infrastructure behind our product.\nImpact: A lot of AI tools have trouble showing real impact. Not us—we deliver hard ROI to our customers (which is one reason why we're one of the stickiest tools in a law firm). We’re also a multi-product company that expects our engineers to drive technical and product decisions.\nEquity: We want to bet on ourselves and our employees—we offer a highly competitive equity component with any compensation package. We are looking for true builders and innovators.\nWhat you'll do\nDrive the success of strategic customer accounts, directly partnering with and executing alongside law firm leadership.\n\nDevelop novel AI products, providing customers with entirely new workflows.\n\nRegularly connect with and visit customers to understand needs, prioritize requests, and translate them into technical solutions.\n\nPrototype and integrate AI pipelines (e.g., retrieval‑augmented generation) to prove out new workflows.\n\nLead by example through mentoring future hires, pairing, and code reviews. You'll shape our engineering culture.\n\nOur tech\nWe have a fully serverless backend built on top of AWS, consisting of a collection of Go microservices. We use React/Typescript to build client applications across web, desktop, and mobile. We create our own RAG pipelines.\nCompensation\nThe base salary range for this role is $140,000 to $225,000. Compensation within this range depends on experience and expertise, and a competitive equity component is included.\nBenefits\nBenefits include comprehensive health, dental, and vision insurance, meals in the office, regular team events, a wellness fund, and a learning fund.\nEqual opportunity\nPointOne is an equal opportunity employer. We consider all qualified applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other characteristic protected by law.",
+   "requirements": []
+  }
+ ]
+}

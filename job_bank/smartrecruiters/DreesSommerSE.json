@@ -1,0 +1,19 @@
+{
+ "company": "DreesSommerSE",
+ "ats_type": "smartrecruiters",
+ "board_token": "DreesSommerSE",
+ "jobs": [
+  {
+   "external_id": "744000151774079",
+   "title": "Experienced Artificial Intelligence Engineer (AI Engineer)",
+   "location": "Málaga, AN, Spain",
+   "remote": false,
+   "department": null,
+   "seniority": "Entry Level",
+   "url": "https://jobs.smartrecruiters.com/DreesSommerSE/744000151774079-experienced-artificial-intelligence-engineer-ai-engineer-",
+   "collected": "2026-12-26",
+   "description": "Job Description\nAs an AI Engineer you will play a key role in the development, deployment, and continuous improvement of AI solutions. Working closely with the AI Lab team and stakeholders, you will contribute across the full AI application lifecycle, from requirements gathering and solution design to implementation and productive operation. You will help deliver innovative AI-driven solutions for internal teams and external customers in the construction and real estate industry.\nYour responsibilities:\nDocumentation, knowledge transfer, and support in the adoption and scaling of successful AI solutions\nDesign, develop, and deploy AI solutions from prototype to productive use in collaboration with the AI Lab team\nDevelop and integrate AI system components, including RAG pipelines, agents, tools, skills, and MCP connections\nDevelop and maintain front-end and back-end components and support the operation of AI solutions (Cloud and On-Premise)\nCollaborate with internal and external stakeholders to gather requirements and deliver AI-enabled solutions\nContribute to the further development of the AI platform, solution architecture, and engineering best practices\nEvaluate, test, and implement new models, frameworks, and technologies for use in the construction and real estate domain\n\nQualifications\nDegree in Computer Science, Data Science, Mathematics, Physics, or a comparable field\nProfessional experience in software engineering with a focus on cloud, backend, or frontend technologies (e.g., Python, TypeScript, React, FastAPI, Docker, CI/CD)\nPractical experience in AI engineering through professional work, internships, research projects, or personal projects (e.g., RAG systems, agent architectures, LLM integration, prompt/context engineering, or fine-tuning)\nUnderstanding of how AI application components interact, including retrieval, orchestration, tool usage, and evaluation\nStrong problem-solving skills and the ability to work independently within a collaborative environment\nHigh English level (C1)\n\nAdditional Information\nTo ensure your work-life balance, we offer the option of mobile working\nWe promote your professional and personal development through individual training and further education at the Drees & Sommer Academy\nWe support your health with a bonus for sports enthusiasts. We offer the possibility of subscribing to a private health insurance policy\nEmployees benefit from tax advantages related to their commuting expenses for the office\nFiscal advantages for employees expenses in meal costs during worktime. Employee referral program with attractive bonus scheme\nSupporting career and family by receiving tax benefits for kindergarten expenses",
+   "requirements": []
+  }
+ ]
+}

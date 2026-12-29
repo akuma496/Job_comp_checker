@@ -1,0 +1,19 @@
+{
+ "company": "autofleet",
+ "ats_type": "workable",
+ "board_token": "autofleet",
+ "jobs": [
+  {
+   "external_id": "9A965CBAD9",
+   "title": "AI Applied Researcher",
+   "location": "Tel Aviv-Yafo, Tel Aviv District, Israel",
+   "remote": false,
+   "department": "R&D",
+   "seniority": null,
+   "url": "https://apply.workable.com/j/9A965CBAD9",
+   "collected": "2026-12-26",
+   "description": "We are making the future of Mobility come to life starting today.\nAt Autofleet we support the world's largest vehicle fleet operators and transportation providers to optimize existing operations and seamlessly launch new, dynamic business models - driving efficient operations and maximizing utilization.\nWe are looking for a talented AI Applied Researcher to help us develop advanced AI solutions that will empower impactful projects. The Data Science team leads the AI research and innovation efforts of the company, and is focused on pushing AI boundaries to enhance the product and optimize processes.\n\nWhat You’ll Do\nEnterprise AI Agent Development: Designing, building, and deploying AI agents that automate and augment high-value workflows across business functions\nAgentic Architecture & Orchestration: Owning the end-to-end agent stack - from tool use, memory management, and multi-step planning to human-in-the-loop escalation patterns, guardrails and audit trails.\nEvaluation & Continuous Improvement: Defining agent evaluation frameworks that measure task completion, accuracy, hallucination rates, latency, and business impact - then iterating on agent behavior based on real usage data and stakeholder feedback.\nCollaborate with engineering teams to design, build, and maintain production pipelines.\nStay up to date with the latest developments in AI, machine learning, and related fields, focusing on LLMs, exploring how emerging technologies can be applied to improve products and services.\n\nRequirements\nMaster’s/Ph.D. in Computer Science, Electrical Engineering, Machine Learning, information systems engineering, or related field.\n3+ years of applied AI/ML experience with a focus on Generative AI, LLMs, and deep learning.\nDepth in agentic system design, retrieval-augmented generation, context and tool engineering, and rigorous evaluation.\nFamiliarity with AI frameworks (e.g., HuggingFace Transformers, LangChain, scikit-learn, PyTorch)\nFamiliarity with embedding models and vector databases\nExceptional problem-solving, creative thinking, and analytical skills.\nExperience with voice AI technologies, speech recognition, or text-to-speech systems - strong advantage.",
+   "requirements": []
+  }
+ ]
+}

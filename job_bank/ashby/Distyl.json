@@ -206,6 +206,18 @@
    ]
   },
   {
+   "external_id": "1a44c296-a732-4374-9f8c-a613b17ae37b",
+   "title": "Applied AI Researcher, Multi-Agent Systems",
+   "location": "San Francisco",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/1a44c296-a732-4374-9f8c-a613b17ae37b",
+   "collected": "2026-12-26",
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We Are Looking For\nAt Distyl we’re pushing the envelope of AI utilization in enterprise. This requires creative researchers who don’t just want to drive incremental improvements on benchmarks or optimize an existing process but instead are looking to creatively redefine how software is used.\nOur researchers come from many academic backgrounds but have strong research track records, operate in an AI-native way, and would be bored staying on the rails of a traditional research org.\n\nKey Responsibilities\nThe Multi-Agent Systems team focuses on designing architectures in which multiple agents coordinate to solve problems that require structured interaction across multiple reasoning processes. Researchers build systems that structure communication, route information, and coordinate decision-making across agents operating with different views of the problem\n\nResearchers in Multi-Agent Systems investigate the interaction patterns that govern how agents collaborate. They study how agents exchange information, critique and refine each other’s reasoning, and coordinate execution across complex workflows. Their work identifies the mechanics behind effective communication, delegation, and coordination, in effect establishing the design language for how systems of agents can operate as cohesive, high-performing teams, with capabilities that arise from interaction rather than individual performance.\n\nWhat We Require\nBuilt or studied systems where multiple agents collaborate through structured communication, delegation, critique, or iterative coordination.\n\nExperience with agent orchestration, communication protocols, evaluator agents, or systems where multiple agents interact to exchange information, critique reasoning, and coordinate decisions over time\n\nExperience with research in related fields, such as multi-agent reinforcement learning (MARL), graph neural networks (GNNs), knowledge graphs, mixed-initiative planning, etc.\n\nExcited about making foundational advancements in how agents coordinate, reason and collaborate\n\nProven Track Record of Research Results: Whether you’ve published in top journals, posted amazing work on twitter, or somewhere else we want to see what you've done.\n\nUses AI Every Day: Before you can revolutionize someone else’s workflow, you need to revolutionize yours. You should be using tools like ChatGPT, Cursor, and Perplexity to accelerate your workflow.\n\nStrong Programming and Data Analysis Skills: While you might not consider yourself a software engineer you need to be able to build prototypes of your ideas and then perform the experiments to prove the effectiveness to a F500 Head of AI.\n\nBiases Towards Showing vs Telling: Our customers want to see the power of AI today vs discuss the most elegant idea that will take 5 years to realize.\n\nWhat We Offer\nThe base salary range for this role is $150K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package\n\n100% coverage of medical, dental, and vision insurance for employee and dependents\n\nFlexible time off\n\nRetirement and financial planning benefits, including access to pre-tax HSA, FSA, and commuter accounts, 401(k), and financial coaching resources\n\nComprehensive wellness benefits, including physical fitness, mental well-being, and fertility and family-building benefits through Carrot\n\nComplimentary in-office lunches and snacks provided\n\nAccess to state-of-the-art AI models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that values curiosity, pragmatism, and excellence\n\nDistyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office.\n\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
+  },
+  {
    "external_id": "26cc59d5-af3c-4ae7-9ee9-f70733e68dd7",
    "title": "AI Engineer",
    "location": "London, UK",
@@ -443,6 +455,18 @@
    ]
   },
   {
+   "external_id": "276721f0-332e-4017-8298-9cd07b1de4d1",
+   "title": "AI Infrastructure Engineer",
+   "location": "San Francisco",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/276721f0-332e-4017-8298-9cd07b1de4d1",
+   "collected": "2026-12-26",
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We Are Looking For\nWe're hiring a hands-on Infrastructure Engineer to lead cloud architecture and delivery of Distyl's AI platform across Distyl-hosted, customer VPC, and on-premises environments. You'll partner with customers, platform engineering, and forward-deployed AI engineers from discovery through production. Scope will reflect your experience, from leading complex deployments to setting technical direction across teams.\n\nYou'll translate complex customer architectures and requests into working infrastructure, building reusable patterns and automation that make each launch easier.\n\nYou'll own customer deployments end to end and help shape a growing delivery team's practices. Success means faster launches, reliable operations, and less repeated work as deployments scale.\n\nKey Responsibilities\nArchitecture ownership. Own portable reference architectures across Distyl-hosted, customer VPC, and on-premises deployments, with clear control-plane/data-plane boundaries. Distinguish necessary customer adaptations from avoidable variation across AWS, Azure, and GCP. Integrate identity, networks, data, and model providers with appropriate access, routing, and audit controls\n\nPlatform and on-premises delivery. Work with forward-deployed AI engineers to deploy and upgrade Distyl's platform using infrastructure as code, Docker, Kubernetes, and shared CI/CD tooling. Support private registries, restricted egress, offline installs/upgrades, and alternatives to cloud-managed dependencies. Validate compatibility and recovery within customer change controls\n\nAutomation mindset. Turn recurring delivery friction into shared automation. Build provisioning services, controllers, and reusable deployment APIs in Python or Go to make future deployments faster and more reliable\n\nCustomer relationships and communication. Build trust, clarify requests, explain tradeoffs, and own commitments through production acceptance. Keep customers and developers aligned on readiness, upcoming changes, dependencies, and blockers; escalate risks early\n\nProduction security and reliability. Implement network segmentation, data-residency controls, and audit trails with security and infrastructure partners. Establish SLOs, observability, actionable alerts, and tested disaster recovery. Own infrastructure incident resolution in assigned environments, coordinating with relevant engineering owners. Use incident and deployment data to improve reliability, runbooks, and support handoffs\n\nHosted infrastructure. Build and operate tenant isolation, provisioning, quotas, autoscaling, metering, and cost attribution for Distyl-hosted deployments, in partnership with platform engineering\n\nAI runtime infrastructure. Partner with Runtime on agent sandboxing, workload identity, scoped credentials, network controls, and resource limits across supported deployments\n\nAI-assisted engineering. Build agent-assisted workflows for environment checks, troubleshooting, and infrastructure changes. Scope access, verify outputs, and measure improvements in delivery effort and reliability\n\nTechnical leadership. Set delivery standards, mentor engineers, and help build the delivery team's technical practices. Partner with forward-deployed AI and platform engineers to unblock delivery and turn customer lessons into product improvements\n\nWho You Are\n7+ years of experience in infrastructure engineering, cloud engineering, SRE, or related technical delivery roles\n\nDeep production experience in AWS, Azure, or GCP, plus working experience in a second cloud\n\nCustomer-facing engineering experience with direct responsibility for technical delivery and stakeholder communication. You build trust, clarify requirements, negotiate scope, and keep stakeholders aligned\n\nHands-on experience with networking, IAM, Docker, Kubernetes, and observability, including workload identity, scoped credentials, and resource limits\n\nProven experience writing and maintaining production infrastructure as code\n\nStrong production Python or Go experience building reusable infrastructure software, such as provisioning services, controllers, or deployment APIs\n\nExperience operating hosted infrastructure with tenant isolation, provisioning, capacity controls, and usage/cost visibility\n\nExperience turning customer requirements into production architectures, with clear control-plane/data-plane boundaries, CI/CD, and identity, network, and data integrations\n\nExperience delivering under strict access, network, security, and change controls, including private registries or restricted egress\n\nExperience implementing network segmentation, data-residency controls, audit trails, SLOs, disaster recovery, and incident response\n\nStrong troubleshooting and automation skills. You balance speed with reliability, handle upgrades and stateful changes carefully, and verify AI-assisted work\n\nTechnical leadership. You lead complex deployments independently. Experience setting technical direction and leading adoption of reusable systems and standards across teams is especially valued\n\nStrongly preferred: Building or scaling infrastructure delivery and operations across enterprise customer environments, including production deployments across multiple clouds\n\nPreferred: On-premises installs/upgrades, offline operation, or replacing cloud-managed dependencies\n\nPreferred: Agent sandboxing or technical AI governance, including model access, routing, data-handling, and audit controls\n\nWhat We Offer\nThe base salary range for this role is $200,000-$250,000, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package\n\n100% coverage of medical, dental, and vision insurance for employee and dependents\n\nFlexible time off\n\nRetirement and financial planning benefits, including access to pre-tax HSA, FSA, and commuter accounts, 401(k), and financial coaching resources\n\nComprehensive wellness benefits, including physical fitness, mental well-being, and fertility and family-building benefits through Carrot\n\nComplimentary in-office lunches and snacks provided\n\nAccess to state-of-the-art AI models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that values curiosity, pragmatism, and excellence\n\nDistyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office.\n\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
+  },
+  {
    "external_id": "46728319-c47a-48c8-bbfb-af0d9bff2ea2",
    "title": "AI Engineer",
    "location": "San Francisco",
@@ -451,177 +475,20 @@
    "seniority": "FullTime",
    "url": "https://jobs.ashbyhq.com/Distyl/46728319-c47a-48c8-bbfb-af0d9bff2ea2",
    "collected": "2026-07-06",
-   "description": "About Distyl AI Distyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations. We research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys. Distyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s. The results reflect this approach: a 100% production deployment success rate for our customers and one of the few enterprise AI companies to run a profitable business. What We Are Looking For AI Engineers build and operate production AI systems that deliver business value inside customer environments. This role is for engineers who thrive in ambiguous problem spaces, take ownership of outcomes, and want to work directly on AI systems that must perform reliably under enterprise constraints. AI Engineers are hands-on builders. They design, implement, deploy, and iterate on end-to-end AI systems in close partnership with customers, subject matter experts, and other Distyl engineers. They translate messy operational needs into concrete system behavior, build the software and AI workflows required to support that behavior, and continuously improve systems through evaluation, feedback, integration, and production iteration. This is not a demo-building role. AI Engineers are expected to make AI systems work in practice: with users, data, constraints, and accountability for production outcomes. Key Responsibilities Build and operate AI systems deployed in customer environments, taking ownership of system behavior, reliability, and usefulness in production Design and implement compound AI workflows that combine models, prompts, agents, tools, retrieval, evaluation, feedback loops, and execution into coherent production systems aligned with user and SME needs Develop clean, maintainable Python services and application logic that integrate AI capabilities into customer workflows, data platforms, APIs, and existing applications Operate on live systems by measuring behavior, identifying failure modes, debugging issues, and iterating rapidly to improve quality, reliability, and user value Build evaluation frameworks, test cases, feedback mechanisms, and observability patterns that help teams understand and improve AI system performance over time Work directly with customer stakeholders and subject matter experts to understand workflows, clarify requirements, reason about tradeoffs, and adapt systems as needs evolve Use AI-native engineering tools to accelerate implementation, debugging, experimentation, data analysis, and system improvement Collaborate with other AI Engineers, AI Strategists, and other Distillers to make pragmatic system design decisions that balance speed, robustness, maintainability, and customer impact Take accountability for the production outcomes of the components, workflows, and systems you build What We Require 2+ years of software engineering experience Ownership mentality for AI systems. You take responsibility for whether the systems you build deliver their intended value in production. You are comfortable making technical decisions, learning from system behavior, and owning the results of your work Experience building AI systems. You have built applications powered by LLMs or other AI models and are comfortable composing multiple components — prompts, agents, tools, retrieval, evaluators, workflows, and integrations — into end-to-end systems. You reason about system behavior holistically rather than treating models as black boxes Strong engineering fundamentals. You write clean, maintainable Python and are comfortable building production software systems. You understand core engineering concepts like versioning, debugging, testing, performance, code review, and production readiness AI-native working style. You use AI tools daily to write and debug code, explore designs, analyze data, and automate repetitive work. You are curious about new model capabilities and techniques, and actively incorporate them into how you build and iterate on systems Comfort in customer environments. You are able to work directly with customer teams, ask good questions, and adapt quickly to new domains. You communicate clearly about system behavior, limitations, and tradeoffs, and can operate effectively in high-trust, high-visibility situations Pragmatic delivery mindset. You can navigate ambiguity, make progress with incomplete information, and balance speed with robustness when building systems that need to work for production users Willingness to travel. Travel is typically 10–30%, depending on the project, customer needs, and your role on the engagement What We Offer The base salary range for this role is $150K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package 100% covered medical, dental, and vision for employees and dependents 401(k) with additional perks (e.g., commuter benefits, in‑office lunch) Access to state‑of‑the‑art models, generous usage of modern AI tools, and real‑world business problems Ownership of high‑impact projects across top enterprises A mission‑driven, fast‑moving culture that prizes curiosity, pragmatism, and excellence Distyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office. #LI-Hybrid We believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
-   "requirements": [
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "2+ years of software engineering experience",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "Ownership mentality for AI systems",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Experience building AI systems powered by LLMs or other AI models",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Composing prompts, agents, tools, retrieval, evaluators, workflows, and integrations into end-to-end systems",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Write clean, maintainable Python",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Comfortable building production software systems",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Understand versioning, debugging, testing, performance, code review, production readiness",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "tool",
-     "text": "Use AI tools daily to write and debug code, explore designs, analyze data, automate repetitive work",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "domain_knowledge",
-     "text": "Comfort in customer environments",
-     "confidence": 0.9,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Communicate clearly about system behavior, limitations, and tradeoffs",
-     "confidence": 0.9,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "Pragmatic delivery mindset, navigate ambiguity",
-     "confidence": 0.9,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "Willingness to travel 10-30%",
-     "confidence": 0.9,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Design and implement compound AI workflows combining models, prompts, agents, tools, retrieval, evaluation, feedback loops, and execution",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Develop clean, maintainable Python services and application logic",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Build evaluation frameworks, test cases, feedback mechanisms, and observability patterns",
-     "confidence": 0.9,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "domain_knowledge",
-     "text": "Work directly with customer stakeholders and subject matter experts",
-     "confidence": 0.9,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "tool",
-     "text": "Python",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "context_inferred",
-     "category": "tool",
-     "text": "Experience with LLM orchestration frameworks and vector databases (e.g., LangChain, LlamaIndex, Pinecone, Weaviate)",
-     "confidence": 0.6,
-     "why": "The posting describes building compound AI workflows with retrieval, agents, and tools, which in practice requires familiarity with common orchestration/vector-store tooling even though none are named explicitly."
-    },
-    {
-     "type": "context_inferred",
-     "category": "tool",
-     "text": "Familiarity with cloud infrastructure and deployment (e.g., AWS/GCP/Azure, Docker, Kubernetes) for production AI services",
-     "confidence": 0.55,
-     "why": "Responsibilities mention operating live production systems integrated with customer data platforms and APIs, implying cloud deployment and containerization skills not explicitly stated."
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Ability to handle sensitive enterprise data (e.g., patient, financial, supply chain data) with security and compliance awareness",
-     "confidence": 0.65,
-     "why": "Customer base spans healthcare, insurance, and telecom with millions of patient journeys, implying regulatory/compliance sensitivity (HIPAA-like awareness) not explicitly mentioned."
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Willingness to work variable/on-call hours to support production systems across multiple enterprise customers",
-     "confidence": 0.5,
-     "why": "The emphasis on 'accountability for production outcomes' and operating live systems for large enterprise clients implies some on-call or urgent response expectations despite not being stated."
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Experience mentoring or informally guiding less experienced engineers despite being a non-managerial IC role",
-     "confidence": 0.4,
-     "why": "Given the 2+ years minimum but salary range up to $250K, the role likely spans junior-to-senior levels, implying senior hires would be expected to informally lead or mentor within small customer-facing pods."
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Ability to travel independently and manage logistics for customer on-site engagements without dedicated travel support staff",
-     "confidence": 0.35,
-     "why": "Small startup context (backed by VC, no mention of large operations/logistics team) implies engineers must self-manage travel arrangements for the stated 10-30% travel requirement."
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Comfort working in a fast-paced startup environment with limited process/documentation compared to large enterprises",
-     "confidence": 0.45,
-     "why": "Company is a venture-backed startup ('mission-driven, fast-moving culture') contrasted with enterprise customers, implying adaptability to less mature internal processes."
-    }
-   ]
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We Are Looking For\nAI Engineers build and operate production AI systems that deliver business value inside customer environments. This role is for engineers who thrive in ambiguous problem spaces, take ownership of outcomes, and want to work directly on AI systems that must perform reliably under enterprise constraints.\n\nAI Engineers are hands-on builders. They design, implement, deploy, and iterate on end-to-end AI systems in close partnership with customers, subject matter experts, and other Distyl engineers. They translate messy operational needs into concrete system behavior, build the software and AI workflows required to support that behavior, and continuously improve systems through evaluation, feedback, integration, and production iteration.\n\nThis is not a demo-building role. AI Engineers are expected to make AI systems work in practice: with users, data, constraints, and accountability for production outcomes.\n\nKey Responsibilities\nBuild and operate AI systems deployed in customer environments, taking ownership of system behavior, reliability, and usefulness in production\n\nDesign and implement compound AI workflows that combine models, prompts, agents, tools, retrieval, evaluation, feedback loops, and execution into coherent production systems aligned with user and SME needs\n\nDevelop clean, maintainable Python services and application logic that integrate AI capabilities into customer workflows, data platforms, APIs, and existing applications\n\nOperate on live systems by measuring behavior, identifying failure modes, debugging issues, and iterating rapidly to improve quality, reliability, and user value\n\nBuild evaluation frameworks, test cases, feedback mechanisms, and observability patterns that help teams understand and improve AI system performance over time\n\nWork directly with customer stakeholders and subject matter experts to understand workflows, clarify requirements, reason about tradeoffs, and adapt systems as needs evolve\n\nUse AI-native engineering tools to accelerate implementation, debugging, experimentation, data analysis, and system improvement\n\nCollaborate with other AI Engineers, AI Strategists, and other Distillers to make pragmatic system design decisions that balance speed, robustness, maintainability, and customer impact\n\nTake accountability for the production outcomes of the components, workflows, and systems you build\n\nWhat We Require\n5+ years of software engineering experience\n\nOwnership mentality for AI systems. You take responsibility for whether the systems you build deliver their intended value in production. You are comfortable making technical decisions, learning from system behavior, and owning the results of your work\n\nExperience building AI systems. You have built applications powered by LLMs or other AI models and are comfortable composing multiple components — prompts, agents, tools, retrieval, evaluators, workflows, and integrations — into end-to-end systems. You reason about system behavior holistically rather than treating models as black boxes\n\nStrong engineering fundamentals. You write clean, maintainable Python and are comfortable building production software systems. You understand core engineering concepts like versioning, debugging, testing, performance, code review, and production readiness\n\nAI-native working style. You use AI tools daily to write and debug code, explore designs, analyze data, and automate repetitive work. You are curious about new model capabilities and techniques, and actively incorporate them into how you build and iterate on systems\n\nComfort in customer environments. You are able to work directly with customer teams, ask good questions, and adapt quickly to new domains. You communicate clearly about system behavior, limitations, and tradeoffs, and can operate effectively in high-trust, high-visibility situations\n\nPragmatic delivery mindset. You can navigate ambiguity, make progress with incomplete information, and balance speed with robustness when building systems that need to work for production users\n\nWillingness to travel. Travel is typically 10–30%, depending on the project, customer needs, and your role on the engagement\n\nWhat We Offer\nThe base salary range for this role is $180K – $325K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package\n\n100% coverage of medical, dental, and vision insurance for employee and dependents\n\nFlexible time off\n\nRetirement and financial planning benefits, including access to pre-tax HSA, FSA, and commuter accounts, 401(k), and financial coaching resources\n\nComprehensive wellness benefits, including physical fitness, mental well-being, and fertility and family-building benefits through Carrot\n\nComplimentary in-office lunches and snacks provided\n\nAccess to state-of-the-art AI models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that values curiosity, pragmatism, and excellence\n\nDistyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office.\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
+  },
+  {
+   "external_id": "4d08070a-2a80-4eaa-b702-04d80dc2ac59",
+   "title": "Applied AI Researcher, Post-Training",
+   "location": "San Francisco",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/4d08070a-2a80-4eaa-b702-04d80dc2ac59",
+   "collected": "2026-12-26",
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We Are Looking For\nAt Distyl we’re pushing the envelope of AI utilization in enterprise. This requires creative researchers who don’t just want to drive incremental improvements on benchmarks or optimize an existing process but instead are looking to creatively redefine how software is used.\nOur researchers come from many academic backgrounds but have strong research track records, operate in an AI-native way, and would be bored staying on the rails of a traditional research org.\n\nKey Responsibilities\nThe Post-Training team focuses on adapting foundation models to real-world performance and alignment requirements. Researchers develop and evaluate techniques such as supervised fine-tuning, preference optimization (DPO, RLHF, RLAIF), and continual adaptation to align models with Distyl’s enterprise systems. The goal is to bridge raw model capability with trustworthy, contextually aligned system behavior\n\nResearchers in Post-Training investigate new methods for aligning large models with human and system-level objectives. They explore trade-offs between generalization and specialization, data efficiency and robustness, capability and controllability. Their work informs how Distyl leverages foundation models safely, effectively, and at scale across industries\n\nWhat We Require\nDeep Understanding of Post-training Techniques: Familiarity with supervised fine-tuning, preference optimization (RLHF/DPO), LoRA/PEFT, and instruction-tuning pipelines.\n\nExperience Adapting Frontier Models: You’ve tuned or adapted LLMs/SLMs to specialized domains or behaviors through data curation, reward modeling, or continual pretraining.\n\nExperience Building with Models, Not Just Building Models : We develop intelligent systems using models rather than training or fine-tuning them. Ideal candidates have expertise in compound AI systems, agentic collaboration, and associated techniques (ensembling, ReAct, graph-of-thoughts, etc.).\n\nProven Track Record of Research Results: Whether you’ve published in top journals, posted amazing work on twitter, or somewhere else we want to see what you've done.\n\nUses AI Every Day: Before you can revolutionize someone else’s workflow, you need to revolutionize yours. You should be using tools like ChatGPT, Cursor, and Perplexity to accelerate your workflow.\n\nStrong Programming and Data Analysis Skills: While you might not consider yourself a software engineer you need to be able to build prototypes of your ideas and then perform the experiments to prove the effectiveness to a F500 Head of AI.\n\nBiases Towards Showing vs Telling: Our customers want to see the power of AI today vs discuss the most elegant idea that will take 5 years to realize.\n\nWhat We Offer\nThe base salary range for this role is $150K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package\n\n100% coverage of medical, dental, and vision insurance for employee and dependents\n\nFlexible time off\n\nRetirement and financial planning benefits, including access to pre-tax HSA, FSA, and commuter accounts, 401(k), and financial coaching resources\n\nComprehensive wellness benefits, including physical fitness, mental well-being, and fertility and family-building benefits through Carrot\n\nComplimentary in-office lunches and snacks provided\n\nAccess to state-of-the-art AI models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that values curiosity, pragmatism, and excellence\n\nDistyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office.\n\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
   },
   {
    "external_id": "553bd8ed-25f2-4bcf-817a-f17ddc816896",
@@ -632,177 +499,44 @@
    "seniority": "FullTime",
    "url": "https://jobs.ashbyhq.com/Distyl/553bd8ed-25f2-4bcf-817a-f17ddc816896",
    "collected": "2026-07-06",
-   "description": "About Distyl AI Distyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations. We research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys. Distyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s. The results reflect this approach: a 100% production deployment success rate for our customers and one of the few enterprise AI companies to run a profitable business. What We Are Looking For AI Engineers are hands-on technical leaders who own the architecture, execution, and delivery of critical production AI systems for large enterprise customers. They make technical decisions, lead project delivery, coach engineers, and partner closely with customer stakeholders and Distyl’s AI strategy team to ensure systems deliver real business value. This role is for engineers who want ownership over production outcomes: shaping system architecture, leading technical execution, working directly with customers, and improving AI systems under real-world constraints. Key Responsibilities Lead and mentor a team of AI Engineers—owning technical direction, code quality, execution standards, and individual growth Design and implement AI systems that combine models, agents, retrieval, evaluation, and execution into coherent, production-ready systems aligned with real business outcomes Work directly with customer stakeholders, often in high-visibility settings, and communicate clearly about system behavior, tradeoffs, limitations, and paths to improvement Operate and improve live AI systems by measuring behavior, identifying failure modes, debugging issues, and rapidly iterating on quality, reliability, and usefulness Integrate AI systems into customer data platforms, APIs, and existing applications. Make pragmatic system design decisions that balance speed, robustness, maintainability, and long-term operability Take accountability for outcomes in production and adapt systems as requirements evolve Who You Are 5+ years of engineering experience, including experience as a tech lead or engineering lead on customer-facing or production AI projects Ownership mentality for AI systems. You take responsibility for whether an AI system delivers its intended value in production. You are comfortable making independent technical decisions across system design, evaluation, integration, and iteration Technical leadership in teams. Management experience is not required, but you should have led engineers through technical decision-making, execution, mentorship, and delivery. Growth in this role includes taking on broader technical and leadership scope over time Strong solutions architecture fundamentals: You have experience with cloud systems, system integrations, API design, and data engineering. You can understand how an AI system fits into a broader enterprise ecosystem and operate as a peer to customer architecture and engineering teams AI-Native Working Style: You use AI tools daily to write and debug code, explore designs, analyze data, and automate repetitive work. You are curious about new model capabilities and techniques, and actively incorporate them into how you build and iterate on systems Willingness to travel: Travel is typically 10–30%, depending on the project, customer needs, and your role on the engagement What We Offer The base salary range for this role is $180K-$250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package 100% covered medical, dental, and vision for employees and dependents 401(k) with additional perks (e.g., commuter benefits, in‑office lunch) Access to state‑of‑the‑art models, generous usage of modern AI tools, and real‑world business problems Ownership of high‑impact projects across top enterprises A mission‑driven, fast‑moving culture that prizes curiosity, pragmatism, and excellence Distyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office. #LI-Hybrid We believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
-   "requirements": [
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "5+ years of engineering experience",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "experience as a tech lead or engineering lead on customer-facing or production AI projects",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "Lead and mentor a team of AI Engineers",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "owning technical direction, code quality, execution standards",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "led engineers through technical decision-making, execution, mentorship, and delivery",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "Ownership mentality for AI systems",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "Take accountability for outcomes in production",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Design and implement AI systems that combine models, agents, retrieval, evaluation, and execution",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "measuring behavior, identifying failure modes, debugging issues",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Integrate AI systems into customer data platforms, APIs, and existing applications",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "experience with cloud systems, system integrations, API design, and data engineering",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Strong solutions architecture fundamentals",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "tool",
-     "text": "use AI tools daily to write and debug code",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "explore designs, analyze data, and automate repetitive work",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "domain_knowledge",
-     "text": "operate as a peer to customer architecture and engineering teams",
-     "confidence": 0.9,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "domain_knowledge",
-     "text": "understand how an AI system fits into a broader enterprise ecosystem",
-     "confidence": 0.9,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "Willingness to travel",
-     "confidence": 0.8,
-     "why": null
-    },
-    {
-     "type": "context_inferred",
-     "category": "tool",
-     "text": "Experience with cloud provider platforms (AWS, GCP, or Azure) for deploying production systems",
-     "confidence": 0.7,
-     "why": "Posting mentions 'experience with cloud systems' and enterprise integration, implying hands-on familiarity with major cloud platforms typical for enterprise AI deployments"
-    },
-    {
-     "type": "context_inferred",
-     "category": "tool",
-     "text": "Proficiency with LLM orchestration frameworks (e.g., LangChain, LlamaIndex) and vector databases for retrieval-augmented generation",
-     "confidence": 0.65,
-     "why": "Description of combining 'models, agents, retrieval, evaluation, and execution' implies familiarity with common RAG/agent tooling used in industry"
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Experience with client-facing enterprise sales-engineering or solutions consulting motions",
-     "confidence": 0.6,
-     "why": "Frequent high-visibility direct customer stakeholder interaction plus company's consulting/applied-AI partnership model implies pre-sales/solutions engineering exposure"
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Familiarity with regulated-industry data handling practices (HIPAA, PCI, etc.)",
-     "confidence": 0.55,
-     "why": "Customers span healthcare, insurance, and telecom—industries with strict data compliance regimes—implying need for compliance-aware system design"
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Ability to travel and work effectively across distributed/remote customer teams while maintaining hybrid in-office presence",
-     "confidence": 0.5,
-     "why": "Hybrid 3-day office requirement combined with 10-30% travel implies need to balance on-site leadership with customer travel logistics"
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Experience mentoring or informally leading engineers without formal management authority",
-     "confidence": 0.75,
-     "why": "Explicit statement that 'management experience is not required' but leadership through mentorship is expected implies informal leadership skill inferred from small-team lead-title context"
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Comfort operating in a fast-paced startup environment with ambiguous or evolving requirements",
-     "confidence": 0.6,
-     "why": "Company is VC-backed, fast-moving applied AI startup; lead engineers at such stage companies typically must adapt to shifting scope and rapid iteration"
-    }
-   ]
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We Are Looking For\nAI Engineers are hands-on technical leaders who own the architecture, execution, and delivery of critical production AI systems for large enterprise customers. They make technical decisions, lead project delivery, coach engineers, and partner closely with customer stakeholders and Distyl’s AI strategy team to ensure systems deliver real business value.\n\nThis role is for engineers who want ownership over production outcomes: shaping system architecture, leading technical execution, working directly with customers, and improving AI systems under real-world constraints.\n\nKey Responsibilities\nLead and mentor a team of AI Engineers—owning technical direction, code quality, execution standards, and individual growth\n\nDesign and implement AI systems that combine models, agents, retrieval, evaluation, and execution into coherent, production-ready systems aligned with real business outcomes\n\nWork directly with customer stakeholders, often in high-visibility settings, and communicate clearly about system behavior, tradeoffs, limitations, and paths to improvement\n\nOperate and improve live AI systems by measuring behavior, identifying failure modes, debugging issues, and rapidly iterating on quality, reliability, and usefulness\n\nIntegrate AI systems into customer data platforms, APIs, and existing applications. Make pragmatic system design decisions that balance speed, robustness, maintainability, and long-term operability\n\nTake accountability for outcomes in production and adapt systems as requirements evolve\n\nWho You Are\n8+ years of engineering experience , including experience as a tech lead or engineering lead on customer-facing or production AI projects\n\nOwnership mentality for AI systems. You take responsibility for whether an AI system delivers its intended value in production. You are comfortable making independent technical decisions across system design, evaluation, integration, and iteration\n\nTechnical leadership in teams. Management experience is not required, but you should have led engineers through technical decision-making, execution, mentorship, and delivery. Growth in this role includes taking on broader technical and leadership scope over time\n\nStrong solutions architecture fundamentals: You have experience with cloud systems, system integrations, API design, and data engineering. You can understand how an AI system fits into a broader enterprise ecosystem and operate as a peer to customer architecture and engineering teams\n\nAI-Native Working Style: You use AI tools daily to write and debug code, explore designs, analyze data, and automate repetitive work. You are curious about new model capabilities and techniques, and actively incorporate them into how you build and iterate on systems\n\nWillingness to travel: Travel is typically 10–30%, depending on the project, customer needs, and your role on the engagement\n\nWhat We Offer\nThe base salary range for this role is $225-$350K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package\n\n100% coverage of medical, dental, and vision insurance for employee and dependents\n\nFlexible time off\n\nRetirement and financial planning benefits, including access to pre-tax HSA, FSA, and commuter accounts, 401(k), and financial coaching resources\n\nComprehensive wellness benefits, including physical fitness, mental well-being, and fertility and family-building benefits through Carrot\n\nComplimentary in-office lunches and snacks provided\n\nAccess to state-of-the-art AI models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that values curiosity, pragmatism, and excellence\n\nDistyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office.\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
+  },
+  {
+   "external_id": "6fa13a3b-dd2e-409a-881b-6c8beb85055a",
+   "title": "AI Engineer (French Speaking) ",
+   "location": "New York",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/6fa13a3b-dd2e-409a-881b-6c8beb85055a",
+   "collected": "2026-12-26",
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We Are Looking For\nAI Engineers build and operate production AI systems that deliver business value inside customer environments. This role is for engineers who thrive in ambiguous problem spaces, take ownership of outcomes, and want to work directly on AI systems that must perform reliably under enterprise constraints.\n\nAI Engineers are hands-on builders. They design, implement, deploy, and iterate on end-to-end AI systems in close partnership with customers, subject matter experts, and other Distyl engineers. They translate messy operational needs into concrete system behavior, build the software and AI workflows required to support that behavior, and continuously improve systems through evaluation, feedback, integration, and production iteration.\n\nThis is not a demo-building role. AI Engineers are expected to make AI systems work in practice: with users, data, constraints, and accountability for production outcomes.\n\nKey Responsibilities\nBuild and operate AI systems deployed in customer environments, taking ownership of system behavior, reliability, and usefulness in production\n\nDesign and implement compound AI workflows that combine models, prompts, agents, tools, retrieval, evaluation, feedback loops, and execution into coherent production systems aligned with user and SME needs\n\nDevelop clean, maintainable Python services and application logic that integrate AI capabilities into customer workflows, data platforms, APIs, and existing applications\n\nOperate on live systems by measuring behavior, identifying failure modes, debugging issues, and iterating rapidly to improve quality, reliability, and user value\n\nBuild evaluation frameworks, test cases, feedback mechanisms, and observability patterns that help teams understand and improve AI system performance over time\n\nWork directly with customer stakeholders and subject matter experts to understand workflows, clarify requirements, reason about tradeoffs, and adapt systems as needs evolve\n\nUse AI-native engineering tools to accelerate implementation, debugging, experimentation, data analysis, and system improvement\n\nCollaborate with other AI Engineers, AI Strategists, and other Distillers to make pragmatic system design decisions that balance speed, robustness, maintainability, and customer impact\n\nTake accountability for the production outcomes of the components, workflows, and systems you build\n\nWhat We Require\n5+ years of software engineering experience\n\nFluent in French (Written and Spoken) with the ability to lead technical discussions and collaborate directly with French-speaking clients\n\nOwnership mentality for AI systems. You take responsibility for whether the systems you build deliver their intended value in production. You are comfortable making technical decisions, learning from system behavior, and owning the results of your work\n\nExperience building AI systems. You have built applications powered by LLMs or other AI models and are comfortable composing multiple components — prompts, agents, tools, retrieval, evaluators, workflows, and integrations — into end-to-end systems. You reason about system behavior holistically rather than treating models as black boxes\n\nStrong engineering fundamentals. You write clean, maintainable Python and are comfortable building production software systems. You understand core engineering concepts like versioning, debugging, testing, performance, code review, and production readiness\n\nAI-native working style. You use AI tools daily to write and debug code, explore designs, analyze data, and automate repetitive work. You are curious about new model capabilities and techniques, and actively incorporate them into how you build and iterate on systems\n\nComfort in customer environments. You are able to work directly with customer teams, ask good questions, and adapt quickly to new domains. You communicate clearly about system behavior, limitations, and tradeoffs, and can operate effectively in high-trust, high-visibility situations\n\nPragmatic delivery mindset. You can navigate ambiguity, make progress with incomplete information, and balance speed with robustness when building systems that need to work for production users\n\nWillingness to travel. Travel is typically 10–30%, depending on the project, customer needs, and your role on the engagement\n\nWhat We Offer\nThe base salary range for this role is $180K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package\n\n100% coverage of medical, dental, and vision insurance for employee and dependents\n\nFlexible time off\n\nRetirement and financial planning benefits, including access to pre-tax HSA, FSA, and commuter accounts, 401(k), and financial coaching resources\n\nComprehensive wellness benefits, including physical fitness, mental well-being, and fertility and family-building benefits through Carrot\n\nComplimentary in-office lunches and snacks provided\n\nAccess to state-of-the-art AI models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that values curiosity, pragmatism, and excellence\n\nDistyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in our New York office.\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
+  },
+  {
+   "external_id": "99c4f016-1172-4a69-9478-3833502bd701",
+   "title": "Applied AI Researcher, System Discovery",
+   "location": "San Francisco",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/99c4f016-1172-4a69-9478-3833502bd701",
+   "collected": "2026-12-26",
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We Are Looking For\nAt Distyl we’re pushing the envelope of AI utilization in enterprise. This requires creative researchers who don’t just want to drive incremental improvements on benchmarks or optimize an existing process but instead are looking to creatively redefine how software is used.\n\nOur researchers come from many academic backgrounds but have strong research track records, operate in an AI-native way, and would be bored staying on the rails of a traditional research org.\n\nKey Responsibilities\nAnalogous to hypothesis generation in the space of AI for scientific discovery, the System Discovery team focuses on identifying entirely new classes of AI systems. Researchers explore a wide range of architectures, modalities, and compositions to uncover how AI can most effectively reshape work\n\nDraw connections across disparate domains to uncover new system archetypes. Experiment with unconventional problem definitions and develop prototypes that reveal new categories of human–AI collaboration\n\nWho You Are\nExperience Building a Wide Breadth of Systems: You’ve built across many paradigms—retrieval pipelines, reasoning agents, evaluation harnesses, multimodal integrations, or workflow graph systems—and can abstract what makes each effective\n\nExperience Building with Models, Not Just Building Models : We develop intelligent systems using models rather than training or fine-tuning them. Ideal candidates have expertise in compound AI systems, agentic collaboration, and associated techniques (ensembling, ReAct, graph-of-thoughts, etc.)\n\nProven Track Record of Research Results: Whether you’ve published in top journals, posted amazing work on twitter, or somewhere else we want to see what you've done\n\nUses AI Every Day: Before you can revolutionize someone else’s workflow, you need to revolutionize yours. You should be using tools like ChatGPT, Cursor, and Perplexity to accelerate your workflow\n\nStrong Programming and Data Analysis Skills: While you might not consider yourself a software engineer you need to be able to build prototypes of your ideas and then perform the experiments to prove the effectiveness to a F500 Head of AI\n\nBiases Towards Showing vs Telling: Our customers want to see the power of AI today vs discuss the most elegant idea that will take 5 years to realize\n\nWhat We Offer\nThe base salary range for this role is $150K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package\n\n100% coverage of medical, dental, and vision insurance for employee and dependents\n\nFlexible time off\n\nRetirement and financial planning benefits, including access to pre-tax HSA, FSA, and commuter accounts, 401(k), and financial coaching resources\n\nComprehensive wellness benefits, including physical fitness, mental well-being, and fertility and family-building benefits through Carrot\n\nComplimentary in-office lunches and snacks provided\n\nAccess to state-of-the-art AI models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that values curiosity, pragmatism, and excellence\n\nDistyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office.\n\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
+  },
+  {
+   "external_id": "9af1e81f-34be-47ac-80b9-051d80c040ce",
+   "title": "Applied AI Researcher, AI Systems",
+   "location": "San Francisco",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/9af1e81f-34be-47ac-80b9-051d80c040ce",
+   "collected": "2026-12-26",
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We Are Looking For\nAt Distyl we’re pushing the envelope of AI utilization in enterprise. This requires creative researchers who don’t just want to drive incremental improvements on benchmarks or optimize an existing process but instead are looking to creatively redefine how software is used.\n\nOur researchers come from many academic backgrounds but have strong research track records, operate in an AI-native way, and would be bored staying on the rails of a traditional research org.\n\nKey Responsibilities\nThe AI Systems team focuses on designing compound, end-to-end architectures that orchestrate perception, reasoning, planning, and execution. Researchers integrate diverse components (LLMs, retrievers, evaluators, memory systems, and execution agents) into robust, scalable systems that perform reliably across dynamic enterprise workflows.\n\nResearchers in AI Systems investigate the governing principles behind complex system interactions. They study coordination, information flow, and emergent behavior across multiple agents and models. Their work identifies the underlying mechanics of robustness, composability, and alignment, in effect establishing the design language for how intelligent systems should be built.\n\nWho You Are\nExperience Building with Models, Not Just Building Models : We develop intelligent systems using models rather than training or fine-tuning them. Ideal candidates have expertise in compound AI systems, agentic collaboration, and associated techniques (ensembling, ReAct, graph-of-thoughts, etc.).\n\nProven Track Record of Research Results: Whether you’ve published in top journals, posted amazing work on twitter, or somewhere else we want to see what you've done.\n\nUses AI Every Day: Before you can revolutionize someone else’s workflow, you need to revolutionize yours. You should be using tools like ChatGPT, Cursor, and Perplexity to accelerate your workflow.\n\nStrong Programming and Data Analysis Skills: While you might not consider yourself a software engineer you need to be able to build prototypes of your ideas and then perform the experiments to prove the effectiveness to a F500 Head of AI.\n\nBiases Towards Showing vs Telling: Our customers want to see the power of AI today vs discuss the most elegant idea that will take 5 years to realize.\n\nWhat We Offer\nThe base salary range for this role is $150K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package\n\n100% coverage of medical, dental, and vision insurance for employee and dependents\n\nFlexible time off\n\nRetirement and financial planning benefits, including access to pre-tax HSA, FSA, and commuter accounts, 401(k), and financial coaching resources\n\nComprehensive wellness benefits, including physical fitness, mental well-being, and fertility and family-building benefits through Carrot\n\nComplimentary in-office lunches and snacks provided\n\nAccess to state-of-the-art AI models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that values curiosity, pragmatism, and excellence\n\nDistyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office.\n\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
   },
   {
    "external_id": "a5d2b03b-61e2-4a83-9e74-beea1e3e7e72",
@@ -813,226 +547,56 @@
    "seniority": "FullTime",
    "url": "https://jobs.ashbyhq.com/Distyl/a5d2b03b-61e2-4a83-9e74-beea1e3e7e72",
    "collected": "2026-07-06",
-   "description": "About Distyl AI Distyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations. We research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys. Distyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s. The results reflect this approach: a 100% production deployment success rate for our customers and one of the few enterprise AI companies to run a profitable business. What We Are Looking For AI Engineers, Enterprise Lead are senior technical leaders accountable for the technical success of Distyl’s most complex enterprise AI deployments. They may own one large customer engagement or provide technical oversight across multiple smaller accounts, maintaining technical coherence across workstreams, developing technical leaders, and ensuring production AI systems deliver durable business value in complex customer environments. This role is for leaders who can operate across altitudes: reasoning with customer executives about tradeoffs and delivery risk, setting architecture across multiple teams, developing AI Engineer Leads and senior engineers, and staying close enough to the work to make sound technical judgments about AI system behavior, code quality, evaluations, integrations, and production reliability. Key Responsibilities Lead the technical success of complex enterprise AI deployments, either across one large customer engagement or a portfolio of smaller accounts, often spanning multiple use cases, production systems, workstreams, and teams Set technical direction across engagements, ensuring architecture, system behavior, evaluation strategy, integrations, and operational practices remain coherent as deployments grow Develop AI Engineer Leads, senior ICs, and emerging technical leaders, raising the bar for technical judgment, code quality, customer communication, and production ownership Serve as the senior technical partner to customer executives, enterprise architects, and business partners, building trust through clear communication, sound judgment, and reliable delivery Maintain technical proximity to live systems by reviewing designs, interrogating system behavior, debugging critical issues, guiding evaluation strategy, and participating in incident reviews and production quality improvements Use AI-native engineering practices to increase your own leverage and model effective use of AI tools for design, implementation, debugging, analysis, experimentation, and operational improvement Partner with company leadership on staffing, organizational design, leadership development, and customer expansion as engagements grow from pilot to enterprise-scale deployment What We Require 8+ years of software engineering experience , including experience leading technical teams through ambiguous, high-stakes production delivery Multi-team technical leadership. You have led technical execution across multiple teams, workstreams, accounts, or senior engineers. You know how to create clarity, set standards, develop leaders, and keep teams aligned without becoming a bottleneck Talent development. You raise the capability of the engineers around you. You can coach Tech Leads, senior ICs, and emerging leaders, and you know how to build a talent-dense engineering team over time. Prior people management experience is strongly preferred, but not required if you have demonstrated organizational leadership across multi-team engineering efforts Enterprise technical ownership. You take responsibility for whether complex technical deployments deliver durable customer value. You can reason across architecture, delivery risk, team capability, customer constraints, system behavior, and production operations Technical proximity and judgment. You can still reason deeply about production software. You understand architecture, debugging, testing, observability, performance, maintainability, security, and code quality. While you mostly operate through your teams, you are willing and able to do selective, high-leverage technical work when it materially improves outcomes Customer and executive judgment. You can operate effectively in high-trust, high-visibility customer environments. You communicate clearly with executives, IT leaders, data teams, and operational SMEs about system behavior, delivery tradeoffs, risks, and limitations AI-native working style. You use AI tools daily to write and debug code, explore designs, analyze data, automate repetitive work, and improve your own leverage. You are curious about new model capabilities and actively incorporate them into how you lead and build Willingness to travel. Travel is typically 20–40%, depending on the project, customer needs, and your role on the engagement What We Offer The base salary range for this role is $180K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package 100% covered medical, dental, and vision for employees and dependents 401(k) with additional perks (e.g., commuter benefits, in‑office lunch) Access to state‑of‑the‑art models, generous usage of modern AI tools, and real‑world business problems Ownership of high‑impact projects across top enterprises A mission‑driven, fast‑moving culture that prizes curiosity, pragmatism, and excellence Distyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office. #LI-Hybrid We believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
-   "requirements": [
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "8+ years of software engineering experience",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "experience leading technical teams through ambiguous, high-stakes production delivery",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "led technical execution across multiple teams, workstreams, accounts, or senior engineers",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "set standards, develop leaders, and keep teams aligned",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "coach Tech Leads, senior ICs, and emerging leaders",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "build a talent-dense engineering team over time",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "prior people management experience is strongly preferred",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "demonstrated organizational leadership across multi-team engineering efforts",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "take responsibility for whether complex technical deployments deliver durable customer value",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "reason across architecture, delivery risk, team capability, customer constraints, system behavior, and production operations",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "understand architecture, debugging, testing, observability, performance, maintainability, security, and code quality",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "willing and able to do selective, high-leverage technical work",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "communicate clearly with executives, IT leaders, data teams, and operational SMEs",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "tool",
-     "text": "use AI tools daily to write and debug code, explore designs, analyze data, automate repetitive work",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "domain_knowledge",
-     "text": "curious about new model capabilities and actively incorporate them",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "Willingness to travel",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "Travel is typically 20–40%",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "domain_knowledge",
-     "text": "AI-native engineering practices",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "guiding evaluation strategy",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "participating in incident reviews and production quality improvements",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "reviewing designs, interrogating system behavior, debugging critical issues",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "Set technical direction across engagements",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "ensuring architecture, system behavior, evaluation strategy, integrations, and operational practices remain coherent",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "context_inferred",
-     "category": "tool",
-     "text": "Experience with cloud infrastructure platforms (e.g., AWS, GCP, or Azure) for deploying production AI systems",
-     "confidence": 0.6,
-     "why": "Enterprise AI deployments at scale across telecom, healthcare, insurance customers implies work on major cloud platforms even though not explicitly named."
-    },
-    {
-     "type": "context_inferred",
-     "category": "tool",
-     "text": "Familiarity with LLM orchestration frameworks and MLOps tooling (e.g., LangChain, vector databases, model monitoring tools)",
-     "confidence": 0.6,
-     "why": "The role centers on production AI system deployment and evaluation strategy, which in current industry practice relies on these tool categories."
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Understanding of enterprise data security, compliance, and privacy requirements (e.g., HIPAA, SOC2)",
-     "confidence": 0.65,
-     "why": "Customers include healthcare and insurance companies handling patient and sensitive data, implying compliance-awareness for production deployments."
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Experience with system design and integration into legacy enterprise IT environments",
-     "confidence": 0.55,
-     "why": "Working with F500 enterprise customers and IT/enterprise architects implies familiarity with legacy systems integration challenges."
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "On-call or incident response availability for production system issues",
-     "confidence": 0.55,
-     "why": "Responsibility for 'incident reviews' and 'debugging critical issues' in production systems implies readiness for on-call escalations given mission-critical customer operations."
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Experience presenting to and influencing C-level executives",
-     "confidence": 0.6,
-     "why": "Role explicitly serves as 'senior technical partner to customer executives,' implying prior experience in executive-level presentations, typical for senior/staff+ leadership hires."
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Prior startup or high-growth company experience",
-     "confidence": 0.4,
-     "why": "Small, fast-moving, VC-backed company context (Series-stage startup with named VC investors) implies comfort with ambiguity and fast iteration typical of startup veterans."
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Experience with formal evaluation frameworks/metrics for LLM or AI system quality",
-     "confidence": 0.5,
-     "why": "Explicit mention of 'evaluation strategy' as a responsibility implies deeper background in AI evaluation methodologies beyond what's stated."
-    }
-   ]
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We Are Looking For\nAI Engineers, Enterprise Lead are senior technical leaders accountable for the technical success of Distyl’s most complex enterprise AI deployments. They may own one large customer engagement or provide technical oversight across multiple smaller accounts, maintaining technical coherence across workstreams, developing technical leaders, and ensuring production AI systems deliver durable business value in complex customer environments.\n\nThis role is for leaders who can operate across altitudes: reasoning with customer executives about tradeoffs and delivery risk, setting architecture across multiple teams, developing AI Engineer Leads and senior engineers, and staying close enough to the work to make sound technical judgments about AI system behavior, code quality, evaluations, integrations, and production reliability.\n\nKey Responsibilities\nLead the technical success of complex enterprise AI deployments, either across one large customer engagement or a portfolio of smaller accounts, often spanning multiple use cases, production systems, workstreams, and teams\n\nSet technical direction across engagements, ensuring architecture, system behavior, evaluation strategy, integrations, and operational practices remain coherent as deployments grow\n\nDevelop AI Engineer Leads, senior ICs, and emerging technical leaders, raising the bar for technical judgment, code quality, customer communication, and production ownership\n\nServe as the senior technical partner to customer executives, enterprise architects, and business partners, building trust through clear communication, sound judgment, and reliable delivery\n\nMaintain technical proximity to live systems by reviewing designs, interrogating system behavior, debugging critical issues, guiding evaluation strategy, and participating in incident reviews and production quality improvements\n\nUse AI-native engineering practices to increase your own leverage and model effective use of AI tools for design, implementation, debugging, analysis, experimentation, and operational improvement\n\nPartner with company leadership on staffing, organizational design, leadership development, and customer expansion as engagements grow from pilot to enterprise-scale deployment\n\nWhat We Require\n8+ years of software engineering experience , including experience leading technical teams through ambiguous, high-stakes production delivery\n\nMulti-team technical leadership. You have led technical execution across multiple teams, workstreams, accounts, or senior engineers. You know how to create clarity, set standards, develop leaders, and keep teams aligned without becoming a bottleneck\n\nTalent development. You raise the capability of the engineers around you. You can coach Tech Leads, senior ICs, and emerging leaders, and you know how to build a talent-dense engineering team over time. Prior people management experience is strongly preferred, but not required if you have demonstrated organizational leadership across multi-team engineering efforts\n\nEnterprise technical ownership. You take responsibility for whether complex technical deployments deliver durable customer value. You can reason across architecture, delivery risk, team capability, customer constraints, system behavior, and production operations\n\nTechnical proximity and judgment. You can still reason deeply about production software. You understand architecture, debugging, testing, observability, performance, maintainability, security, and code quality. While you mostly operate through your teams, you are willing and able to do selective, high-leverage technical work when it materially improves outcomes\n\nCustomer and executive judgment. You can operate effectively in high-trust, high-visibility customer environments. You communicate clearly with executives, IT leaders, data teams, and operational SMEs about system behavior, delivery tradeoffs, risks, and limitations\n\nAI-native working style. You use AI tools daily to write and debug code, explore designs, analyze data, automate repetitive work, and improve your own leverage. You are curious about new model capabilities and actively incorporate them into how you lead and build\n\nWillingness to travel. Travel is typically 20–40%, depending on the project, customer needs, and your role on the engagement\n\nWhat We Offer\nThe base salary range for this role is $225-$350K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package\n\n100% coverage of medical, dental, and vision insurance for employee and dependents\n\nFlexible time off\n\nRetirement and financial planning benefits, including access to pre-tax HSA, FSA, and commuter accounts, 401(k), and financial coaching resources\n\nComprehensive wellness benefits, including physical fitness, mental well-being, and fertility and family-building benefits through Carrot\n\nComplimentary in-office lunches and snacks provided\n\nAccess to state-of-the-art AI models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that values curiosity, pragmatism, and excellence\n\nDistyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office.\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
+  },
+  {
+   "external_id": "cf166cd0-c30f-41c8-8e43-fa38e323014d",
+   "title": "Applied AI Researcher, Benchmarking",
+   "location": "San Francisco",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/cf166cd0-c30f-41c8-8e43-fa38e323014d",
+   "collected": "2026-12-26",
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We Are Looking For\nAt Distyl we’re pushing the envelope of AI utilization in enterprise. This requires creative researchers who don’t just want to drive incremental improvements on benchmarks or optimize an existing process but instead are looking to creatively redefine how software is used.\n\nOur researchers come from many academic backgrounds but have strong research track records, operate in an AI-native way, and would be bored staying on the rails of a traditional research org.\n\nKey Responsibilities\nThe Benchmarking team defines how progress is measured. Researchers design evaluation frameworks that capture reasoning depth, interaction quality, reliability, and operational impact. They construct benchmarks that reflect real-world complexity. Their systems become the standard by which new architectures, techniques, and releases are judged.\n\nResearchers in Benchmarking explore new paradigms for evaluating intelligent systems: adversarial robustness testing, longitudinal performance tracking, and human-in-the-loop assessment. They investigate how metrics shape model behavior and establish rigorous methodologies for quantifying emergent capability. Their insights drive both Distyl’s internal research priorities and industry-wide standards.\n\nWho You Are\nExperience Designing and Running Evaluations: You’ve built or maintained benchmarks, test suites, or experimental frameworks to measure model or system performance\n\nStatistical and Analytical Rigor: You design fair, reproducible experiments and can extract signal from noisy empirical results\n\nExperience Building with Models, Not Just Building Models : We develop intelligent systems using models rather than training or fine-tuning them. Ideal candidates have expertise in compound AI systems, agentic collaboration, and associated techniques (ensembling, ReAct, graph-of-thoughts, etc.)\n\nProven Track Record of Research Results: Whether you’ve published in top journals, posted amazing work on twitter, or somewhere else we want to see what you've done\n\nUses AI Every Day: Before you can revolutionize someone else’s workflow, you need to revolutionize yours. You should be using tools like ChatGPT, Cursor, and Perplexity to accelerate your workflow\n\nStrong Programming and Data Analysis Skills: While you might not consider yourself a software engineer you need to be able to build prototypes of your ideas and then perform the experiments to prove the effectiveness to a F500 Head of AI\n\nBiases Towards Showing vs Telling: Our customers want to see the power of AI today vs discuss the most elegant idea that will take 5 years to realize\n\nWhat We Offer\nThe base salary range for this role is $150K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package\n\n100% coverage of medical, dental, and vision insurance for employee and dependents\n\nFlexible time off\n\nRetirement and financial planning benefits, including access to pre-tax HSA, FSA, and commuter accounts, 401(k), and financial coaching resources\n\nComprehensive wellness benefits, including physical fitness, mental well-being, and fertility and family-building benefits through Carrot\n\nComplimentary in-office lunches and snacks provided\n\nAccess to state-of-the-art AI models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that values curiosity, pragmatism, and excellence\n\nDistyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office.\n\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
+  },
+  {
+   "external_id": "e68914e7-4b5c-433b-8204-e724938c8426",
+   "title": "AI Engineer, UK ",
+   "location": "London, UK",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/e68914e7-4b5c-433b-8204-e724938c8426",
+   "collected": "2026-12-26",
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We’re Looking For\nWe’re opening an office in London, UK and looking for AI Engineers to design and deploy production-grade AI systems powered by LLMs.\n\nAt Distyl, AI Engineers work directly with Fortune 500 companies to transform complex workflows using cutting-edge AI. You’ll build and ship real-world AI applications — from intelligent agents to full-stack AI products — and see them operate at scale in mission-critical environments.\n\nThis role is highly hands-on. You’ll collaborate closely with customers, define system architectures, and build reliable, high-impact AI systems from prototype to production. Engineers at Distyl also help shape technical direction across major customer engagements, guiding enterprise teams through AI adoption and deployment.\n\nKey Responsibilities\nBuild Production AI Systems: Design, develop, and deploy robust AI applications using LLMs, including prompt engineering, agent workflows, tool use, and full-stack AI products\n\nWork Directly with Customers: Partner closely with enterprise stakeholders to understand complex problems and translate them into impactful AI solutions\n\nLead System Architecture: Design scalable architectures for production AI systems, balancing performance, reliability, cost, and maintainability\n\nDevelop Our Internal Platform: Contribute to Distillery, our internal LLM application platform, by building reusable infrastructure, tools, and workflows used across customer deployments\n\nEvaluate AI Systems Rigorously: Develop evaluation frameworks that measure model performance across accuracy, latency, cost, reliability, and safety\n\nShip Production-Grade Systems: Ensure systems meet high standards for observability, reliability, security, and maintainability\n\nRaise the Engineering Bar: Improve development workflows, evaluation practices, and deployment strategies as our AI platform continues to evolve\n\nWho You Are\n8+ years of professional software engineering experience\n\nStrong proficiency in Python or TypeScript\n\nExperience building and deploying LLM-powered applications or AI agents in production\n\nExperience with modern LLM tooling such as LangChain, LlamaIndex, Guardrails, MCP, or agent frameworks\n\nExperience implementing RAG pipelines, tool use, or multi-step AI workflows\n\nStrong understanding of AI system evaluation, debugging, and observability\n\nExperience building reliable production systems with modern DevOps practices\n\nExperience deploying AI systems in enterprise environments is a plus\n\nExperience working across cloud platforms (AWS, GCP, or Azure) is a plus\n\nExperience with agent architectures and long-horizon task execution is a plus\n\nFamiliarity with responsible AI practices, including auditability and governance is a plus\n\nWhat We Offer\nCompetitive salary, meaningful equity, and a comprehensive benefits package\n\nWorkplace Pension Scheme with employer contributions\n\nPrivate Medical Insurance (PMI) offered\n\nFlexible Time Off + Holidays\n\nLunch provided on office days\n\nAccess to state-of-the-art models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that prizes curiosity, pragmatism, and excellence\n\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
+  },
+  {
+   "external_id": "f907031f-c88f-45e3-8ae4-17c88a3858ab",
+   "title": "Applied AI Researcher, System Self-Construction",
+   "location": "San Francisco",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/f907031f-c88f-45e3-8ae4-17c88a3858ab",
+   "collected": "2026-12-26",
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We Are Looking For\nAt Distyl we’re pushing the envelope of AI utilization in enterprise. This requires creative researchers who don’t just want to drive incremental improvements on benchmarks or optimize an existing process but instead are looking to creatively redefine how software is used.\n\nOur researchers come from many academic backgrounds but have strong research track records, operate in an AI-native way, and would be bored staying on the rails of a traditional research org.\n\nKey Responsibilities\nThe System Self-Construction team builds systems that can build other systems. Researchers design architectures capable of autonomously generating, assembling, and refining sub-systems. This involves developing meta-learning loops, automated pipeline generation, and self-architecting frameworks that reduce the human bottleneck in complex system creation.\n\nResearchers in Self-Construction study recursive design principles: how systems represent their own construction processes, evaluate them, and evolve. They draw from meta-learning, program synthesis, and evolutionary computation to explore what it means for a system to “understand” and redesign itself. Their work defines the frontier of self-referential, generative system architectures.\n\nWho We Are\nExperience Building Modular and Composable Systems: You’ve engineered architectures where components interact dynamically (e.g. graph-based planners, agent orchestration frameworks, workflow engines, or automated pipeline builders).\n\nExperience Building with Models, Not Just Building Models : We develop intelligent systems using models rather than training or fine-tuning them. Ideal candidates have expertise in compound AI systems, agentic collaboration, and associated techniques (ensembling, ReAct, graph-of-thoughts, etc.).\n\nProven Track Record of Research Results: Whether you’ve published in top journals, posted amazing work on twitter, or somewhere else we want to see what you've done.\n\nUses AI Every Day: Before you can revolutionize someone else’s workflow, you need to revolutionize yours. You should be using tools like ChatGPT, Cursor, and Perplexity to accelerate your workflow.\n\nStrong Programming and Data Analysis Skills: While you might not consider yourself a software engineer you need to be able to build prototypes of your ideas and then perform the experiments to prove the effectiveness to a F500 Head of AI.\n\nBiases Towards Showing vs Telling: Our customers want to see the power of AI today vs discuss the most elegant idea that will take 5 years to realize.\n\nWhat We Offer\nThe base salary range for this role is $150K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package\n\n100% coverage of medical, dental, and vision insurance for employee and dependents\n\nFlexible time off\n\nRetirement and financial planning benefits, including access to pre-tax HSA, FSA, and commuter accounts, 401(k), and financial coaching resources\n\nComprehensive wellness benefits, including physical fitness, mental well-being, and fertility and family-building benefits through Carrot\n\nComplimentary in-office lunches and snacks provided\n\nAccess to state-of-the-art AI models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that values curiosity, pragmatism, and excellence\n\nDistyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office.\n\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
+  },
+  {
+   "external_id": "f94707a5-3563-49f4-8414-ec3bb8918d03",
+   "title": "Applied AI Researcher, System Self-Improvement",
+   "location": "San Francisco",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Distyl/f94707a5-3563-49f4-8414-ec3bb8918d03",
+   "collected": "2026-12-26",
+   "description": "About Distyl AI\nDistyl is an applied AI technology company partnering with the world’s most ambitious institutions to rearchitect critical operations for the frontier of AI. Our customers include the largest companies in telecom, healthcare, insurance, manufacturing, consumer goods, and global social organizations.\n\nWe research and deploy technologies that power AI-native operations — both for our partners and for Distyl itself. Our work spans research into self-constructing systems, the development of the most reliable execution of AI systems, and products that transform mission-critical workflows. As a result, Distyl's technologies affect some of the world's largest operations — from hundreds of millions of consumer interactions to tens of millions of supply chain transactions and millions of patient journeys.\n\nDistyl is backed by leading investors including Lightspeed Venture Partners, Khosla Ventures, Coatue, DST Global, and the board-members of 20+ F500s.\n\nWhat We Are Looking For\nAt Distyl we’re pushing the envelope of AI utilization in enterprise. This requires creative researchers who don’t just want to drive incremental improvements on benchmarks or optimize an existing process but instead are looking to creatively redefine how software is used.\n\nOur researchers come from many academic backgrounds but have strong research track records, operate in an AI-native way, and would be bored staying on the rails of a traditional research org.\n\nKey Responsibilities\nThe System Self-Improvement team builds architectures that continuously evaluate and enhance their own performance. Researchers design feedback-driven systems capable of detecting weaknesses, generating corrective hypotheses, and implementing their own improvements through reflection, retraining, or workflow adaptation. The goal: build AI systems that compound in capability through use.\n\nResearchers in Self-Improvement study how systems can form self-models—understanding when, why, and how they succeed or fail. They explore reflective reasoning, reward modeling, and self-evaluation techniques to enable autonomous evolution. This work bridges reinforcement learning, interpretability, and meta-optimization to pioneer continuously learning enterprise systems.\n\nWho You Are\nExperience Building Feedback-Driven Systems: You’ve built or studied systems that monitor, score, and adapt—evaluators, retrievers, iterative refinement loops, or performance dashboards that close the feedback loop.\n\nExperience Building with Models, Not Just Building Models : We develop intelligent systems using models rather than training or fine-tuning them. Ideal candidates have expertise in compound AI systems, agentic collaboration, and associated techniques (ensembling, ReAct, graph-of-thoughts, etc.).\n\nProven Track Record of Research Results: Whether you’ve published in top journals, posted amazing work on twitter, or somewhere else we want to see what you've done.\n\nUses AI Every Day: Before you can revolutionize someone else’s workflow, you need to revolutionize yours. You should be using tools like ChatGPT, Cursor, and Perplexity to accelerate your workflow.\n\nStrong Programming and Data Analysis Skills: While you might not consider yourself a software engineer you need to be able to build prototypes of your ideas and then perform the experiments to prove the effectiveness to a F500 Head of AI.\n\nBiases Towards Showing vs Telling: Our customers want to see the power of AI today vs discuss the most elegant idea that will take 5 years to realize.\n\nWhat We Offer\nThe base salary range for this role is $150K – $250K, depending on experience, location, and level. In addition to base compensation, this role is eligible for meaningful equity, along with a comprehensive benefits package\n\n100% coverage of medical, dental, and vision insurance for employee and dependents\n\nFlexible time off\n\nRetirement and financial planning benefits, including access to pre-tax HSA, FSA, and commuter accounts, 401(k), and financial coaching resources\n\nComprehensive wellness benefits, including physical fitness, mental well-being, and fertility and family-building benefits through Carrot\n\nComplimentary in-office lunches and snacks provided\n\nAccess to state-of-the-art AI models, generous usage of modern AI tools, and real-world business problems\n\nOwnership of high-impact projects across top enterprises\n\nA mission-driven, fast-moving culture that values curiosity, pragmatism, and excellence\n\nDistyl has offices in San Francisco and New York. This role follows a hybrid collaboration model with 3+ days per week (Tuesday–Thursday) in‑office.\n\n#LI-Hybrid\n\nWe believe diverse perspectives make our work stronger and more impactful. We are an equal opportunity employer and evaluate all applicants without regard to race, color, religion, sex, sexual orientation, gender identity or expression, national origin, age, disability, veteran status, or any other legally protected characteristic. We encourage candidates from all backgrounds to apply.",
+   "requirements": []
   }
  ]
 }

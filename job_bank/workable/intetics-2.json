@@ -1,0 +1,67 @@
+{
+ "company": "intetics-2",
+ "ats_type": "workable",
+ "board_token": "intetics-2",
+ "jobs": [
+  {
+   "external_id": "1397B735EF",
+   "title": "1123 - Senior Python Backend Engineer (AI/LLM)",
+   "location": "Egypt",
+   "remote": true,
+   "department": "Python",
+   "seniority": "Mid-Senior level",
+   "url": "https://apply.workable.com/j/1397B735EF",
+   "collected": "2026-12-26",
+   "description": "Intetics Inc. is a leading American technology company providing custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is looking for a Python Backend Engineer (AI/LLM) to enrich its team with a skilled professional.\n\nResponsibilities:\nDesign, develop, and maintain scalable backend applications using Python and FastAPI;\nBuild and maintain backend services for AI-powered applications based on Large Language Models (LLMs);\nIntegrate LLM APIs and AI services into existing backend systems;\nDevelop and optimize API endpoints and complex backend workflows;\nWork with AWS cloud services to deploy and manage backend and AI-related workloads;\nImplement AI-related workflows, including prompt management, data processing, and LLM integrations;\nCollaborate closely with the CTO, founding engineer, Front-end engineers, and product manager to deliver product functionality.\n\nRequirements\n4+ years of professional experience with Python ;\nStrong experience with backend frameworks such as FastAPI, Django, or Flask (FastAPI is used in production);\nPractical experience building and integrating applications powered by Large Language Models (LLMs);\nUnderstanding of LLM APIs, prompt engineering, and AI application development;\nExperience with REST APIs, ORM, and data modeling tools such as SQLAlchemy, Alembic, and Pydantic;\nExperience working with relational databases;\nExperience with AWS services, particularly AWS Lambda and Step Functions;\nUnderstanding of software testing practices, including TDD, and experience with frameworks such as pytest;\nSelf-motivated and accountable, with a strong focus on delivering high-quality software;\nAbility to thrive in a fast-paced environment;\nFluent in English.\n\nWould be a plus\nExperience with Retrieval-Augmented Generation (RAG);\nExperience with vector databases and embedding models;\nFamiliarity with AI agents and multi-step LLM workflows;\nExperience with AWS CDK, Terraform, or other Infrastructure as Code (IaC) tools;\nExperience optimizing LLM application performance, latency, and costs.",
+   "requirements": []
+  },
+  {
+   "external_id": "259208B519",
+   "title": "Senior AI-Augmented Software Engineer (PHP/Python)",
+   "location": "Estonia",
+   "remote": true,
+   "department": "PHP",
+   "seniority": null,
+   "url": "https://apply.workable.com/j/259208B519",
+   "collected": "2026-12-26",
+   "description": "Intetics Inc. , a global technology company providing custom software application development, distributed professional teams, software product quality assessment, and “all-things-digital” solutions, is seeking a highly skilled and experienced Senior AI-Augmented Software Engineer to join our dynamic team.\nThe client is a leading company specializing in advanced cybersecurity solutions. They provide comprehensive security measures designed to protect sensitive data and systems from cyber threats. Their offerings include vulnerability management, threat intelligence, incident response, and compliance management. With cutting-edge technology and a team of experts, they ensure robust protection for organizations across various industries, helping clients stay ahead of evolving cyber threats and maintain a secure digital environment.\n\nThis role is for engineers who use AI agents as an integral part of their daily development workflow, not just as coding assistants. We are looking for someone experienced with AI-powered tooling, agentic workflows, and coding harnesses who can significantly accelerate delivery while maintaining high engineering standards.\nThis is not a \"vibe coding\" role. The successful candidate must be able to critically evaluate AI-generated solutions, make sound technical decisions, and take full ownership of the result.\nRequirements\n7+ years of software engineering experience\nStrong PHP and/or Python expertise\nExtensive practical use of AI agents in software development\nAbility to review, validate, and improve AI-generated code\nStrong software design, debugging, and problem-solving skills\nOwnership mindset and accountability for delivered solutions\n\nNice to Have\nExperience with both PHP and Python\nTechnical leadership or mentoring experience\nArchitecture and solution design experience\nBackground in cybersecurity, vulnerability management, or risk management",
+   "requirements": []
+  },
+  {
+   "external_id": "83E71BC8C7",
+   "title": "AI Engineer (3 Month Project)",
+   "location": "Egypt",
+   "remote": true,
+   "department": "AI",
+   "seniority": "Temporary",
+   "url": "https://apply.workable.com/j/83E71BC8C7",
+   "collected": "2026-12-26",
+   "description": "Project Responsibilities\n\n• Phase 1 build of the AI orchestrator — intent & slot extraction, policy engine, planner, composer LLM, output guardrails, PII redaction.\n• Basic RAG for motor policy Q&A.\n• Authenticated claim-status lookup.\n• Prompt engineering. Active June–July 2026 (~2 months; duration rounded up to nearest 3-month option).\n\nRequirements\nAn AI engineer who has shipped LLM-based assistants with RAG and tool-calling into production, strong on prompt engineering and grounding/guardrails\n\nMust-haves\n\n• LLM / GenAI application development\n• Retrieval-augmented generation (RAG)\n• Prompt engineering\n• API / tool integration\n• Python (assumed — confirm)\n\nNice-to-have\n\n• OCI Generative AI\n• Arabic NLP\n• Insurance / regulated domain\n• Guardrails & PII handling\nBenefits",
+   "requirements": []
+  },
+  {
+   "external_id": "8E53CD034E",
+   "title": "1275 | NLP / Generative AI Engineer (English and French)",
+   "location": "Senegal",
+   "remote": true,
+   "department": null,
+   "seniority": null,
+   "url": "https://apply.workable.com/j/8E53CD034E",
+   "collected": "2026-12-26",
+   "description": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an NLP / Generative AI Engineer to join our team and provide exceptional customer support.\n\nProject Description\nThe specialist will develop language-based AI solutions that provide useful, reliable and well-evaluated responses.\n\nResponsibilities\n• Build applications using language models and retrieval-augmented generation (RAG).\n• Implement vector search and conversational systems.\n• Design evaluation approaches for LLM response quality and reliability.\n• Integrate language-model components and monitor their behaviour.\n• Document technical decisions and evaluation results.\nRequirements\nWhat you bring\n• Confirmed: 3+ years of relevant experience; Senior: 7+ years.\n• Practical experience with language models, RAG and vector search.\n• Experience developing conversational systems.\n• Ability to evaluate the quality and reliability of LLM-generated responses.\n• Working proficiency in both English and French is mandatory, with demonstrated experience communicating professionally in both languages. Language certificates are not required.\n• Ability and willingness to travel on request (mandatory), and availability to overlap at least partially with 09:00–17:00 Paris time.\nBenefits\nEngagement and working arrangements\n• Potential assignments under a four-year framework agreement with an international organisation. Individual assignments are commissioned separately; start date and workload are not guaranteed.\n• Predominantly remote; candidates may be based in any country. Travel to Paris and other client locations on request is mandatory. The client’s planning model estimates approximately 88% remote and 12% on-site; actual travel frequency and duration are not yet known.\n• Typical client working hours: Monday to Friday, 09:00–17:00 Paris time. Partial overlap is required.\n• Start dates are agreed individually. Typical preliminary studies last 2–4 weeks, model development 6–12 weeks, and complex systems 3–6 months.\n\nHow to apply\n\nSubmit your CV in English with relevant project examples, your current country, language levels, availability and expected rates in USD per 8-hour working day for remote and Paris-based work.",
+   "requirements": []
+  },
+  {
+   "external_id": "E047F6CAF7",
+   "title": "ML Engineer / AI Architect (English and French)",
+   "location": "Mauritius",
+   "remote": true,
+   "department": null,
+   "seniority": null,
+   "url": "https://apply.workable.com/j/E047F6CAF7",
+   "collected": "2026-12-26",
+   "description": "Intetics Inc., a leading American technology company specializing in custom software application development, distributed professional teams creation, software product quality assessment, and “all-things-digital” solutions, is on the lookout for an ML Engineer / AI Architect to join our team and provide exceptional customer support.\n\nProject Description\nThe specialist will design and deliver reliable AI systems, from model development to production integration.\n\nResponsibilities\n• Design AI/ML architectures and select appropriate technical approaches.\n• Develop, train and evaluate machine-learning models.\n• Deploy models in production and integrate them via APIs.\n• Conduct technical reviews and document architecture and implementation decisions.\nRequirements\nWhat you bring\n• Confirmed: 3+ years of relevant experience; Senior: 7+ years.\n• Hands-on AI system architecture, model development and training.\n• Production deployment and API integration experience.\n• Ability to conduct technical reviews and communicate technical decisions.\n• Working proficiency in both English and French is mandatory, with demonstrated experience communicating professionally in both languages. Language certificates are not required.\n• Ability and willingness to travel on request (mandatory), and availability to overlap at least partially with 09:00–17:00 Paris time.\nBenefits\nEngagement and working arrangements\n• Potential assignments under a four-year framework agreement with an international organisation. Individual assignments are commissioned separately; start date and workload are not guaranteed.\n• Predominantly remote; candidates may be based in any country. Travel to Paris and other client locations on request is mandatory. The client’s planning model estimates approximately 88% remote and 12% on-site; actual travel frequency and duration are not yet known.\n• Typical client working hours: Monday to Friday, 09:00–17:00 Paris time. Partial overlap is required.\n• Start dates are agreed individually. Typical preliminary studies last 2–4 weeks, model development 6–12 weeks, and complex systems 3–6 months.\n\nHow to apply\n\nSubmit your CV in English with relevant project examples, your current country, language levels, availability and expected rates in USD per 8-hour working day for remote and Paris-based work.",
+   "requirements": []
+  }
+ ]
+}

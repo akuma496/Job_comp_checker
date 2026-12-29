@@ -1,0 +1,19 @@
+{
+ "company": "maharahjobs",
+ "ats_type": "workable",
+ "board_token": "maharahjobs",
+ "jobs": [
+  {
+   "external_id": "D5DB16FA32",
+   "title": "AI Engineer | AI Lab",
+   "location": "Riyadh, Riyadh Province, Saudi Arabia",
+   "remote": false,
+   "department": null,
+   "seniority": null,
+   "url": "https://apply.workable.com/j/D5DB16FA32",
+   "collected": "2026-12-26",
+   "description": "Maharah Human Resources Company is looking for a talented AI Engineer to join our AI Lab and contribute to developing innovative AI-driven solutions that enhance HR services, operations, and digital products.\n\nDesign, develop, and deploy AI and Machine Learning solutions.\nBuild Generative AI applications using LLMs.\nDevelop solutions using RAG, NLP, AI Agents, and automation.\nIntegrate AI models with internal systems through APIs.\nBuild AI prototypes and turn them into production-ready solutions.\nCollaborate with technical and business teams to improve HR processes.\nEvaluate AI models based on accuracy, performance, and business impact.\n\nRequirements\n\nBachelor's degree in Computer Science, AI, Data Science, or related field.\n2+ years of relevant AI/ML experience.\nStrong Python programming skills.\nHands-on experience with Machine Learning and Generative AI.\nExperience with LLMs, RAG, Prompt Engineering, and Vector Databases.\nFamiliarity with PyTorch, TensorFlow, LangChain, or LlamaIndex.\nExperience with REST APIs / FastAPI.\nCloud AI experience (Azure, AWS, or Google Cloud) is an advantage.",
+   "requirements": []
+  }
+ ]
+}

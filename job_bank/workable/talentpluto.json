@@ -1,0 +1,79 @@
+{
+ "company": "talentpluto",
+ "ats_type": "workable",
+ "board_token": "talentpluto",
+ "jobs": [
+  {
+   "external_id": "194E30A4AA",
+   "title": "Founding Support Engineer",
+   "location": "United States",
+   "remote": true,
+   "department": null,
+   "seniority": "Full-time",
+   "url": "https://apply.workable.com/j/194E30A4AA",
+   "collected": "2026-12-26",
+   "description": "Location: Remote (United States)\nWork Model: Remote\nIndustry: AI security & infrastructure (Model Context Protocol)\nCompensation: $150K-$200K base\nAbout the Company\nOur partner is an early-stage, fast-scaling startup building security infrastructure for the Model Context Protocol, protecting enterprises from data leaks as they adopt AI agents. Founded less than a year ago, they already have a multi-million-dollar pipeline, a deeply technical product, and backing from top-tier investors. The bar is high, the pace is fast, and the problems are genuinely hard.\nThe Opportunity\nAs a founding Support / Forward-Deployed Engineer, you'll sit at the intersection of engineering and customers, deploying the product, solving hard technical problems in the field, and making enterprise customers successful. This is a solutions-engineering-heavy role for someone who is both technically excellent and genuinely comfortable in front of people. You'll join an established, professional environment rather than a first-engineer situation, with room to grow toward founder-level ownership.\nResponsibilities\nDeploy and integrate the product into complex enterprise environments\nWork directly with customers post-sale to ensure technical success\nSolve hard technical problems across AI agents, MCP integrations, and security tooling\nServe as the technical bridge between customers and the engineering team\nHelp shape the forward-deployed / solutions engineering function as an early hire\n\nRequirements\n5-6 years in a technical, customer-facing role (solutions engineering, forward-deployed engineering, or similar); exceptional candidates with a couple of years of experience considered\nStrong computer science or statistics foundation and academic pedigree\nStartup or consulting background with real time in front of customers\nDemonstrated software / technical skills and the ability to operate in a professional, fast-moving environment\nConsistent tenure without a pattern of short stints",
+   "requirements": []
+  },
+  {
+   "external_id": "8F285049D5",
+   "title": "Forward Deployed Engineer",
+   "location": "New York, New York, United States",
+   "remote": false,
+   "department": null,
+   "seniority": "Full-time",
+   "url": "https://apply.workable.com/j/8F285049D5",
+   "collected": "2026-12-26",
+   "description": "Location: New York, NY\nWork Model: In-office\nIndustry: AI security / infrastructure (MCP)\nCompensation: ~$180K base + bonus\nAbout the Company\nOur partner is an early-stage, well-funded startup building security infrastructure for the AI era, helping enterprises adopt MCP and AI tooling without leaking sensitive data. Backed by top-tier investors, the company has roughly $15M in enterprise pipeline and a product that solves a genuinely hard, technical problem. The team is small, high-caliber, and growing quickly.\nThe Opportunity\nAs a Forward Deployed Engineer, you will be the technical lead in the room with enterprise customers before and after the sale. You will own the technical issues that make or break proofs of concept, troubleshoot integrations, and pilot solutions hands-on with customers, building real software rather than running demos.\nYou will work with senior engineers at large enterprises, including buyers in banking, healthcare, and financial services, so technical depth and presence matter. This seat suits both future founders and deeply technical engineers who are equally strong with people.\nResponsibilities\nLead pre- and post-sales technical engagement with enterprise customers\nOwn and resolve the technical issues that determine proof-of-concept success\nTroubleshoot integrations and build hands-on solutions in customer environments\nEarn credibility with senior enterprise engineering and security teams\nFeed customer insight back into product and engineering\nPartner with sales and the founding team on complex enterprise deals\n\nRequirements\n5-6 years of experience, including software engineering and customer-facing work\nComputer science or statistics background from a strong program\nExperience in forward deployed, solutions, pre-sales, or field engineering, or in consulting after an engineering foundation\nDeep engineering understanding, with comfort around networking, authentication, and AI tooling such as MCP\nStrong presence with senior technical stakeholders at large enterprises\nStartup experience and a track record of commitment to past roles\nBased in the US; able to work from New York (San Francisco also considered)",
+   "requirements": []
+  },
+  {
+   "external_id": "A5694DD894",
+   "title": "Forward Deployed Engineer",
+   "location": "San Francisco, California, United States",
+   "remote": false,
+   "department": null,
+   "seniority": "Full-time",
+   "url": "https://apply.workable.com/j/A5694DD894",
+   "collected": "2026-12-26",
+   "description": "Location: San Francisco, CA\nWork Model: Hybrid\nIndustry: Enterprise AI and data infrastructure\nCompensation: $200K-$275K base\nAbout the Company\nOur partner is a venture-backed enterprise AI company that helps large organizations build the data foundations AI depends on. Enterprise AI applications only work on clean, connected data, and very few companies have it. Instead of a multi-year consulting engagement, they combine AI agents with an in-house team of engineers to deliver in months. In roughly a year and a half they have signed more than 15 enterprise customers and generated several million dollars in revenue. The team is about 35 people, led by experienced repeat entrepreneurs, with a thoughtful culture that values getting things right.\nThe Opportunity\nThis is the first forward deployed engineer based in the United States, and a founding member of the US field engineering team. You will work directly with client engineering teams to understand their systems, build data pipelines using the company's agentic tooling, review and explain the output, and keep projects moving. You will be paired with a client-facing counterpart and carry no sales responsibilities, but a meaningful share of your time is spent with customers.\nBecause the role sits between customers and the platform team, you will directly influence how the tooling evolves. Much of the engineering team is based overseas, so the working day starts early to allow for overlap. Weekend work is not expected outside of rare sprints, and the role is hybrid with limited travel.\nResponsibilities\nBuild enterprise data pipelines using the company's AI agent tooling\nWork directly with client engineers to understand requirements, review output and explain technical decisions\nClarify requirements, resolve data discrepancies and map data models across systems\nWork with the platform team to improve internal tooling based on field experience\nDeliver proof-of-concept projects that lead to larger engagements\nHelp establish practices for the US field engineering team\n\nRequirements\n4+ years of professional software engineering experience\nExceptional engineering ability, shown at a high-bar technology company, an early-stage startup or a company you founded\nEnjoys working directly with customers and explains technical work clearly\nResponsive, detail-oriented and reliable\nAbility to start the working day early to collaborate with an overseas engineering team\nDeep expertise in either AI (agents and LLM applications) or data engineering\nData lake architecture, data model mapping or AI agent tooling experience is a plus",
+   "requirements": []
+  },
+  {
+   "external_id": "BE654D1E68",
+   "title": "Founding Engineer",
+   "location": "San Francisco, California, United States",
+   "remote": false,
+   "department": null,
+   "seniority": "Full-time",
+   "url": "https://apply.workable.com/j/BE654D1E68",
+   "collected": "2026-12-26",
+   "description": "Location: San Francisco, CA\nWork Model: Onsite, six days a week\nIndustry: AI data infrastructure (reinforcement learning environments)\nCompensation: $150K-$250K base\nAbout the Company\nOur partner is a seed-stage AI data company backed by a top startup accelerator and other notable investors. They turn private enterprise data into high-quality coding reinforcement learning environments for frontier AI labs, and already work with most of the leading labs in the field. The company reached a seven-figure revenue run rate within its first few months in this market. The team is small, highly technical, and works in person from a bright office in downtown San Francisco.\nThe Opportunity\nThis is a founding engineering seat: the first engineer based in San Francisco and the fourth on the engineering team overall. You will work directly with the two co-founders and closely with an established engineering team abroad, with founder-level trust and ownership from day one.\nThe work is full stack and centered on the company's core product, building simulations and environments from real company data that help train the next generation of AI models. The performance bar is very high, the culture is high trust and goal oriented, and the role is built for someone who wants to grow with an early-stage company.\nResponsibilities\nDesign and build coding reinforcement learning environments from private enterprise data, end to end\nOwn full-stack engineering work across the product with a high degree of autonomy\nWork directly with the co-founders to set technical direction and priorities\nCollaborate daily with the wider engineering team to ship quickly and at high quality\nHold a very high bar for the quality and reliability of what is delivered to AI lab customers\nTake on new problems as the company scales its engineering presence in the U.S.\n\nRequirements\nRoughly 1-5 years of software engineering experience; exceptional recent graduates are welcome\nStrong technical fundamentals and full-stack engineering ability\nComfortable reading and working with code across multiple programming languages\nAble to write and reason about code independently, without relying on AI-generated code\nBachelor's degree in computer science or a related field from a rigorous program\nHigh agency and a clear desire to work at an early-stage startup\nEvidence of initiative, such as early-stage startup engineering experience, hackathon wins, significant open-source contributions, or having started a project or company\nAble to work onsite in San Francisco six days a week",
+   "requirements": []
+  },
+  {
+   "external_id": "C06D8C28AD",
+   "title": "Forward Deployed Engineer",
+   "location": "New York, New York, United States",
+   "remote": false,
+   "department": null,
+   "seniority": "Full-time",
+   "url": "https://apply.workable.com/j/C06D8C28AD",
+   "collected": "2026-12-26",
+   "description": "Location: New York, NY\nWork Model: Onsite, fully in-person (occasional client travel, roughly 1-2x per month)\nIndustry: AI transformation & implementation consulting\nCompensation: $160K-$180K base\nAbout the Company\nOur partner is a fast-growing AI transformation and implementation consultancy serving Fortune 500 clients across AI strategy and AI engineering. A preferred implementation partner of a leading AI research lab, they work directly with the C-suites of top companies on high-priority, confidential AI initiatives. Fully bootstrapped and cash-flow profitable since day one, the team is roughly 40 people today and doubling headcount every quarter, with plans to reach 150-200 by year end. The consulting business also funds a growing portfolio of ambitious longer-term bets.\nThe Opportunity\nAs a Forward Deployed Engineer, you'll be a post-sale, client-facing software engineer implementing AI solutions directly on each client's tech stack. You'll be paired with an AI strategist who owns relationship management and status updates, freeing you to focus on building, presenting, and shipping real solutions alongside the client.\nThis is a high-agency, high-upside role at an early and rapidly scaling company. You'll work across a range of tech stacks depending on the client, take on meaningful autonomy from day one, and grow into expanded scope over time, with clear paths toward senior engineering titles and engineering management as the team scales.\nResponsibilities\nBuild, implement, and present AI solutions on clients' existing tech stacks in a post-sale, client-facing capacity\nPartner closely with an AI strategist who manages the client relationship, while you own the technical build and delivery\nShip production software across the full stack in a collaborative team environment\nLead technical initiatives and operate with a high degree of autonomy\nOccasionally support pre-sale scoping when needed (not a standard expectation)\nTravel to client sites roughly 1-2 times per month as required\n\nRequirements\n3-8 years of software engineering experience\nStrong full-stack engineer comfortable shipping production software in a team\nDemonstrated experience designing, developing, and maintaining web applications and agentic applications\nTrack record of leading technical initiatives and operating independently\nClient-facing experience strongly preferred and used as a differentiator among comparable candidates\nBackgrounds as a former founder, CTO, or founding engineer of a startup are highly valued, as is experience running an engineering-led AI consulting effort\nComputer science or engineering education is a plus\nComfortable with an in-person, fast-paced environment and a willingness to put in effort beyond a standard week",
+   "requirements": []
+  },
+  {
+   "external_id": "F489E10223",
+   "title": "Forward Deployed Engineer",
+   "location": "San Francisco, California, United States",
+   "remote": false,
+   "department": null,
+   "seniority": "Full-time",
+   "url": "https://apply.workable.com/j/F489E10223",
+   "collected": "2026-12-26",
+   "description": "Location: San Francisco, CA\nWork Model: Onsite (fully in-person)\nIndustry: AI for enterprise insurance\nCompensation: $165K-$250K base\nAbout the Company\nOur partner is a fast-growing, Series A AI company backed by top-tier investors, automating end-to-end insurance claims processing for the largest carriers. Revenue has grown roughly 50% month over month, the team has scaled to around 70 people, and it is on track to more than double by year end. Engineering is Python-heavy and deeply agentic. The culture is fast, feedback-rich, low on bureaucracy, and fully in-person.\nThe Opportunity\nOur partner is hiring a Forward Deployed Engineer to sit at the intersection of engineering and the customer. You will build real product while working directly with enterprise clients, roughly 70% deep technical work and 30% client-facing communication. You will own problems end to end in an environment where you rarely have all the data, and where agency and ownership are prized above process.\nResponsibilities\nBuild and ship backend systems in a Python-heavy, agentic codebase\nWork directly with enterprise clients to deploy and tailor solutions\nTranslate ambiguous customer needs into working software\nOperate with high autonomy and ownership under fast deadlines\n\nRequirements\n1-7 years of software engineering experience\nStrong Python and backend fundamentals\nExcellent communication; comfortable meeting and working with clients\nFounding or early-stage startup experience preferred\nAbility to operate in an unstructured, fast-moving environment",
+   "requirements": []
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "company": "gamma",
+ "ats_type": "ashby",
+ "board_token": "gamma",
+ "jobs": [
+  {
+   "external_id": "6ed26f6b-bb17-41a5-8f63-f1901554cb6b",
+   "title": "AI Engineer ",
+   "location": "San Francisco",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/gamma/6ed26f6b-bb17-41a5-8f63-f1901554cb6b",
+   "collected": "2026-12-26",
+   "description": "About the role\nYou'll own the core AI systems that power Gamma: the models, prompts, and pipelines behind text, image, and layout generation. With over 1 million AI-generated presentations and 6 million AI images created every day, this work operates at massive scale. Your job is to elevate quality, evaluate new frontier models, and push into new capabilities and modalities.\nThis role is about productizing existing foundation models, not training new ones. You'll focus on prompting, evaluating, and fine-tuning for maximum performance across Gamma's product surface. You'll also launch new modalities like voice and video, build the evaluation infrastructure to measure what \"good\" looks like, and own uptime, latency, and cost across our AI stack. You'll work closely with engineering and product to ship improvements that millions of users feel immediately.\nYou'll thrive here if you're a tinkerer who loves pushing foundation models to their limits and you're equally comfortable writing prompts and writing production code. If you get excited about mixing prompt engineering with software engineering to unlock new AI capabilities, this is your role.\nOur team has a strong in-office culture and works in person 4–5 days per week in San Francisco. We love working together to stay creative and connected, with flexibility to work from home when focus matters most.\n\nWhat you'll do\nOwn Gamma's LLM and image prompts, measuring and continuously improving quality at scale across text, layout, and visual generation\n\nDevelop complex prompts for new features using AI JSX, balancing creativity with reliability\n\nBuild evaluation frameworks for prompts and models, combining quantitative metrics with qualitative feedback to create better test sets\n\nDrive the AI roadmap based on quality gaps, constantly evaluating new frontier models and methods\n\nCurate datasets for fine-tuning open-source models and launch new modalities like voice and video\n\nOwn analytics, tracking, uptime, latency, and cost across Gamma's AI infrastructure\n\nWhat you'll bring\nProven track record pushing foundation models to their limits, with hands-on experience building and evaluating prompts at scale\n\nProficiency in TypeScript and Python, with a software engineering foundation that lets you move fluidly between prompt engineering and production development\n\nStrong data instincts: experience writing evals, designing metrics, and translating qualitative feedback into measurable, actionable improvements\n\nSelf-sufficient in gathering and cleaning data to inform prompt improvements and model evaluations\n\nExperience with modern LLMs and image models such as Flux and Imagen (Nice to have)\n\nFamiliarity with AI tooling like AI JSX for prompting and Braintrust for evaluations (Nice to have)\n\nCompensation range:\nThe base salary for this full-time position, which spans multiple internal levels depending on qualifications, ranges between $180K - $300K plus benefits & equity.\n\nFinal offer amounts are determined by multiple factors, including but not limited to experience and expertise in the requirements listed above.\n\nIf you're interested in this role but you don't meet every requirement, we encourage you to apply anyway! We're always excited about meeting great people.",
+   "requirements": []
+  }
+ ]
+}

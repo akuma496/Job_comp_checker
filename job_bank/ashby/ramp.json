@@ -4,6 +4,30 @@
  "board_token": "ramp",
  "jobs": [
   {
+   "external_id": "09360e92-fc95-4ba6-9611-dfefd60b13ce",
+   "title": "Software Engineer, Forward Deployed, Enterprise Product",
+   "location": "New York, NY (HQ)",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/ramp/09360e92-fc95-4ba6-9611-dfefd60b13ce",
+   "collected": "2026-12-26",
+   "description": "About Ramp\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\nThe problems are high-stakes, data-dense, and unforgiving.\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\nThe median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\nIf you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.\n\nAbout the Role\nAs a Software Engineer, Enterprise Product, you’ll solve the hardest problems standing between Ramp and the world’s largest and most complex companies — shaping and shipping the product capabilities that unlock our growth upmarket. You'll be part of our Core FDE org, which is an agent-first, high-pace, customer-facing engineering team. On FDE, you will interact directly with customers and deliver solutions end to end — understanding pain points, shaping product decisions, and building agents that autonomously expand Ramp's capabilities.\nCheck out our Engineering Blog and FDE post for more context on our work!\n\nWhat You’ll Do\nDeliver software end to end that meet the needs of our largest customers — understanding user pain points, scoping product specs, and building agents that autonomously implement solutions.\n\nCollaborate closely with Sales, Solutions, Customer Success, and Account Management to close deals, activate customers, and expand the value Ramp provides over time.\n\nDrive the core product engineering roadmap through our embedding model — specializing within a core product area to develop deep domain expertise and make prioritization calls on when to build a custom solution vs. accelerate a broader initiative.\n\nWhat You Need\n3+ years of software engineering experience preferred\n\nExtensive experience building with and for agents\n\nTrack record of shipping high-quality products at scale\n\nComfort and excitement to be customer-facing\n\nDesire to work in a fast-paced environment, continuously grow, and master your craft\n\nBenefits available to all full-time Ramp employees (Global)\nFlexible PTO\n\nCentralized home-office equipment ordering\n\nHealth and wellness stipend\n\nBudget for intra-office travel\n\nWeekly coffee stipend\n\nUnited States\n100% medical, dental & vision insurance coverage for you, with partial coverage for dependents\n\nOne Medical annual membership\n\n401(k), including employer match on contributions made while employed by Ramp\n\nFertility HRA (up to $10,000 per year)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay\n\nPet insurance\n\nIn-office perks: lunch, snacks, drinks, and more\n\nRelocation expense coverage to NYC or SF (if needed)\n\nCanada\nGroup medical, dental, and vision coverage through Sun Life\n\nLife, AD&D, and disability coverage\n\nFertility drug coverage (up to $4,000 lifetime)\n\nGroup Retirement Plan with employer match (RRSP + DPSP)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay\n\nEmployee Assistance Program and virtual care through Lumino Health\n\nUnited Kingdom\nPrivate medical insurance through Freedom Elite\n\nVirtual GP and at-home care via eMed x Livi\n\nWorkplace pension through Penfold, with salary sacrifice option\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay\n\nReferral Instructions\nIf you are being referred for the role, please contact that person to apply on your behalf.\n\nOther notices\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\n\nBeware of recruiting scams: Ramp will only contact you through official @ Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.\n\nRamp Applicant Privacy Notice",
+   "requirements": []
+  },
+  {
+   "external_id": "3cfbf693-58e3-423f-87a8-a93dbd0839b0",
+   "title": "Software Engineer, Backend, AI Ventures",
+   "location": "New York, NY (HQ)",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/ramp/3cfbf693-58e3-423f-87a8-a93dbd0839b0",
+   "collected": "2026-12-26",
+   "description": "About Ramp\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\nThe problems are high-stakes, data-dense, and unforgiving.\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\nThe median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\nIf you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.\n\nAbout the Role\nWe're looking for builders and former founders who want to take big swings at Ramp. You'll tackle important, open-ended problems, turn ideas into working products, and own what happens after launch. This is a backend engineering role for someone who wants to shape what we build, not just how we build it.\n\nRamp's AI bets span products like Glass, an AI assistant for getting work done; Inspect, a platform for coding agents; and AI Spend Management, which helps businesses understand and manage their AI and token spend. These are examples of the problems that excite us: changing how people work, how software gets built, and how businesses put AI to use.\n\nYou'll have the opportunity to build from 0–1 and scale from 1–100, bringing new AI products to life and turning early traction into lasting customer value. You'll work closely with product, design, and other engineers, stay close to users, and help find the next opportunities to accelerate Ramp's growth. You don't need to have started a company, but you should bring the same initiative, resourcefulness, and accountability.\n\nWhat You’ll Do\nOwn products and backend systems from problem discovery and technical design through the first launch, adoption, and ongoing iteration\n\nTurn ambiguous ideas into focused experiments, ship quickly, and use customer feedback and evidence to decide what to scale, change, or stop\n\nBuild the APIs, data models, integrations, and workflows that bring new AI products to life\n\nTake promising products from 1–100 by improving reliability, performance, and the systems needed to support growing usage\n\nPartner with product, design, and go-to-market teams to connect technical decisions to customer value, adoption, and Ramp’s growth\n\nMake thoughtful bets, challenge assumptions, and balance speed with security, data correctness, and production quality\n\nWhat You’ll Need\nA track record of building and shipping products people use, with meaningful ownership of the outcome\n\nStrong backend engineering fundamentals and experience designing, building, and operating production services, APIs, and data models\n\nProduct judgment: you can identify the real user problem, question a proposed solution, and make clear tradeoffs with incomplete information\n\nThe initiative to create momentum without a complete specification, learn unfamiliar domains, and work beyond a narrow job description\n\nClear communication and a collaborative approach to solving hard problems across engineering, product, design, and business teams\n\nNice to Haves\nExperience as a founder, founding engineer, or early engineer taking a product from idea to launch\n\nExperience building AI-powered products, agent systems or developer tools\n\nExperience scaling an early product into a reliable business and learning from customer adoption, retention, or revenue\n\nBenefits available to all full-time Ramp employees (Global)\nFlexible PTO\n\nCentralized home-office equipment ordering\n\nHealth and wellness stipend\n\nBudget for intra-office travel\n\nWeekly coffee stipend\n\nUnited States\n100% medical, dental & vision insurance coverage for you, with partial coverage for dependents\n\nOne Medical annual membership\n\n401(k), including employer match on contributions made while employed by Ramp\n\nFertility HRA (up to $10,000 per year)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay\n\nPet insurance\n\nIn-office perks: lunch, snacks, drinks, and more\n\nRelocation expense coverage to NYC or SF (if needed)\n\nCanada\nGroup medical, dental, and vision coverage through Sun Life\n\nLife, AD&D, and disability coverage\n\nFertility drug coverage (up to $4,000 lifetime)\n\nGroup Retirement Plan with employer match (RRSP + DPSP)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay\n\nEmployee Assistance Program and virtual care through Lumino Health\n\nUnited Kingdom\nPrivate medical insurance through Freedom Elite\n\nVirtual GP and at-home care via eMed x Livi\n\nWorkplace pension through Penfold, with salary sacrifice option\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay\n\nReferral Instructions\nIf you are being referred for the role, please contact that person to apply on your behalf.\n\nOther notices\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\n\nBeware of recruiting scams: Ramp will only contact you through official @ Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.\n\nRamp Applicant Privacy Notice",
+   "requirements": []
+  },
+  {
    "external_id": "6a7e382f-240a-4952-b9e5-7fe2b3856bc9",
    "title": "Applied AI Engineer, Fullstack",
    "location": "New York, NY (HQ)",
@@ -12,149 +36,20 @@
    "seniority": "FullTime",
    "url": "https://jobs.ashbyhq.com/ramp/6a7e382f-240a-4952-b9e5-7fe2b3856bc9",
    "collected": "2026-07-06",
-   "description": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $200B in annualized spend flows in and out of 70,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome. The median Ramp customer saves 5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same. If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it. About the Role The Financial Intelligence team, part of Ramp's Applied AI org, powers the agentic analysis, FP&A, and book-close experiences that over 70,000 businesses rely on to run their finances. We turn messy financial data into a fast, trustworthy, governed data layer that AI agents can work with and build artifacts on top of. This is a frontend-leaning role for an engineer who obsesses over interaction design and data-dense UX, but is just as comfortable designing the API that feeds it. You'll own the surfaces customers actually touch: agentic financial analysis, month-end close, and exploratory data experiences that feel as polished as the best business intelligence tools. If you want your frontend work to sit at the center of real production LLM systems rather than being bolted on at the end, this is the role. What You’ll Do Design and ship customer-facing AI experiences end to end, from React UI through to the APIs and data contracts behind them Build BI-tool-quality interfaces for agentic analysis, FP&A, and book-close workflows: fast, dense, interactive, and trustworthy Own complex client-side state and rendering challenges across data-heavy, real-time, agent-driven surfaces Partner on API and backend design so the full stack serves the product, not the other way around Use the latest coding models and agentic workflows as a core part of how you ship every day What You Need Deep frontend expertise: TypeScript, React, and sophisticated state management in complex, data-intensive applications Fluency with the latest AI coding models and agentic development workflows. This is how the team works, and we expect you to be excellent at it Comfort working across the stack, including API design and backend systems, even with frontend as your center of gravity A track record of shipping polished, production-grade product experiences and owning them through ambiguity Bonus: experience with BI tools, data visualization, or financial/analytics products Benefits available to all full-time Ramp employees (Global) Flexible PTO Unlimited AI token usage Centralized home-office equipment ordering Health and wellness stipend Budget for intra-office travel Weekly coffee stipend United States 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents One Medical annual membership 401(k), including employer match on contributions made while employed by Ramp Fertility HRA (up to $10,000 per year) Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay Pet insurance In-office perks: lunch, snacks, drinks, and more Relocation support to NYC or SF (as needed) Canada Group medical, dental, and vision coverage through Sun Life Life, AD&D, and disability coverage Fertility drug coverage (up to $4,000 lifetime) Group Retirement Plan with employer match (RRSP + DPSP) Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay Employee Assistance Program and virtual care through Lumino Health United Kingdom Private medical insurance through Freedom Elite Virtual GP and at-home care via eMed x Livi Workplace pension through Penfold, with salary sacrifice option Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay Referral Instructions If you are being referred for the role, please contact that person to apply on your behalf. Other notices Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. Beware of recruiting scams: Ramp will only contact you through official @ Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process. Ramp Applicant Privacy Notice",
-   "requirements": [
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "TypeScript",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "tool",
-     "text": "React",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "sophisticated state management in complex, data-intensive applications",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Fluency with the latest AI coding models and agentic development workflows",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Comfort working across the stack, including API design and backend systems",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "API design",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Deep frontend expertise",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "track record of shipping polished, production-grade product experiences",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "owning them through ambiguity",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "domain_knowledge",
-     "text": "experience with BI tools, data visualization, or financial/analytics products",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "interaction design and data-dense UX",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "designing the API that feeds it",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "Own complex client-side state and rendering challenges",
-     "confidence": 1.0,
-     "why": null
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Experience building or integrating LLM-powered/agentic application features in production",
-     "confidence": 0.75,
-     "why": "Team is called 'Applied AI org' and role explicitly centers on 'production LLM systems' and agentic workflows, implying prior hands-on production LLM integration experience beyond just using AI coding tools"
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Familiarity with financial statements, accounting concepts, or FP&A/book-close processes",
-     "confidence": 0.7,
-     "why": "Product surfaces (FP&A, month-end close, book-close) require understanding of finance/accounting domain to design correct data contracts and UX"
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Ability to work independently with high autonomy and minimal oversight",
-     "confidence": 0.6,
-     "why": "Company culture statement emphasizing 'high agency' and 'own problems end to end' implies self-directed ownership expected of hires"
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Comfort operating in a fast-paced, high-growth startup environment with ambiguous requirements",
-     "confidence": 0.55,
-     "why": "Language about 'high urgency', 'slope over intercept', and 'owning through ambiguity' signals startup-speed expectations not explicitly labeled as a requirement"
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Willingness to work primarily on-site or relocate to NYC HQ",
-     "confidence": 0.5,
-     "why": "Location listed as 'New York, NY (HQ)' and benefits mention relocation support to NYC/SF, implying in-person presence expectation"
-    },
-    {
-     "type": "context_inferred",
-     "category": "core_skill",
-     "text": "Experience designing and building RESTful or GraphQL APIs consumed by rich frontend clients",
-     "confidence": 0.6,
-     "why": "Role requires 'designing the API that feeds it' and partnering on API/data contracts, implying concrete API design skill beyond stated 'comfort across the stack'"
-    },
-    {
-     "type": "context_inferred",
-     "category": "tool",
-     "text": "Experience with data visualization libraries (e.g., D3, charting libraries) for dense financial data displays",
-     "confidence": 0.5,
-     "why": "Emphasis on 'BI-tool-quality interfaces' and 'data-dense UX' implies familiarity with specialized visualization tooling beyond generic React skills"
-    }
-   ]
+   "description": "About Ramp\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\nThe problems are high-stakes, data-dense, and unforgiving.\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\nThe median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\nIf you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.\n\nAbout the Role\nThe Financial Intelligence team, part of Ramp's Applied AI org, powers the agentic analysis, FP&A, and book-close experiences that over 70,000 businesses rely on to run their finances. We turn messy financial data into a fast, trustworthy, governed data layer that AI agents can work with and build artifacts on top of.\nThis is a frontend-leaning role for an engineer who obsesses over interaction design and data-dense UX, but is just as comfortable designing the API that feeds it. You'll own the surfaces customers actually touch: agentic financial analysis, month-end close, and exploratory data experiences that feel as polished as the best business intelligence tools. If you want your frontend work to sit at the center of real production LLM systems rather than being bolted on at the end, this is the role.\n\nWhat You’ll Do\nDesign and ship customer-facing AI experiences end to end, from React UI through to the APIs and data contracts behind them\n\nBuild BI-tool-quality interfaces for agentic analysis, FP&A, and book-close workflows: fast, dense, interactive, and trustworthy\n\nOwn complex client-side state and rendering challenges across data-heavy, real-time, agent-driven surfaces\n\nPartner on API and backend design so the full stack serves the product, not the other way around\n\nUse the latest coding models and agentic workflows as a core part of how you ship every day\n\nWhat You Need\nDeep frontend expertise: TypeScript, React, and sophisticated state management in complex, data-intensive applications\n\nFluency with the latest AI coding models and agentic development workflows. This is how the team works, and we expect you to be excellent at it\n\nComfort working across the stack, including API design and backend systems, even with frontend as your center of gravity\n\nA track record of shipping polished, production-grade product experiences and owning them through ambiguity\n\nBonus: experience with BI tools, data visualization, or financial/analytics products\n\nBenefits available to all full-time Ramp employees (Global)\nFlexible PTO\n\nCentralized home-office equipment ordering\n\nHealth and wellness stipend\n\nBudget for intra-office travel\n\nWeekly coffee stipend\n\nUnited States\n100% medical, dental & vision insurance coverage for you, with partial coverage for dependents\n\nOne Medical annual membership\n\n401(k), including employer match on contributions made while employed by Ramp\n\nFertility HRA (up to $10,000 per year)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay\n\nPet insurance\n\nIn-office perks: lunch, snacks, drinks, and more\n\nRelocation expense coverage to NYC or SF (if needed)\n\nCanada\nGroup medical, dental, and vision coverage through Sun Life\n\nLife, AD&D, and disability coverage\n\nFertility drug coverage (up to $4,000 lifetime)\n\nGroup Retirement Plan with employer match (RRSP + DPSP)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay\n\nEmployee Assistance Program and virtual care through Lumino Health\n\nUnited Kingdom\nPrivate medical insurance through Freedom Elite\n\nVirtual GP and at-home care via eMed x Livi\n\nWorkplace pension through Penfold, with salary sacrifice option\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay\n\nReferral Instructions\nIf you are being referred for the role, please contact that person to apply on your behalf.\n\nOther notices\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\n\nBeware of recruiting scams: Ramp will only contact you through official @ Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.\n\nRamp Applicant Privacy Notice",
+   "requirements": []
+  },
+  {
+   "external_id": "8efd3a0a-fc66-46e2-9415-bffba10e2919",
+   "title": "AI Solutions Engineer",
+   "location": "New York, NY (HQ)",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/ramp/8efd3a0a-fc66-46e2-9415-bffba10e2919",
+   "collected": "2026-12-26",
+   "description": "About Ramp\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\nThe problems are high-stakes, data-dense, and unforgiving.\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\nThe median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\nIf you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.\n\nAbout the role\nRamp is building a new AI business, and you’ll be one of its first technical sellers. Your job is to turn technically complex AI products into closed revenue.\nYou’ll sell a growing portfolio spanning AI-powered applications and agents for finance teams, as well as infrastructure that helps companies deploy and manage AI with greater control, security, and cost efficiency. This is a product-focused, quota-carrying technical sales role. You’ll help customers evaluate and purchase Ramp’s AI products, translating complex capabilities into clear business value and guiding opportunities from discovery through close.\nThis is a high-velocity commercial role, not a traditional pre-sales position where success ends with a great demo. You’ll be accountable for turning technical evaluations into commercial wins from start to finish. You’ll lead discovery, shape deal strategy, build executive-level business cases, deliver tailored demonstrations, navigate technical and commercial objections, and create urgency around a clear path to purchase.\nYou’ll move comfortably between technical and executive conversations. In one meeting, you may discuss model routing, APIs, integrations, data governance, and security with Engineering and IT teams. In the next, you may help Finance and executive leaders understand the ROI, total cost of ownership, and operational impact of adopting Ramp’s AI products.\nYou’ll join at a formative moment for Ramp’s AI business. As one of the first dedicated sellers for these products, you’ll help identify the strongest use cases, refine how we position and sell the portfolio, influence the customer experience, and build the playbook the broader team will eventually scale. You’ll own the full customer lifecycle from discovery and evaluation through close, implementation, and adoption, helping customers translate their purchase into a successful deployment. This role combines Ramp’s resources and customer reach with the ownership, speed, and ambiguity of an early-stage team.\n\nWhat you’ll do\nCarry a revenue quota and own the progression of AI product opportunities from initial discovery through purchase, ensuring business value is clear, technical requirements are validated, and obstacles to a decision are resolved.\n\nLead discovery with business and technical buyers to understand their goals, workflows, challenges, decision criteria, existing systems, and AI strategy.\n\nTranslate Ramp’s AI applications and infrastructure into compelling solution narratives tied to measurable business outcomes.\n\nBuild ROI and total cost of ownership analyses that quantify the value of Ramp’s AI products and create executive-level justification for investment.\n\nHelp customers identify high-value use cases, set realistic expectations, and establish a credible path from evaluation to production.\n\nDeliver tailored demonstrations, technical workshops, and proofs of concept with clear success criteria that establish value and build confidence in a purchase decision.\n\nBuild relationships with champions and decision-makers across Engineering, IT, Security, Finance, Operations, Procurement, and executive leadership.\n\nNavigate questions related to APIs, integrations, model capabilities and limitations, data flows, architecture, privacy, security, governance, implementation, and tradeoffs among quality, cost, latency, and control.\n\nApply strong commercial judgment to qualify opportunities, create urgency, address objections, identify risk, and keep customers moving toward a decision.\n\nLead customers through implementation after purchase, including deployment planning, stakeholder alignment, workflow design, technical coordination, enablement, and adoption.\n\nPartner with Account Executives and collaborate with Product, Engineering, Security, Marketing, and post-sales teams to remove deployment blockers and deliver a strong customer experience from evaluation through production.\n\nBring structured customer and market feedback to internal teams to improve the products, positioning, sales execution, and customer experience.\n\nTurn early customer conversations into repeatable messaging, demonstrations, qualification criteria, value stories, and sales plays as we build this go-to-market motion from the ground up.\n\nWhat you’ll bring\n5+ years of experience in Solutions Engineering, Solutions Consulting, technical sales, Solutions Architecture, enterprise software sales, or a related customer-facing role.\n\nDirect quota-carrying or deal-closing ownership of the pre-sale cycle—not only experience delivering demonstrations or supporting post-sale implementation.\n\nA track record of independently influencing and winning complex B2B sales opportunities with clear revenue accountability.\n\nStrong discovery and value-selling skills, with the ability to connect technical capabilities to measurable business outcomes.\n\nDemonstrated ability to build executive-level business cases, including ROI and total cost of ownership analyses; this capability will be central to success in the role.\n\nCommercial instincts and comfort taking meaningful ownership of deal strategy, momentum, and results.\n\nTechnical fluency across modern AI systems, including applications and agents, model capabilities and limitations, APIs, integrations, data flows, security, governance, and tradeoffs among quality, cost, latency, and control.\n\nExcellent executive communication and presentation skills, including the ability to make complex concepts clear and relevant to different audiences.\n\nThe ability to explain probabilistic, rapidly evolving AI technology with credibility and precision without overpromising what the product can do.\n\nExperience building champions and navigating multi-threaded buying groups with competing priorities.\n\nHigh ownership, curiosity, sound judgment, and comfort operating in a fast-moving environment where you’ll build structure as you go rather than inherit it.\n\nEnergy for zero-to-one work and the opportunity to build a sales motion rather than simply inherit one.\n\nNice to have\nExperience selling AI infrastructure, AI applications or agents, developer tools, data platforms, security products, finance technology, or workflow automation software.\n\nExperience helping launch a new product or develop an early go-to-market motion.\n\nFamiliarity with AI gateways, model routing, usage controls, data governance, or enterprise AI deployment.\n\nExperience selling to developers, IT, Security, Finance, Operations, Procurement, or executive stakeholders.\n\nExperience creating reusable sales assets, demonstrations, value frameworks, or enablement programs.\n\nBenefits available to all full-time Ramp employees (Global)\nFlexible PTO\n\nCentralized home-office equipment ordering\n\nHealth and wellness stipend\n\nBudget for intra-office travel\n\nWeekly coffee stipend\n\nUnited States\n100% medical, dental & vision insurance coverage for you, with partial coverage for dependents\n\nOne Medical annual membership\n\n401(k), including employer match on contributions made while employed by Ramp\n\nFertility HRA (up to $10,000 per year)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay\n\nPet insurance\n\nIn-office perks: lunch, snacks, drinks, and more\n\nRelocation expense coverage to NYC or SF (if needed)\n\nCanada\nGroup medical, dental, and vision coverage through Sun Life\n\nLife, AD&D, and disability coverage\n\nFertility drug coverage (up to $4,000 lifetime)\n\nGroup Retirement Plan with employer match (RRSP + DPSP)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay\n\nEmployee Assistance Program and virtual care through Lumino Health\n\nUnited Kingdom\nPrivate medical insurance through Freedom Elite\n\nVirtual GP and at-home care via eMed x Livi\n\nWorkplace pension through Penfold, with salary sacrifice option\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay\n\nReferral Instructions\nIf you are being referred for the role, please contact that person to apply on your behalf.\n\nOther notices\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\n\nBeware of recruiting scams: Ramp will only contact you through official @ Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.\n\nRamp Applicant Privacy Notice",
+   "requirements": []
   },
   {
    "external_id": "b42cce4b-8fa9-4e8d-892d-3a29a7afb909",
@@ -310,6 +205,30 @@
    ]
   },
   {
+   "external_id": "b614563f-3ce6-4dca-b5ba-0e5a6c8bda27",
+   "title": "Software Engineer, Forward Deployed, AI Solutions",
+   "location": "New York, NY (HQ)",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/ramp/b614563f-3ce6-4dca-b5ba-0e5a6c8bda27",
+   "collected": "2026-12-26",
+   "description": "About Ramp\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\nThe problems are high-stakes, data-dense, and unforgiving.\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\nThe median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\nIf you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.\n\nAbout the Role\nCompanies are adopting AI across more teams, but most still struggle to produce real workflows, measurable outcomes, and efficient spend. Ramp’s AI Solutions team helps customers turn that spend into working systems: agents, automations, and integrations that run real finance operations, built on top of Ramp’s growing AI product stack, including Glass, Inspect, Router, and Token Spend Management.\nAs a software engineer on AI Solutions, you'll co-lead customer engagements with an AI Solutions Strategist while also helping turn repeated customer needs into platform capabilities across Ramp’s AI product stack. The Strategist owns business discovery, the ROI story, stakeholder alignment, and rollout planning. You own the technical side: discovery, solution design, prototyping, implementation, production readiness, and the product feedback loop back into our platform and AI primitives.\nThis is a deeply client-facing, hands-on building role based in New York, with occasional travel depending on engagements. You'll take projects from a customer's first workflow-discovery sessions through launch and into steady, measurable production use — then turn what you learned into reusable product patterns the next customer can adopt without starting from zero.\n\nWhat You'll Do\nShip production AI workflows for the companies we partner with — agents, automations, and integrations their teams use every day.\n\nTranslate customer work into platform work by identifying needs across deployments and helping improve Ramp’s AI primitives.\n\nMake the next deployment easier by turning customer specific work into reusable components, product feedback, reference architectures, and playbooks.\n\nRun technical discovery with customers: current workflows, systems, data quality, constraints, and what's blocking adoption.\n\nTurn customer goals into concrete requirements , including security, privacy, reliability, performance, scalability, and cost.\n\nPrototype fast with end users to de-risk the approach before you build it out.\n\nOwn the technical plan end to end: architecture and data flow, integrations across Ramp and customer systems, permissions and auditability, evals and acceptance tests, and monitoring and runbooks.\n\nMeasure what you ship — quality, adoption, and cost — and stay with it until it's reliable, supportable, and handed off.\n\nWhat You Need\nA track record of building from 0 to 1 in ambiguous environments: finding the real problem, shipping a first version quickly, learning from users, and hardening it over time.\n\nHands-on experience building LLM systems — agents, RAG, evals, and monitoring — and sound judgment on trade-offs like quality, latency, cost, and model choice.\n\nStrong coding ability in Python, TypeScript/JavaScript, Java, Go, or similar.\n\nComfort working across APIs, integrations, data pipelines, and cloud infrastructure (AWS, GCP, or Azure), and designing systems that are secure and scale.\n\nExperience working directly with customers or end users: you can scope an ambiguous problem with a room of stakeholders and write clear technical docs afterward.\n\nStrong written communication. You can produce technical plans, customer facing explanations, handoff docs, and clearly explain tradeoffs.\n\nWillingness to travel up to ~50%, flexible based on project and customer needs.\n\nNice to have\nBackground in forward deployed engineering, solutions architecture, technical consulting, or sales engineering.\n\nFamiliarity with finance operations workflows such as AP, procurement, expenses, close, reconciliation, and reporting.\n\nExperience turning repeated customer needs into reusable product primitives, internal tools, or implementation playbooks.\n\nExperience optimizing AI cost or performance, such as model routing, caching, or token spend analysis.\n\nBenefits available to all full-time Ramp employees (Global)\nFlexible PTO\n\nCentralized home-office equipment ordering\n\nHealth and wellness stipend\n\nBudget for intra-office travel\n\nWeekly coffee stipend\n\nUnited States\n100% medical, dental & vision insurance coverage for you, with partial coverage for dependents\n\nOne Medical annual membership\n\n401(k), including employer match on contributions made while employed by Ramp\n\nFertility HRA (up to $10,000 per year)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay\n\nPet insurance\n\nIn-office perks: lunch, snacks, drinks, and more\n\nRelocation expense coverage to NYC or SF (if needed)\n\nCanada\nGroup medical, dental, and vision coverage through Sun Life\n\nLife, AD&D, and disability coverage\n\nFertility drug coverage (up to $4,000 lifetime)\n\nGroup Retirement Plan with employer match (RRSP + DPSP)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay\n\nEmployee Assistance Program and virtual care through Lumino Health\n\nUnited Kingdom\nPrivate medical insurance through Freedom Elite\n\nVirtual GP and at-home care via eMed x Livi\n\nWorkplace pension through Penfold, with salary sacrifice option\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay\n\nReferral Instructions\nIf you are being referred for the role, please contact that person to apply on your behalf.\n\nOther notices\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\n\nBeware of recruiting scams: Ramp will only contact you through official @ Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.\n\nRamp Applicant Privacy Notice",
+   "requirements": []
+  },
+  {
+   "external_id": "b7514711-8a29-4bd2-a97a-967be14e336f",
+   "title": "Software Engineer, Backend, AI Spend Management",
+   "location": "New York, NY (HQ)",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/ramp/b7514711-8a29-4bd2-a97a-967be14e336f",
+   "collected": "2026-12-26",
+   "description": "About Ramp\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\nThe problems are high-stakes, data-dense, and unforgiving.\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\nThe median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\nIf you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.\n\nAbout the Role\nRamp’s AI Spend Management team helps finance and technical teams understand and manage what they spend across AI providers and subscriptions. We are building the third pillar of finance. The product brings provider usage and billing information together so customers can see where costs come from, attribute spend, and act on it with greater confidence.\n\nWe’re looking for a senior backend engineer to build the systems behind that experience. You’ll own substantial projects from design through production, turn data from different providers into dependable product experiences, and work with product, design, data, and engineering partners to make complex spend information useful to customers. You will be involved in key company initiatives such as inference accounting, and figuring out new and novel ways to help companies not just manage, but think about their AI Spend.\n\nWhat You’ll Do\nDesign and build backend services and APIs that support AI spend visibility, attribution, insights, and controls\n\nBuild and improve integrations that ingest usage and billing information from supported providers\n\nTaking the data from those integrations and converting it into helpful structures for external customers, and internal product consumers\n\nCreate reliable data models and processing workflows that make spend information accurate, traceable, and useful across the product\n\nOwn projects from technical design through launch, monitoring, and iteration\n\nImprove the reliability, performance, and observability of systems as customer usage and provider coverage grow\n\nPartner with product, design, data, and engineering teammates to turn customer needs into practical solutions\n\nRaise the engineering bar through thoughtful design reviews, code reviews, and mentorship\n\nWhat You’ll Need\nExperience designing, building, and operating production backend systems, including APIs, data models, and asynchronous workflows\n\nStrong judgment about system design, data correctness, reliability, and when to keep a solution simple\n\nA track record of independently owning complex projects and shipping high-quality software\n\nExperience working with external data sources or integrations where data quality and changing interfaces matter\n\nComfort working through ambiguous product problems with cross-functional partners\n\nClear communication and a collaborative approach to technical decisions and feedback\n\nNice to Haves\nExperience with usage metering, billing, spend management, or financial data products\n\nExperience integrating with AI providers or other third-party usage and billing APIs\n\nExperience building attribution, alerts, limits, or other systems that help customers understand and manage spend\n\nBenefits available to all full-time Ramp employees (Global)\nFlexible PTO\n\nCentralized home-office equipment ordering\n\nHealth and wellness stipend\n\nBudget for intra-office travel\n\nWeekly coffee stipend\n\nUnited States\n100% medical, dental & vision insurance coverage for you, with partial coverage for dependents\n\nOne Medical annual membership\n\n401(k), including employer match on contributions made while employed by Ramp\n\nFertility HRA (up to $10,000 per year)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay\n\nPet insurance\n\nIn-office perks: lunch, snacks, drinks, and more\n\nRelocation expense coverage to NYC or SF (if needed)\n\nCanada\nGroup medical, dental, and vision coverage through Sun Life\n\nLife, AD&D, and disability coverage\n\nFertility drug coverage (up to $4,000 lifetime)\n\nGroup Retirement Plan with employer match (RRSP + DPSP)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay\n\nEmployee Assistance Program and virtual care through Lumino Health\n\nUnited Kingdom\nPrivate medical insurance through Freedom Elite\n\nVirtual GP and at-home care via eMed x Livi\n\nWorkplace pension through Penfold, with salary sacrifice option\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay\n\nReferral Instructions\nIf you are being referred for the role, please contact that person to apply on your behalf.\n\nOther notices\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\n\nBeware of recruiting scams: Ramp will only contact you through official @ Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.\n\nRamp Applicant Privacy Notice",
+   "requirements": []
+  },
+  {
    "external_id": "d204e136-2749-42de-82b4-88a0dd352090",
    "title": "Applied AI Engineer",
    "location": "New York, NY (HQ)",
@@ -318,163 +237,8 @@
    "seniority": "FullTime",
    "url": "https://jobs.ashbyhq.com/ramp/d204e136-2749-42de-82b4-88a0dd352090",
    "collected": "2026-07-06",
-   "description": "About Ramp Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $200B in annualized spend flows in and out of 70,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome. The median Ramp customer saves 5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same. If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it. About the Role The Applied AI team at Ramp is at the forefront of leveraging AI to drive innovation across our platform. We are seeking strong full-stack engineers who are proficient in web frameworks, backend development, and infrastructure. You will work on exciting projects such as AI Agents, Retrieval-Augmented Generation, Structured Extraction (we made https://github.com/1rgs/jsonformer ), internal tooling for customer-facing teams, fine-tuning models, and build infrastructure for LLM inference. If you're passionate about working on real production use cases of large language models (LLMs) and want to contribute to groundbreaking AI applications, this role is for you. What You’ll Do Ship full-stack AI projects end to end Build and integrate components for AI infrastructure, supporting production-level inference and fine-tuning Develop and improve engineering processes, tools, and systems to scale AI solutions across Ramp Create tools and internal platforms to enhance the productivity and capabilities of Ramp's AI and engineering teams What You Need Proficiency in full-stack development, with a strong understanding of web frameworks, backend systems, and cloud infrastructure A track record of working on full-stack AI projects, particularly those involving production use cases of LLMs Experience building backend systems and infrastructure that can support AI-driven products Benefits available to all full-time Ramp employees (Global) Flexible PTO Unlimited AI token usage Centralized home-office equipment ordering Health and wellness stipend Budget for intra-office travel Weekly coffee stipend United States 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents One Medical annual membership 401(k), including employer match on contributions made while employed by Ramp Fertility HRA (up to $10,000 per year) Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay Pet insurance In-office perks: lunch, snacks, drinks, and more Relocation support to NYC or SF (as needed) Canada Group medical, dental, and vision coverage through Sun Life Life, AD&D, and disability coverage Fertility drug coverage (up to $4,000 lifetime) Group Retirement Plan with employer match (RRSP + DPSP) Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay Employee Assistance Program and virtual care through Lumino Health United Kingdom Private medical insurance through Freedom Elite Virtual GP and at-home care via eMed x Livi Workplace pension through Penfold, with salary sacrifice option Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay Referral Instructions If you are being referred for the role, please contact that person to apply on your behalf. Other notices Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. Beware of recruiting scams: Ramp will only contact you through official @ Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process. Ramp Applicant Privacy Notice",
-   "requirements": [
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "full-stack development",
-     "confidence": 0.99,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "tool",
-     "text": "web frameworks",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "backend development",
-     "confidence": 0.98,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "cloud infrastructure",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "domain_knowledge",
-     "text": "AI Agents",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "domain_knowledge",
-     "text": "Retrieval-Augmented Generation",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "domain_knowledge",
-     "text": "Structured Extraction",
-     "confidence": 0.9,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "fine-tuning models",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "infrastructure for LLM inference",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "domain_knowledge",
-     "text": "production use cases of large language models (LLMs)",
-     "confidence": 0.97,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "track record of working on full-stack AI projects",
-     "confidence": 0.9,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "experience building backend systems and infrastructure that can support AI-driven products",
-     "confidence": 0.95,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "core_skill",
-     "text": "support production-level inference and fine-tuning",
-     "confidence": 0.93,
-     "why": null
-    },
-    {
-     "type": "explicit",
-     "category": "seniority_leadership",
-     "text": "ship full-stack AI projects end to end",
-     "confidence": 0.9,
-     "why": null
-    },
-    {
-     "type": "context_inferred",
-     "category": "tool",
-     "text": "Experience with cloud infrastructure providers such as AWS or GCP for deploying ML/LLM workloads",
-     "confidence": 0.6,
-     "why": "Posting mentions 'cloud infrastructure' and 'production-level inference' which typically implies hands-on experience with a major cloud provider."
-    },
-    {
-     "type": "context_inferred",
-     "category": "core_skill",
-     "text": "Proficiency in Python for building AI/LLM systems",
-     "confidence": 0.75,
-     "why": "The team's example project (jsonformer) and LLM fine-tuning/inference work are almost universally implemented in Python, implying strong Python skills even though not explicitly stated."
-    },
-    {
-     "type": "context_inferred",
-     "category": "tool",
-     "text": "Familiarity with modern web frameworks like React/Next.js and Node.js for full-stack development",
-     "confidence": 0.55,
-     "why": "The role emphasizes 'full-stack' and 'web frameworks' without naming them; typical fintech/startup stacks at this stage commonly use React/Node."
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Experience with vector databases or embedding stores for Retrieval-Augmented Generation systems",
-     "confidence": 0.7,
-     "why": "RAG is explicitly listed as a project area, implying practical knowledge of vector search/embedding infrastructure not explicitly mentioned."
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Ability to work independently with high ownership and minimal oversight",
-     "confidence": 0.65,
-     "why": "Company culture language ('high agency', 'own problems end to end') implies expectation of autonomous, senior-level ownership despite generic 'FullTime' seniority label."
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Understanding of financial/fintech data handling and compliance sensitivities",
-     "confidence": 0.5,
-     "why": "Ramp is a fintech company processing billions in spend, implying awareness of data security/compliance norms even though not stated in the AI role description."
-    },
-    {
-     "type": "context_inferred",
-     "category": "tool",
-     "text": "Experience with containerization/orchestration tools (e.g., Docker, Kubernetes) for scaling AI infrastructure",
-     "confidence": 0.5,
-     "why": "Building infra for LLM inference at scale commonly requires containerized deployment tooling, implied by 'infrastructure for LLM inference' phrase."
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Willingness to work in-office in New York, NY",
-     "confidence": 0.4,
-     "why": "Location listed as HQ with in-office perks suggests an on-site or hybrid expectation rather than fully remote work."
-    }
-   ]
+   "description": "About Ramp\nRamp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.\nThe problems are high-stakes, data-dense, and unforgiving.\nWe hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.\nThe median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.\nIf you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.\n\nAbout the Role\nThe Applied AI team at Ramp is at the forefront of leveraging AI to drive innovation across our platform. We are seeking strong full-stack engineers who are proficient in web frameworks, backend development, and infrastructure. You will work on exciting projects such as AI Agents, Retrieval-Augmented Generation, Structured Extraction (we made https://github.com/1rgs/jsonformer ), internal tooling for customer-facing teams, fine-tuning models, and build infrastructure for LLM inference. If you're passionate about working on real production use cases of large language models (LLMs) and want to contribute to groundbreaking AI applications, this role is for you.\n\nWhat You’ll Do\nShip full-stack AI projects end to end\n\nBuild and integrate components for AI infrastructure, supporting production-level inference and fine-tuning\n\nDevelop and improve engineering processes, tools, and systems to scale AI solutions across Ramp\n\nCreate tools and internal platforms to enhance the productivity and capabilities of Ramp's AI and engineering teams\n\nWhat You Need\nProficiency in full-stack development, with a strong understanding of web frameworks, backend systems, and cloud infrastructure\n\nA track record of working on full-stack AI projects, particularly those involving production use cases of LLMs\n\nExperience building backend systems and infrastructure that can support AI-driven products\n\nBenefits available to all full-time Ramp employees (Global)\nFlexible PTO\n\nCentralized home-office equipment ordering\n\nHealth and wellness stipend\n\nBudget for intra-office travel\n\nWeekly coffee stipend\n\nUnited States\n100% medical, dental & vision insurance coverage for you, with partial coverage for dependents\n\nOne Medical annual membership\n\n401(k), including employer match on contributions made while employed by Ramp\n\nFertility HRA (up to $10,000 per year)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay\n\nPet insurance\n\nIn-office perks: lunch, snacks, drinks, and more\n\nRelocation expense coverage to NYC or SF (if needed)\n\nCanada\nGroup medical, dental, and vision coverage through Sun Life\n\nLife, AD&D, and disability coverage\n\nFertility drug coverage (up to $4,000 lifetime)\n\nGroup Retirement Plan with employer match (RRSP + DPSP)\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay\n\nEmployee Assistance Program and virtual care through Lumino Health\n\nUnited Kingdom\nPrivate medical insurance through Freedom Elite\n\nVirtual GP and at-home care via eMed x Livi\n\nWorkplace pension through Penfold, with salary sacrifice option\n\nParental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay\n\nReferral Instructions\nIf you are being referred for the role, please contact that person to apply on your behalf.\n\nOther notices\nPursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.\n\nBeware of recruiting scams: Ramp will only contact you through official @ Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.\n\nRamp Applicant Privacy Notice",
+   "requirements": []
   },
   {
    "external_id": "deca582c-a1d0-4705-9975-60aed81ba89f",

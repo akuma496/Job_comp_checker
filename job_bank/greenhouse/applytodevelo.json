@@ -1,0 +1,19 @@
+{
+ "company": "applytodevelo",
+ "ats_type": "greenhouse",
+ "board_token": "applytodevelo",
+ "jobs": [
+  {
+   "external_id": "4594416004",
+   "title": "Founding Engineer",
+   "location": "Remote | PST",
+   "remote": true,
+   "department": "Develo",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/applytodevelo/jobs/4594416004",
+   "collected": "2026-12-26",
+   "description": "Develo is a freshly-funded startup aiming to advance pediatric health by building cloud-native SaaS for healthcare providers and their patients & families. Our mission is to drive improved pediatric practice and health outcomes by leveraging modern technology to build a solution that features transparent, effective workflows and clinical records. The pediatric population constitutes roughly 1/3 of the population in the US — their health is fundamental to the welfare of future generations.\n\nAs a founding engineer at a high-growth startup, you will have ownership and influence over many areas including the technological stack, engineering organization, and product roadmap. You will be part of an early team of passionate high-achievers, working closely with the CEO, CTO, and stakeholders such as physicians, patients, and investors to bring Develo’s mission to life. If you’ve ever considered being a technical founder yourself, this is the ideal environment to earn your chops and embark on your future venture with confidence and poise.\n\nThis position is 100% remote with quarterly off-sites. Develo is headquartered in Los Angeles, California where hybrid work is also an option. To learn more about Develo’s culture, check out our mission and values .\n\nWhat you’ll be doing:\n\nYour most important responsibility is to bring Develo’s product to market while balancing quality and execution speed. This will involve writing and reviewing a lot of code across the entire stack coupled with quick, effective decision making\n\nYou will make key architectural contributions to shape the technology stack, including defining best practices, strategizing around technical debt, and considering when to build or buy\n\nYou will build delightful and accessible user experiences that reimagine how our users interact with clinical data and workflows\n\nYou will set up developer operations infrastructure such as integration and deployment pipelines, systems monitoring, and reliability tooling\n\nYou will influence the product roadmap by working closely with the CEO to capture user metrics, discuss feasibility, and negotiate project requirements / priority\n\nYou will work on making the product available and efficient at scale\n\nYou will mentor and inspire your fellow engineers in a culture that focuses as much internally as it does externally\n\nWhat we’re looking for:\n\n5+ years of development experience working on full stack application development in relevant languages, frameworks, and database schemes\n\nStrong communication skills coupled with work ethic, grit, integrity, and passion\n\nExperience building and maintaining composable component and style libraries\n\nExperience designing systems from scratch, taking them from 0 - 1, and scaling them\n\nExperience orchestrating, maintaining, migrating systems in the cloud\n\nExperience interviewing and hiring senior engineers\n\nExperience working in healthcare technology or with healthcare data is a plus\n\nStart-up experience is a plus\n\nBenefits and Perks:\n\nCompetitive salary with significant equity in a high-growth startup\n\n401k with 3% non-elective employer contribution\n\nUnlimited paid time off and flexible working hours\n\nMedical, dental, vision coverage\n\nRemote-first, work from anywhere\n\nImpactful mission with a friendly and passionate team!",
+   "requirements": []
+  }
+ ]
+}

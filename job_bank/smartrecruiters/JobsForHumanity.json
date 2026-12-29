@@ -1,0 +1,91 @@
+{
+ "company": "JobsForHumanity",
+ "ats_type": "smartrecruiters",
+ "board_token": "JobsForHumanity",
+ "jobs": [
+  {
+   "external_id": "744000058769785",
+   "title": "AI ML engineer",
+   "location": "Beirut, Beirut Governorate, Lebanon",
+   "remote": false,
+   "department": null,
+   "seniority": "Mid-Senior Level",
+   "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000058769785-ai-ml-engineer",
+   "collected": "2026-12-26",
+   "description": "Job Description\nAI/ML Engineer\nJob Description\n\nAI/ML Engineer responsible for all algorithmic development, data science, and when needed\n\nLLM integration, prompt engineering, as well as AI fine-tuning\nTech Sack\n\nPython, Hugging Face, PyTorch, TensorFlow, OpenAI API\nRequirements:\n\nFull time only\n\nQualifications\n5-6 years of experience or more, preferably in SaaS or distributed applications\n\nDemonstrated knowledge and hands-on experience across the tech stack described above\n\nMaster’s degree in Computer Science, Data Science, Artificial Intelligence or related field\n\nPropensity for maths and science is a major plus factor\n\nExperience with Scrum/ Kanban/ Agile development and other collaborative processes\n\nHigh degree of professionalism and work accountability\n\nHigh level of dedication and strong team player\n\nReference call(s) upon request",
+   "requirements": []
+  },
+  {
+   "external_id": "744000062185525",
+   "title": "Senior AI Engineer (Women)",
+   "location": "Coimbatore, TN, India",
+   "remote": false,
+   "department": null,
+   "seniority": "Associate",
+   "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000062185525-senior-ai-engineer-women-",
+   "collected": "2026-12-26",
+   "description": "Job Description\nProgramming Proficiency : Strong programming skills in Python AI\nFrameworks : Hands-on experience with AI frameworks such as TensorFlow, PyTorch, or Keras. Practical knowledge of machine learning algorithms, Experience working with deep learning\nExperience in Computer Vision, Deep Learning, Machine Learning, Natural Language Processing (NLP), Large Language Models (LLMs), GenAI, Vector Databases (VectorDB), and Retrieval-Augmented Generation (RAG) models\n\nQualifications\nEducation:\nBachelor's or Master's degree in Computer Science, Artificial Intelligence, Data Science, or a related field.\nYears of Experience : 2 - 4 years\n\nAdditional Information\nSalary Range : 3 - 8.4 LPA",
+   "requirements": []
+  },
+  {
+   "external_id": "744000071031686",
+   "title": "Senior AI Engineer",
+   "location": "Coimbatore, TN, India",
+   "remote": false,
+   "department": null,
+   "seniority": "Mid-Senior Level",
+   "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000071031686-senior-ai-engineer",
+   "collected": "2026-12-26",
+   "description": "Job Description\nJob Description: Senior AI Engineer(2 to 4 years)\nEducational Background:\nBachelor’s or Master’s degree in Computer Science, Artificial Intelligence, Data Science, or a related field.\n\nRequired Skills:\nProgramming Proficiency : Strong programming skills in Python or other relevant languages (e.g., R, Java).\nAI Frameworks : Hands-on experience with AI frameworks such as TensorFlow, PyTorch, or Keras.\nMachine Learning Algorithms : Practical knowledge of machine learning algorithms like linear regression, decision trees, random forests, and SVM.\nDeep Learning Concepts : Experience working with deep learning models such as convolutional neural networks (CNNs) and recurrent neural networks (RNNs).\nData Handling : Expertise in data preprocessing, feature engineering, and model evaluation.\nProblem-Solving : Strong analytical and problem-solving skills to tackle complex AI problems.\nIndependent and Team Work : Ability to work independently and collaboratively within a team environment.\nUp-to-date Knowledge : Staying current with the latest AI research, technologies, and best practices to ensure relevant and effective AI solutions.\nCommunication : Excellent verbal communication skills for explaining technical concepts and AI model results clearly.\nSpecialized Skills : Experience in Computer Vision , Deep Learning , Machine Learning , Natural Language Processing (NLP), and Large Language Models (LLMs) .\nVector Databases (VectorDB) and Retrieval-Augmented Generation (RAG) models : Practical experience in developing and working with these technologies.\n\nBonus Skills:\nNLP or Computer Vision : Experience in developing AI models for natural language processing or computer vision applications.\nCloud Platforms : Familiarity with cloud platforms such as AWS, GCP, or Azure for deploying AI models.",
+   "requirements": []
+  },
+  {
+   "external_id": "744000074971018",
+   "title": "Senior AI Engineer (Women)",
+   "location": "Coimbatore, TN, India",
+   "remote": false,
+   "department": null,
+   "seniority": "Mid-Senior Level",
+   "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000074971018-senior-ai-engineer-women-",
+   "collected": "2026-12-26",
+   "description": "Job Description\nProgramming Proficiency : Strong programming skills in Python AI\nFrameworks : Hands-on experience with AI frameworks such as TensorFlow, PyTorch, or Keras. Practical knowledge of machine learning algorithms, Experience working with deep learning\nExperience in Computer Vision, Deep Learning, Machine Learning, Natural Language Processing (NLP), Large Language Models (LLMs), GenAI, Vector Databases (VectorDB), and Retrieval-Augmented Generation (RAG) models\n\nQualifications\nEducation:\nBachelor's or Master's degree in Computer Science, Artificial Intelligence, Data Science, or a related field.\nYears of Experience : 2 - 4 years",
+   "requirements": []
+  },
+  {
+   "external_id": "744000139253201",
+   "title": "AI Engineer ",
+   "location": "Beirut, Beirut Governorate, Lebanon",
+   "remote": true,
+   "department": null,
+   "seniority": "Mid-Senior Level",
+   "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000139253201-ai-engineer-",
+   "collected": "2026-12-26",
+   "description": "Job Description\nAbout the Role\nWe're looking for an AI Engineer to design, build, and scale the systems that power our AI-driven product. You'll work at the intersection of large language models, multi-agent systems, and production software, turning cutting-edge AI capabilities into reliable, user-facing experiences.\nWhat You'll Do\nDesign and implement LLM-powered pipelines, including prompt engineering, context management, and response synthesis\nBuild and optimize multi-agent orchestration systems where AI components interact, reason, and produce coherent outputs\nDevelop and maintain integrations with foundation model APIs (Anthropic, OpenAI, and others), managing latency, cost, and reliability at scale\nImplement retrieval-augmented generation (RAG) and memory systems for persistent, context-aware behavior\nPartner with the Evaluation/QA Engineer to build frameworks that measure output quality, coherence, and factual grounding\nCollaborate with product and design to translate workflows into robust technical experiences\nShip production features across the stack, from the model layer to the application\n\nMonitor, debug, and improve system performance, token efficiency, and guardrails\n\nQualifications\n3+ years of software engineering experience, with hands-on work building LLM-powered applications\nStrong proficiency in Python and/or TypeScript/JavaScript\nExperience with LLM APIs, prompt engineering, and agentic frameworks (e.g., LangChain, LlamaIndex, or custom orchestration)\nFamiliarity with vector databases and RAG architectures (Pinecone, Weaviate, pgvector, etc.)\nUnderstanding of multi-agent systems, tool use, and function calling\nExperience designing evaluation and testing strategies for non-deterministic AI outputs\nSolid grasp of API design, async processing, and scalable backend architecture\nComfort working in a fast-moving, ambiguous, early-stage environment\n\nAdditional Information\nExperience with real-time streaming (WebSockets, SSE) for conversational interfaces\nBackground in fine-tuning, model distillation, or inference optimization\nFamiliarity with cloud infrastructure (AWS/GCP/Azure) and CI/CD\nContributions to open-source AI projects",
+   "requirements": []
+  },
+  {
+   "external_id": "744000140977719",
+   "title": "AI/ML Solutions Engineer (MLOps)",
+   "location": "Riyadh, , Saudi Arabia",
+   "remote": false,
+   "department": null,
+   "seniority": "Mid-Senior Level",
+   "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000140977719-ai-ml-solutions-engineer-mlops-",
+   "collected": "2026-12-26",
+   "description": "Job Description\nDesign, build, and deploy AI/ML solutions that deliver measurable business value, using modern modeling, data pipelines, and MLOps practices, while collaborating with stakeholders to productionize AI responsibly in Riyadh.\n\nKey Performance Indicators:\n• Develop and deploy ML models reliably\n• Improve model accuracy and performance\n• Build scalable data and training pipelines\n• Own MLOps monitoring and continuous delivery\n• Deliver AI solutions meeting business KPIs\n\nQualifications:\n• 4–5 years AI/ML engineering experience\n• Proven experience deploying ML models to production\n• Strong background in Python and ML frameworks\n• Experience with data pipelines and feature engineering\n• Bachelor’s degree in Computer Science or related field\n\nQualifications\nRequired Qualifications\n4–5 years AI/ML engineering experience\nProven experience deploying ML models to production\nStrong background in Python and ML frameworks\nExperience with data pipelines and feature engineering\nBachelor’s degree in Computer Science or related field\nPython\nMachine Learning\nDeep Learning\nPyTorch or TensorFlow\nSQL and data modeling\nMLOps (Docker, CI/CD)\nModel monitoring and evaluation\nProblem-solving mindset\nCross-functional collaboration\nStakeholder communication",
+   "requirements": []
+  },
+  {
+   "external_id": "744000141253991",
+   "title": "Full-Stack AI/ML Application Engineer",
+   "location": "Dammam, , Saudi Arabia",
+   "remote": false,
+   "department": null,
+   "seniority": "Mid-Senior Level",
+   "url": "https://jobs.smartrecruiters.com/JobsForHumanity/744000141253991-full-stack-ai-ml-application-engineer",
+   "collected": "2026-12-26",
+   "description": "Job Description\nWe are seeking a Full-Stack AI Engineer to design and build end-to-end applications that integrate AI/ML and LLM capabilities into production-grade products.\n\nJob Purpose\nOwn the engineering of reliable, scalable full-stack AI features—from model integration and deployment to APIs, data pipelines, performance/security optimization, and automated testing—delivering measurable improvements in accuracy, latency, and system robustness.\n\nJob Duties and Responsibilities\n\nFull-stack application development\nPython (backend services)\nTypeScript/JavaScript (frontend and services)\nREST/GraphQL APIs\nMachine learning model integration (PyTorch/TensorFlow)\nLLM integration and prompt engineering\nModel deployment with FastAPI and Docker\nDatabase design and data access (PostgreSQL/MongoDB)\nCloud platform engineering (AWS/GCP/Azure)\nScalable APIs ownership\nData pipeline ownership\nCI/CD and automated testing\nVersion control (Git)\nPerformance optimization\nSecurity hardening\n\nQualifications\nRequired Qualifications\n\nProficiency in Python\nProficiency in TypeScript/JavaScript\nExperience building REST and/or GraphQL APIs\nHands-on experience integrating ML models using PyTorch and/or TensorFlow\nExperience with LLM integration and prompt engineering\nExperience deploying models (e.g., FastAPI, Docker)\nExperience with PostgreSQL and/or MongoDB\nExperience with cloud platforms (AWS/GCP/Azure)\nStrong CI/CD fundamentals and test automation\nSolid version control skills with Git",
+   "requirements": []
+  }
+ ]
+}

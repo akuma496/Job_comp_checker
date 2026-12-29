@@ -1,0 +1,43 @@
+{
+ "company": "Taste-Labs",
+ "ats_type": "ashby",
+ "board_token": "Taste-Labs",
+ "jobs": [
+  {
+   "external_id": "7e76d295-cf98-4c73-b3cf-9953699a3f40",
+   "title": "AI Engineer, Backend",
+   "location": "San Francisco",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Taste-Labs/7e76d295-cf98-4c73-b3cf-9953699a3f40",
+   "collected": "2026-12-26",
+   "description": "About the company\n\nTaste Labs is building the data and infrastructure layer for taste.\n\nOur goal is to end AI slop. To make AI feel right, not just be correct. We raised $18.5M in seed co-led by Amplify and CRV, and most frontier labs are already customers.\n\nAI has nailed objective domains and can generate anything. The hard part left is judgement: what fits, what feels like you, what's actually GREAT. We're turning that into something measurable, starting with design.\n\nWe do it on two sides: building the post-training data and RL environments that teach taste to frontier models, and the context and verification tools agents need to produce work that's more creative, more on-brand, more right.\n\nIf that problem excites you, you'll like it here!\n\nAbout the role\n\nYou'll build the AI systems that power taste agent harnesses, memory, evals, tooling, data collection, index, search, graph, crawling, scraping, security and more.\n\nTypes of problems you’d work on\nCraft agent harnesses, memory and self-improvement loops\n\nDesign evaluation pipelines and synthetic data generation\n\nCreate embedding and retrieval infrastructure that scales to millions of requests\n\nBuild crawling and scraping systems for visual data across the web\n\nSet up inference serving and APIs for client-facing products\n\nManage security sweeps vulnerability mapping\n\nDevelop the tooling and infrastructure that makes everything reliable and fast\n\nWhat matters to us\nDeeply technical: you’re deeply opinionated about what good code means, you have an AI-forward setup while being anti-slop, you care deeply about the craft.\n\nYou’re creative and have genuine curiosity about ‘taste’ and making subjective domains verifiable\n\nYou have startup DNA: you move fast, adapt, no such thing as ‘not in scope’, you like ambiguous, hard problems\n\nAI experience: you need experience building AI forward products, systems, agents, models and more.\n\nYou care about arriving at the simple, clear solution vs. the complex one\n\nBonus points\nOpen source contributions or personal projects that show you build things because you're curious\n\nBackground at creative companies (Figma, Notion, Canva, Adobe, Runway, etc.) or companies with strong index building/crawling (e.g. Firecrawl, Brave, Luma, Pika) or data (Mercor, Surge, etc.)",
+   "requirements": []
+  },
+  {
+   "external_id": "cbfcf7ac-21ac-4e93-b1a2-dcdeb7f14ece",
+   "title": "AI Engineer, Fullstack",
+   "location": "San Francisco",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Taste-Labs/cbfcf7ac-21ac-4e93-b1a2-dcdeb7f14ece",
+   "collected": "2026-12-26",
+   "description": "About the company\n\nTaste Labs is building the data and infrastructure layer for taste.\n\nOur goal is to end AI slop. To make AI feel right, not just be correct. We raised $18.5M in seed co-led by Amplify and CRV, and most frontier labs are already customers.\n\nAI has nailed objective domains and can generate anything. The hard part left is judgement: what fits, what feels like you, what's actually GREAT. We're turning that into something measurable, starting with design.\n\nWe do it on two sides: building the post-training data and RL environments that teach taste to frontier models, and the context and verification tools agents need to produce work that's more creative, more on-brand, more right.\n\nIf that problem excites you, you'll like it here!\n\nAbout the role\n\nYou'll build the AI systems that power taste evals, tooling, data collection, API and RL environments - from agent architectures and data pipelines to the product surfaces where users interact with our platform. The work skews backend (synthetic data, embeddings, crawling, evaluation systems) but you'll also ship front-end tooling and gamified experiences. Early stage, high ownership, lots of building from scratch.\n\nTypes of problems you’d work on\nCraft agent harnesses, memory and self-improvement loops\n\nDesign evaluation pipelines and synthetic data generation\n\nEval design and grading of unverifiable domains\n\nCreate embedding and retrieval infrastructure that scales to millions of requests\n\nBuild crawling and scraping systems for visual data across the web\n\nSet up inference serving and APIs for client-facing products\n\nDevelop the tooling and infrastructure that makes everything reliable and fast\n\nShip internal tools for data operations and external tools for expert annotators\n\nBuild gamified product experiences: taste quizzes, leaderboards, reward flows\n\nWhat matters to us\nStartup DNA : You've built at early-stage companies (pre-seed to Series C) and operate well in ambiguity\n\nReal AI building experience : You've shipped agent systems, built with LLMs, and understand the craft - whether through your job, open source, or serious personal projects.\n\nGenuine curiosity about taste : This problem is hard, nuanced and undefined. You find that energizing, not frustrating.\n\nCreative problem-solving : We're not optimizing existing systems. We're inventing infrastructure for something that doesn't exist yet.\n\nBonus points\nOpen source contributions or personal projects that show you build things because you're curious\n\nBackground at creative companies (Figma, Notion, Canva, Adobe, Runway, etc.) or companies with strong index building/crawling (e.g. Firecrawl, Brave, Luma, Pika) or data (Mercor, Surge, etc.)",
+   "requirements": []
+  },
+  {
+   "external_id": "e0c6ec3b-f21f-40aa-82c4-6c7e040a8f05",
+   "title": "AI Engineer, RL & Evals",
+   "location": "San Francisco",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/Taste-Labs/e0c6ec3b-f21f-40aa-82c4-6c7e040a8f05",
+   "collected": "2026-12-26",
+   "description": "About the company\n\nTaste Labs is building the data and infrastructure layer for taste.\n\nOur goal is to end AI slop. To make AI feel right, not just be correct. We raised $18.5M in seed co-led by Amplify and CRV, and most frontier labs are already customers.\n\nAI has nailed objective domains and can generate anything. The hard part left is judgement: what fits, what feels like you, what's actually GREAT. We're turning that into something measurable, starting with design.\n\nWe do it on two sides: building the post-training data and RL environments that teach taste to frontier models, and the context and verification tools agents need to produce work that's more creative, more on-brand, more right.\n\nIf that problem excites you, you'll like it here!\n\nAbout the role\n\nHow do you judge something non-verifiable, like design? To solve subjective domains, we have to solve how to grade the difference between slop and great without the need for humans in the loop.\n\nTypes of problems you’d work on\nResearch different grading methods and rubrics\n\nDesign unique tasks that can capture elements of “taste” and design capabilities\n\nBuild agent harnesses and context layers\n\nWork on scalable RL infra\n\nWork with internal research teams on our training pipelines\n\nWork with the top frontier labs on how to craft environments to improve frontier models\n\nWhat matters to us\nExperience in building evals, RL environments, ML or post-training. Strong backend experience as well.\n\nYou like ambiguous, hard, creative problems, and want to make subjective domains verifiable\n\nYou’re a team player and have startup DNA: you move fast, adapt, no such thing is ‘not in scope’, you like to take ownership of things. You’ll be given a lot of room to run.\n\nBonus points\nOpen source contributions or personal projects that show you build things because you're curious\n\nBackground at creative companies (Figma, Notion, Canva, Adobe, Runway, etc.) or companies with strong index building/crawling (e.g. Firecrawl, Brave, Luma, Pika) or data (Mercor, Surge, etc.)",
+   "requirements": []
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "company": "recruitis",
+ "ats_type": "greenhouse",
+ "board_token": "recruitis",
+ "jobs": [
+  {
+   "external_id": "8613068002",
+   "title": "Senior AI Payment Agent Engineer",
+   "location": "Singapore",
+   "remote": false,
+   "department": "Recruitis - AI & Machine Learning",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/recruitis/jobs/8613068002",
+   "collected": "2026-12-26",
+   "description": "Our Client\n\nOur client is an established global fintech organisation helping banks and financial institutions modernise their platforms and connect to blockchain-based payments and settlement.\n\nThis position focuses on building the technical foundation for payment-capable AI agents. You will design and own the systems that unify LLMs, agent orchestration frameworks, legacy payment rails, and blockchain infrastructure, supporting autonomous machine-to-machine payments, self-pay API access, and automated cross-border financial workflows as the company scales its AI workforce products for commercial use.\n\nIn this role, you will:\n\nBuild AI agents: Design and deploy production-ready autonomous AI agents and Digital FTEs with reasoning, planning, and multi-step workflow capabilities, optimizing multi-agent collaboration with frameworks such as LangGraph, CrewAI, AutoGen, or OpenClaw.\n\nArchitect payment systems: Own end-to-end architecture for AI payments, cross-border acquiring, clearing, and hybrid on-chain/off-chain settlement, integrating payment gateways and Web3 stacks, including stablecoin settlement and the x402 protocol.\n\nStandardise agent payment frameworks: Establish reusable frameworks, plugins, and toolkits for agent invocation, transaction execution, permission governance, and error fallback logic across multi-agent payment scenarios.\n\nEnsure compliance and reliability: Apply guardrails, budget caps, approval pipelines, and cryptographic signatures so autonomous transactions stay deterministic, auditable, and regulation-compliant.\n\nMaintain production stability: Optimise system performance, capacity, and security, resolve critical incidents, and maintain 24/7 uninterrupted service.\n\nYou'll be a great fit if you have:\n\nBachelor's degree or above in Computer Science, Software Engineering, AI, or a related field.\n\n3+ years building backend architectures and distributed systems, with hands-on experience developing LLMs and AI agents.\n\nStrong backend development skills in Go or Java , with proficiency in Python or TypeScript/Node.js.\n\nDeep expertise in microservices, distributed transactions, message queues, caching, and database sharding.\n\nPractical experience with agent frameworks such as LangChain, LangGraph, LlamaIndex, or AutoGen.\n\nFamiliarity with RESTful APIs, OpenAPI specs, and function calling for GPT, Claude, and Gemini.\n\nA track record of taking AI products from prototype to production, including prompt evaluation, tracing, and latency optimization.\n\nFluent English for reviewing technical documentation and daily collaboration.\n\nNice to have:\n\nDeep knowledge of the x402 protocol and machine-to-machine payment architecture.\n\nExperience launching Digital FTE or AI workforce platforms.\n\nFamiliarity with Panaversity Agentic AI technologies (OpenWork, Cowork, OpenClaw, Loop Engineering).\n\nHands-on experience with cloud AI infrastructure such as AWS Bedrock AgentCore or Google Vertex AI.",
+   "requirements": []
+  }
+ ]
+}

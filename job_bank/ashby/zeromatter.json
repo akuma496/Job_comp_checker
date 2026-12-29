@@ -1,0 +1,19 @@
+{
+ "company": "zeromatter",
+ "ats_type": "ashby",
+ "board_token": "zeromatter",
+ "jobs": [
+  {
+   "external_id": "b3eacdb3-b25a-4ccd-a4d9-d7488bb1d822",
+   "title": "Forward Deployed Engineer",
+   "location": "Zeromatter Technologies HQ",
+   "remote": true,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/zeromatter/b3eacdb3-b25a-4ccd-a4d9-d7488bb1d822",
+   "collected": "2026-12-26",
+   "description": "As a Forward Deployed Engineer at Zeromatter, you'll be our technical expert embedded within our customer's engineering teams to ensure they are successful in integrating and leveraging our simulation platform. You'll work hands-on with customers, possibly at their location, to solve complex integration challenges, build custom solutions, and remove any barriers that prevent them from achieving their goals. This role offers the unique opportunity to see our technology deployed across diverse robotics and autonomy applications while directly influencing product development based on real-world customer needs. This is primarily a software engineering role with a strong focus on integration and related cross-functional work.\n\nResponsibilities\nWork closely with customers to provide hands-on technical support and integration assistance.\n\nDebug complex technical issues spanning customer systems and our simulation platform.\n\nBuild custom datasets, scenarios, and tooling to meet specific customer requirements.\n\nDevelop integration solutions, scripts, and workflows to streamline customer adoption of our platform.\n\nCollaborate with customer engineering teams to understand their technical challenges and architect solutions.\n\nDocument customer feedback, technical requirements, and integration patterns to inform product development.\n\nContribute to core platform improvements based on field experience when not on customer assignment.\n\nServe as a technical liaison between customers and our engineering teams to ensure smooth communication.\n\nQualifications\nBachelor's degree in a relevant field (e.g. computer science, mechanical engineering, physics, math, robotics, etc.) or equivalent working experience.\n\nDeployed engineer experience or professional experience (3+ years) in developing robotics, aerospace, or automotive applications.\n\nStrong programming ability in Python.\n\nStrong programming ability in C++ or Rust.\n\nExperience debugging complex distributed systems and integration of large software systems.\n\nExcellent communication skills with ability to explain technical concepts to diverse audiences.\n\nProven ability to work independently and adapt quickly to new technical environments.\n\nWillingness to travel to customer sites as needed.\n\nFamiliarity with cloud platforms and containerization technologies.\n\nFamiliarity with ML workflows and concepts\n\nBackground in customer-facing technical roles or field engineering.\n\nExperience with sensor systems (e.g., camera, lidar, radar).",
+   "requirements": []
+  }
+ ]
+}

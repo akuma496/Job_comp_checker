@@ -1,0 +1,19 @@
+{
+ "company": "echo.ai",
+ "ats_type": "ashby",
+ "board_token": "echo.ai",
+ "jobs": [
+  {
+   "external_id": "78f3d047-f507-4170-82f6-4b2029c9c33b",
+   "title": "AI Engineer",
+   "location": "Tel Aviv",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/echo.ai/78f3d047-f507-4170-82f6-4b2029c9c33b",
+   "collected": "2026-12-26",
+   "description": "About Echo\nEcho is setting a new standard for software, with security built in from the start and protection that stays ahead of emerging threats. Powered by frontier AI, our technology discovers and fixes vulnerabilities at scale, delivering secure, trusted software to some of the world’s leading enterprises.\n\nFounded by successful second-time entrepreneurs, Echo is a fast-growing company backed by leading investors, ranked #5 on LinkedIn’s Top Startups and #6 on Duns 100, and recognized as a Gartner Cool Vendor. We’re bringing together exceptional people to shape the future of software security.\n\nWe're looking for an AI Engineer to join our team and build the AI agents that build, patch, and secure Echo's artifacts at scale. ​\n\nWhat you'll do\nArchitect and develop autonomous AI agents that build, patch, and validate Echo's artifacts (containers, libraries, and VMs), eliminating vulnerabilities at scale\n\nBuild the agents behind Echo Frontier, our vulnerability research product, using frontier models to find, validate, patch, and disclose vulnerabilities\n\nLead some of our biggest initiatives: explore and prototype cutting-edge AI techniques to tackle our hardest challenges, and bring them from concept to production with product and engineering teams\n\nMonitor and evaluate our AI systems, with feedback loops that continuously improve accuracy, reliability, and performance at enterprise scale\n\nWhat you bring\nRequired\n5+ years of experience as a Software Engineer\n\n2+ years of hands-on experience building LLM-based agents and working with AI frameworks\n\nLow-level or research background, such as C/C++ and operating systems\n\nExperience building, deploying, and scaling AI agents in production environments\n\nProficiency with cloud platforms, particularly AWS, for AI workloads\n\nStrong problem-solving and communication skills, and the ability to work effectively in cross-functional teams\n\nPreferred\nExperience in research or vulnerability research\n\nExperience building evaluation frameworks for AI agents\n\nFamiliarity with software supply chain security",
+   "requirements": []
+  }
+ ]
+}

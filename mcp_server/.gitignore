@@ -1,0 +1,7 @@
+node_modules/
+.mcp-use/
+.manufact/
+.env
+.env.*
+!.env.example
+mcp-env.d.ts

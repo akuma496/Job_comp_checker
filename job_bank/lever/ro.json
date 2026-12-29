@@ -67,65 +67,15 @@
   },
   {
    "external_id": "81dd41da-ba24-435b-83c4-bd19a312744b",
-   "title": "Senior AI Engineer",
+   "title": "Senior Engineer, Applied AI",
    "location": "New York, NY",
    "remote": false,
    "department": "Engineering",
    "seniority": "Full-time",
    "url": "https://jobs.lever.co/ro/81dd41da-ba24-435b-83c4-bd19a312744b",
    "collected": "2026-07-06",
-   "description": "Join Tech @ Ro to build the future of healthcare, from the ground up!\nAt Ro, we believe that when people achieve their health goals, they can achieve their life goals. The highest-leverage way to move society forward is to give people their health, and the current healthcare system isn’t built to do that. It was built to bill, not to serve patients.\nWe’re building a new system. One where the patient is in control. One designed from scratch for the digital age.\nAt Ro, technology isn’t just a function… It's core to how we deliver care. We’ve built a vertically integrated healthcare platform that connects telehealth, diagnostics, pharmacy, and logistics into a seamless, end-to-end experience for millions of patients.\n…and we’re just getting started.\nAs part of Tech @ Ro, you’ll work on systems that operate at scale, with an opportunity to:\nSolve complex, high-concurrency problems across a full-stack platform\nBuild and ship quickly with tight feedback loops and real-world impact\nOwn systems end-to-end, from architecture to production performance\nWork alongside experienced operators, technical leaders, and clinicians\nHelp define how modern healthcare should be delivered\nWe’re a performance-driven team with a strong sense of ownership and urgency. We move fast, learn quickly, and hold a high bar for what we build, and do so with a big heart — because patients depend on it.\nIf you’re motivated by impact, scale, and the chance to help lead the patient revolution, come build with us.\n\nThe Role\nRo is building a team focused on shipping LLM-powered products across the patient experience, clinical operations, and internal tooling.\n\nWe're hiring a Senior AI Engineer to join a new team we’re building from the ground up alongside a Senior AI Lead and an Engineering Manager. You'll own AI features from prototype through production and spend as much time improving workflows with clinical operators as writing code. Most of your work will involve building orchestration layers, prompts, evaluations, retrieval systems, and tooling that make LLMs reliable enough for real-world healthcare operations.\n\nWhat You'll Do\nDesign, build, and ship production LLM powered features end-to-end.\nBuild the AI application layer, including prompt orchestration, tool calling, retrieval (RAG), embeddings, agent workflows, and structured outputs.\nDevelop evaluation infrastructure, including regression suites, LLM-as-a-judge evaluations, synthetic datasets, human review workflows, and quality metrics that catch regressions before users do.\nDesign observability systems that measure accuracy, latency, cost, hallucination rates, and model behavior in production.\nBuild safety and reliability guardrails that ensure AI systems meet quality, compliance, and operational requirements.\nEvaluate and integrate third-party tools, including orchestration frameworks, evaluation platforms, vector databases, and model providers; and make pragmatic build-versus-buy decisions.\nRaise engineering standards across the team through technical leadership, code reviews, mentorship, and thoughtful system design.\nSit with EHR operators, Patient Advocates, and clinical teams to understand the workflows you're automating.\nPrototype quickly, ship early, measure outcomes, and iterate based on real-world usage.\n\nWhat You’ll Bring to the Team\n5+ years building production software, with at least 1–2 years building and deploying LLM-powered applications in production (or equivalent depth through substantial side projects or open-source work).\nStrong Python engineer with experience building backend services and integrating modern AI APIs and frameworks.\nComfortable using AI-assisted development tools throughout the software development lifecycle.\nYou've shipped AI features that served real users, and you can clearly articulate how you measured quality, reliability, latency, cost, and business impact.\nYou have strong product instincts and thrive in ambiguous environments, translating operational problems into technical solutions without relying on detailed specifications.\nBonus: Experience with orchestration frameworks (LangChain, LangGraph, AgentCore), RAG architectures, vector databases, prompt/version management, and evaluation or observability platforms (e.g., LangSmith, Braintrust, Arize Phoenix).",
-   "requirements": [
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Awareness of HIPAA and healthcare data privacy/compliance requirements when handling patient data in AI systems",
-     "confidence": 0.85,
-     "why": "Company operates a telehealth/pharmacy platform handling patient data, so any engineer building AI features touching patient data must understand healthcare compliance even though HIPAA is never mentioned explicitly."
-    },
-    {
-     "type": "context_inferred",
-     "category": "tool",
-     "text": "Experience with cloud infrastructure and CI/CD pipelines for deploying backend services",
-     "confidence": 0.6,
-     "why": "Role requires shipping production LLM-powered backend services end-to-end at scale, implying standard cloud deployment tooling not explicitly named."
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Ability to mentor and set technical direction for junior engineers on a newly formed team",
-     "confidence": 0.75,
-     "why": "The 'Senior' title combined with being one of the first hires on a brand-new team alongside a Lead and EM implies informal leadership and mentorship responsibilities beyond stated code review duties."
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Comfort operating with minimal process/structure typical of an early-stage team or startup environment",
-     "confidence": 0.7,
-     "why": "The posting describes building a team 'from the ground up' with fast iteration, implying tolerance for ambiguity and lack of established processes beyond what's explicitly stated."
-    },
-    {
-     "type": "context_inferred",
-     "category": "seniority_leadership",
-     "text": "Willingness to be on-call or responsive for production incidents affecting patient-facing AI systems",
-     "confidence": 0.55,
-     "why": "Given the platform serves real patients at scale in healthcare, senior engineers owning systems end-to-end typically bear on-call responsibility for production reliability even though not stated."
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Familiarity with clinical/EHR terminology and healthcare operational workflows",
-     "confidence": 0.65,
-     "why": "The role requires sitting with EHR operators and clinical teams to translate workflows into technical solutions, implying baseline healthcare/EHR domain literacy not explicitly listed as a requirement."
-    },
-    {
-     "type": "context_inferred",
-     "category": "domain_knowledge",
-     "text": "Understanding of data security best practices for sensitive PII/PHI in AI pipelines",
-     "confidence": 0.7,
-     "why": "Building retrieval and evaluation systems over patient data in a regulated healthcare company implies security-conscious engineering practices beyond generic reliability guardrails mentioned."
-    }
-   ]
+   "description": "Join Tech @ Ro to build the future of healthcare, from the ground up!\nAt Ro, we believe that when people achieve their health goals, they can achieve their life goals. The highest-leverage way to move society forward is to give people their health, and the current healthcare system isn’t built to do that. It was built to bill, not to serve patients.\nWe’re building a new system. One where the patient is in control. One designed from scratch for the digital age.\nAt Ro, technology isn’t just a function… It's core to how we deliver care. We’ve built a vertically integrated healthcare platform that connects telehealth, diagnostics, pharmacy, and logistics into a seamless, end-to-end experience for millions of patients.\n…and we’re just getting started.\nAs part of Tech @ Ro, you’ll work on systems that operate at scale, with an opportunity to:\nSolve complex, high-concurrency problems across a full-stack platform\nBuild and ship quickly with tight feedback loops and real-world impact\nOwn systems end-to-end, from architecture to production performance\nWork alongside experienced operators, technical leaders, and clinicians\nHelp define how modern healthcare should be delivered\nWe’re a performance-driven team with a strong sense of ownership and urgency. We move fast, learn quickly, and hold a high bar for what we build, and do so with a big heart — because patients depend on it.\nIf you’re motivated by impact, scale, and the chance to help lead the patient revolution, come build with us.\n\nThe Role\nRo is building a team focused on shipping LLM-powered products across the patient experience, clinical operations, and internal tooling.\n\nWe're hiring a Senior Engineer, Applied AI to join a new team we’re building from the ground up alongside a Senior AI Lead and an Engineering Manager. You'll own AI features from prototype through production and spend as much time improving workflows with clinical operators as writing code. Most of your work will involve building orchestration layers, prompts, evaluations, retrieval systems, and tooling that make LLMs reliable enough for real-world healthcare operations.\n\nWhat You'll Do\nDesign, build, and ship production LLM powered features end-to-end.\n\nBuild the AI application layer, including prompt orchestration, tool calling, retrieval (RAG), embeddings, agent workflows, and structured outputs.\n\nDevelop evaluation infrastructure, including regression suites, LLM-as-a-judge evaluations, synthetic datasets, human review workflows, and quality metrics that catch regressions before users do.\n\nDesign observability systems that measure accuracy, latency, cost, hallucination rates, and model behavior in production.\n\nBuild safety and reliability guardrails that ensure AI systems meet quality, compliance, and operational requirements.\n\nEvaluate and integrate third-party tools, including orchestration frameworks, evaluation platforms, vector databases, and model providers; and make pragmatic build-versus-buy decisions.\n\nRaise engineering standards across the team through technical leadership, code reviews, mentorship, and thoughtful system design.\n\nSit with EHR operators, Patient Advocates, and clinical teams to understand the workflows you're automating.\n\nPrototype quickly, ship early, measure outcomes, and iterate based on real-world usage.\n\nWhat You’ll Bring to the Team\n5+ years building production software, with at least 1–2 years building and deploying LLM-powered applications in production (or equivalent depth through substantial side projects or open-source work).\n\nStrong Python engineer with experience building backend services and integrating modern AI APIs and frameworks.\n\nComfortable using AI-assisted development tools throughout the software development lifecycle.\n\nYou've shipped AI features that served real users, and you can clearly articulate how you measured quality, reliability, latency, cost, and business impact.\n\nYou have strong product instincts and thrive in ambiguous environments, translating operational problems into technical solutions without relying on detailed specifications.\n\nBonus: Experience with orchestration frameworks (LangChain, LangGraph, AgentCore), RAG architectures, vector databases, prompt/version management, and evaluation or observability platforms (e.g., LangSmith, Braintrust, Arize Phoenix).",
+   "requirements": []
   }
  ]
 }

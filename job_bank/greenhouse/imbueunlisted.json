@@ -1,0 +1,19 @@
+{
+ "company": "imbueunlisted",
+ "ats_type": "greenhouse",
+ "board_token": "imbueunlisted",
+ "jobs": [
+  {
+   "external_id": "4404628009",
+   "title": "Software Engineer (New Grad)",
+   "location": "San Francisco",
+   "remote": false,
+   "department": "Engineering",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/imbueunlisted/jobs/4404628009",
+   "collected": "2026-12-26",
+   "description": "About Us\n\nImbue is a radically different AI company.\n\nWe believe that data should belong to you, humans should come before technology, and everyone deserves to own a personal team of AI agents. We believe in a future of open agents that you can modify to do exactly what you want.\n\nWe’re building a suite of tools to make tech serve humans, and making it open source.\n\nSome first projects include\n\nSculptor : An interface for programmers to run coding agents in parallel and stay in flow\n\nmngr : A command-line tool for managing agents\n\nBouncer : A Twitter feed filter that removes what you don't want to see and retrains your algorithm\n\nVet : A standalone tool that catches AI coding mistakes and reviews full PRs\n\nOffload : A tool that automatically distributes your tests to run in isolated sandboxes\n\nLatchkey : A command-line tool to integrate local agents with third-party APIs\n\nDarwinian Evolver : A near-universal optimizer for code and agents\n\nAnd we’re just getting started. If you’re excited about building a future with open agents, say hi!\n\nWe're supported by investors like Nvidia, Simon Last (co-founder of Notion), and Eric Schmidt (former CEO of Google), with $200M raised at over $1B valuation.\n\nSummary\n\nWe are looking for recent graduates with strong engineering foundations and a deep curiosity to solve technical problems for the benefit of humans. In this role, you’ll have the unique opportunity to shape our product and help build 0-1—not just the technologies that we use, but the overall direction of our product as it evolves. ​​You will be responsible for building across our entire stack, understanding customer needs, and contributing to our product roadmap.\n\nThis role is broad: you might design APIs, build infrastructure, improve model tooling, or shape new product features, depending on where the need is greatest. We're looking for engineers who thrive in ambiguity, enjoy working across the stack, and are excited about building open source AI tools.\n\nYou Are\n\n• A builder at heart\n\n• Motivated by solving real problems for real customers\n\n• Very comfortable programming in Typescript/Javascript and Python\n\n• Excited to work on open source code\n\n• Passionate about engineering best practices\n\n• Self-directed and independent\n\n• Excellent at getting things done\n\n• Someone that loves to sweat the details\n\n• Able to navigate ambiguity and work independently without explicit directions\n\nCompensation and Benefits\n\n• Lunch provided daily to onsite employees\n\n• Actively co-create and participate in a positive, intentional team culture\n\n• Spend time learning, reading papers, and deeply understanding prior work.\n\n• Frequent team events.\n\n• Compensation packages are highly variable based on a variety of factors. If your salary requirements fall outside of the stated range, we still encourage you to apply. The range for this role is $150,000–$165,000 cash (plus equity).\n\nHow to Apply\n\nAll submissions are reviewed by a person, so we encourage you to include notes on why you're interested in working with us. If you have any other work that you can showcase (open source code, side projects, etc.), certainly include it! We know that talent comes from many backgrounds, and we aim to build a team with diverse skillsets that spike strongly in different areas.",
+   "requirements": []
+  }
+ ]
+}

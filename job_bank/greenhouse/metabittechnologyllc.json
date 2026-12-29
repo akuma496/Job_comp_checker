@@ -1,0 +1,19 @@
+{
+ "company": "metabittechnologyllc",
+ "ats_type": "greenhouse",
+ "board_token": "metabittechnologyllc",
+ "jobs": [
+  {
+   "external_id": "4412310009",
+   "title": "Software Engineer - 2027 New Grad ",
+   "location": "Hong Kong; Singapore",
+   "remote": false,
+   "department": "Engineering",
+   "seniority": null,
+   "url": "https://job-boards.greenhouse.io/metabittechnologyllc/jobs/4412310009",
+   "collected": "2026-12-26",
+   "description": "Job Responsibilities:\n\nDevelopment, optimization, and maintenance of stock and futures trading systems;\n\nOptimizing the network and hardware environment of low-latency trading systems;\n\nDeveloping quantitative research infrastructure for massive financial data, such as backtesting systems and distributed computing solutions;\n\nDeveloping large-scale data platforms supporting complex and diverse needs such as live trading and research.\n\nJob Requirements:\n\nBachelor's degree or above in Computer Science or a related field from a a World-Renowned University;\n\nProficient in Linux operating system, and meeting one of the following: a. Proficient in C++14/17 and one scripting language / b. Proficient in Python 3 and one strongly typed language;\n\nFamiliar with best practices such as git, code review, and CI/CD;\n\nStrong interest in quantitative trading and machine learning.\n\nBonus Points:\n\nWinner of ACM/ICPC, NOIP, or National Informatics Olympiad;\n\nExperience in maintaining large-scale, highly complex, and mission-critical products;\n\nExcellent system design capabilities, able to design systems from multiple aspects such as performance, reliability, and availability;\n\nExperience in low-level development of computer systems such as operating systems, databases, storage systems, and distributed systems (any one of these);\n\nParticipation in research projects and publication of papers in top international computer science conferences.\n\nNote: All Engineer positions are subdivisions of Software Engineer, differing only in their focus. If you are interested in multiple positions, you can apply for this position.",
+   "requirements": []
+  }
+ ]
+}

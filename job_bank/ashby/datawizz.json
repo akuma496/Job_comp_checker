@@ -1,0 +1,19 @@
+{
+ "company": "datawizz",
+ "ats_type": "ashby",
+ "board_token": "datawizz",
+ "jobs": [
+  {
+   "external_id": "9c0c904f-4971-4279-9e37-96e4be1b6078",
+   "title": "Founding Engineer - Full Stack",
+   "location": "San Francisco",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/datawizz/9c0c904f-4971-4279-9e37-96e4be1b6078",
+   "collected": "2026-12-26",
+   "description": "About Gamut\nGamut is building the agent workforce. We're a seed-stage team backed by Human Capital (SpaceX, Snowflake, Anduril) building a platform that allows non-engineers to build AI employees that get the whole job done. Early customers are already automating several hours of their workday across their most complicated tasks in sales, marketing, ops, etc.\nWe're hiring people who want to build, not manage. If you want to work on hard problems with a small team that ships, this is the place.\n\nThe Role\nAs a founding full-stack engineer, you’ll own the application layer of our platform - from observability and permissions to the control plane and user-facing dashboards that make our agent infrastructure usable and delightful. You’ll work across the stack, turning complex systems into simple, powerful tools for developers.\nYou will:\nBuild the agent interface that non-technical users interact with daily, where they assign tasks, watch agents work, and review results.\n\nDesign and implement the backend systems that orchestrate agent sessions, enforce permissions and guardrails, and capture activity logs.\n\nLead architecture decisions around system design, scalability, and reliability.\n\nLead & influence product decisions.\n\nWork directly with early customers to understand pain points and shape our roadmap.\n\nOwn features end to end - from concept through design, implementation, launch, and iteration.\n\nThis role is in-office, 5 days/week, based in San Francisco.\n\nWhat We Are Looking For\nWe’re looking for product-minded engineers who love building polished, high-leverage infrastructure and tools. You should be comfortable working across the stack and owning large, impactful projects from day one.\n\nYou might be a great fit if you have experience with:\nBuilding full-stack web applications with modern frameworks (React, Next.js, TypeScript, Node.js, etc.)\n\nShipping fast and iterating quickly\n\nDeploying and scaling applications in the cloud (AWS, Terraform, Docker, Kubernetes, etc.)\n\nThriving in high-agency, high-ownership environments\n\nBenefits\nCompetitive salary, based on experience level (Annual compensation range: $50,000 to $500,000)\n\nMeaningful equity\n\nHealth, dental, and vision coverage\n\nOpportunity to be a founding member of a growing company",
+   "requirements": []
+  }
+ ]
+}

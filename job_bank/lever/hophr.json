@@ -1,0 +1,31 @@
+{
+ "company": "hophr",
+ "ats_type": "lever",
+ "board_token": "hophr",
+ "jobs": [
+  {
+   "external_id": "9e92ee57-64d5-493d-8f7d-42ac429ca826",
+   "title": "AI/ML Engineer",
+   "location": "San Francisco, CA",
+   "remote": false,
+   "department": "Artificial Intelligence",
+   "seniority": "Full- Time",
+   "url": "https://jobs.lever.co/hophr/9e92ee57-64d5-493d-8f7d-42ac429ca826",
+   "collected": "2026-12-26",
+   "description": "Draup is a Series A-funded agentic AI company building the intelligence layer for how global enterprises make workforce and go-to-market decisions. We work with 250+ enterprise clients — including 5 of the Fortune 10 — processing 1B+ job descriptions, 850M+ professional profiles, and signals from 100+ labor databases.\n\nWe are now building our Silicon Valley engineering team — a small, senior group focused on next-generation AI research and product.\n\nLocation: San Francisco, SoMa — minimum 4 days per week in-office.\n\nWhat you'll do\n\n• Build and maintain production-grade LLM pipelines and agentic workflows.\n• Design and optimize RAG architectures using vector databases (Pinecone, FAISS, Weaviate) at scale.\n• Implement agentic systems using LangGraph, LlamaIndex, or equivalent: tool use, multi-agent coordination, and reasoning loops.\n• Own prompt engineering, model versioning, evaluation (RAGAS, DeepEval), and LLMOps instrumentation.\n• Integrate AI features into large-scale data pipelines; maintain observability and guardrails in production.\n\nWhat we require\n\n• BS/MS in Computer Science, Machine Learning, or related field.\n• 3–5 years of AI/ML engineering; minimum 2 years building LLM-powered systems shipped to production.\n• Strong Python; PyTorch or Hugging Face Transformers; AWS or GCP; Docker/Kubernetes.\n• Portfolio of shipped AI work required — agentic pipelines, RAG systems, or fine-tuned models.\n• No visa sponsorship. Must be authorized to work in the US without current or future employer sponsorship.",
+   "requirements": []
+  },
+  {
+   "external_id": "f28c3a1a-748e-43e2-a17e-288ffe53ff65",
+   "title": "Senior AI Engineer",
+   "location": "Los Angeles",
+   "remote": false,
+   "department": "Artificial Intelligence",
+   "seniority": "Full- Time",
+   "url": "https://jobs.lever.co/hophr/f28c3a1a-748e-43e2-a17e-288ffe53ff65",
+   "collected": "2026-12-26",
+   "description": "Our client is a family office management company serving investments, foundations, and activities of a prominent family. With a broad mandate, their organization oversees diverse assets and programs, including multiple foundations and institutes. Across their entities, they manage hundreds of employees and oversee significant annual expenditures, ranging from grants and gifts to private investments and operational costs.\nThey are seeking a highly motivated, innovative, and collaborative Technology staff member to serve as the Senior AI Engineer. The selected candidate will be a member of the Enterprise Technology Data Engineering & AI team, playing a pivotal role in driving innovation across the organization.\nSummary\nYou will architect and develop production-grade LLM agents and RAG pipelines, steer the full ML lifecycle from data prep to GPU-scaled deployment, and weave together modern tools and technologies into a secure, cost-aware platform. If you thrive on turning ambiguous ideas into high-impact GenAI products and mentoring others to do the same, this is your playground.\n\nResponsibilities:\nBuild & Ship Gen AI Apps:  Design, prototype, and build GenAI solutions, RAG document pipelines, and task-specific agents to support multiple business functions using tools such as LangChain/LlamaIndex, micro-services, Ray/KubeRay.\n\nAgent Workflow Pipelines:  Design and orchestrate multi-step agent pipelines, integrating LLM prompts, external APIs, and human-in-the-loop escalations.\n\nEnd-to-End ML Lifecycle:  Own requirements → data prep → feature engineering → classical ML or LLM fine-tuning (LoRA, PEFT, RLHF) → offline/online evaluation → MLflow registry, with automated drift and quality alerts.\n\nData & Storage Architecture:  Ingest from BigQuery, object-store lakes (Parquet, Avro); generate embeddings and persist to vector DBs (Qdrant/PgVector); enforce governance via OpenMetadata and column-level ACLs.\n\nScalable Deployment & Ops:  Package with Docker, helm-deploy on Kubernetes; implement GPU scheduling, autoscaling, blue-green rollouts, and cost telemetry via Prometheus/Grafana; automate CI/CD in GitHub Actions.\n\nObservability & Compliance:  Instrument tracking, metrics, and structured logs; run A/B or shadow tests; embed security, privacy, and cost-guardrails in every pipeline.\n\nLead & Mentor:  Translate ambiguous business ideas into executable roadmaps, run build-vs-buy analysis, set code standards, and coach peers on agentic patterns and ethical AI.\n\nRequirements:\nBachelor’s or Master’s in Computer Science, Data Science, or equivalent experience.\n\n7+ years designing and shipping ML/AI applications, including 2+ years with LLMs or Generative AI.\n\nDemonstrated delivery of RAG or agentic systems in production (e.g. LangChain, LlamaIndex, n8n, or custom).\n\nExpert-level Python and SQL; strong Spark, distributed data-processing, and performance-tuning skills.\n\nHands-on fine-tuning of foundation models; comfort with MLflow, Ray/KubeRay, and vector databases.\n\nDeep familiarity with cloud warehouses (BigQuery, Redshift), lake formats (Parquet, Avro), and streaming/ingestion tools (e.g. Airbyte, Kafka/Pub-Sub).\n\nProduction experience with Docker, Kubernetes, Helm, and Git-based CI/CD pipelines.\n\nClear communicator able to gather requirements, set technical direction, and influence cross-functional teams.\n\nAdditional Details:\nOnly open to U.S. Citizens or Green Card holders.\n\nThe role is in-office (LA) - West Hollywood.\n\nCompensation includes a strong base + bonus (no equity, as they’re private).",
+   "requirements": []
+  }
+ ]
+}

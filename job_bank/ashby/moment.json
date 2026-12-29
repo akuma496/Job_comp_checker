@@ -1,0 +1,19 @@
+{
+ "company": "moment",
+ "ats_type": "ashby",
+ "board_token": "moment",
+ "jobs": [
+  {
+   "external_id": "f8e990cd-4517-47bb-93b0-3c5f1fddeb07",
+   "title": "Agent Engineer",
+   "location": "New York, NY",
+   "remote": false,
+   "department": null,
+   "seniority": "FullTime",
+   "url": "https://jobs.ashbyhq.com/moment/f8e990cd-4517-47bb-93b0-3c5f1fddeb07",
+   "collected": "2026-12-26",
+   "description": "Agent Engineer\n\nBuild the frontier of wealth and asset management with us.\nThe infrastructure managing $300 trillion in assets was largely built in the 80s. Today, financial institutions have to rethink all of it.\nMoment partners with forward-thinking financial institutions, embeds with each as an extension of their team, and empowers them with the infrastructure where people and agents work side by side. Our partners choose Moment because of who works here.\nWe are a company of builders who rise to the once-in-a-generation challenge of transforming an industry. Join us to solve hard problems with real autonomy, alongside some of the smartest, kindest, and most ambitious people you’ll meet.\n\nAbout Moment\nMoment is the AI operating system for investment management, built for the world's largest wealth firms and fintechs. Moment works with firms managing more than $20 trillion in client assets and is backed by Index, a16z, and Lightspeed. Moment was founded by former quants from Citadel and Jane Street and is based in NYC.\n\nThe Role\nAs we enter a new era, we're hiring an Agent Engineer to take new AI products from 0 to 1 for the largest financial institutions in the world.\n\nAI is reshaping financial software faster than any technology shift in a generation, and the leading institutions of the world are looking to Moment to build what comes next. The agents we ship will sit at the center of how billions of dollars get analyzed, managed, and moved -which means they need to be more than impressive demos. They need to be evaluated rigorously and orchestrated reliably.\n\nAs an Agent Engineer at Moment, you will architect and ship AI products that solve real problems for real users. You'll work across the full agent stack - evaluation and observability, multi-agent orchestration, durable graph-based workflow execution, and context engineering. Moment will be a generational company, and the products you ship will define what AI looks like in this industry.\n\nYou'll work closely with leadership, engineering, and customers to deliver software that is as ambitious and distinctive as the company itself. This is a highly autonomous, highly collaborative role for a 0-to-1 builder. You can navigate different levels of abstraction; from prompt-level craft to system-level architecture - and clearly articulate, lead, and execute work that spans research, engineering, and product.\n\nYou’re a good fit if you have\nExperience with AI development techniques & frameworks:\nEvaluation and Observability\n\nMulti agent Orchestration\n\nDurable graph-based workflow execution\n\nContext Engineering\n\nExperience working with distributed systems.\n\nAre familiar with Go, Python, or Typescript.\n\nAre an ex-founder or an early engineer at a startup.\n\nCompensation & Benefits\nBase salary: $200K-$400K\n\nEquity: aggressive initial grant + annual performance-based bonuses\n\nOur beautiful West Village Office / 5x a week in office\n\nFree lunch and dinner.\n\n$150 monthly gym stipend.\n\nHealth, dental, and vision coverage.",
+   "requirements": []
+  }
+ ]
+}
