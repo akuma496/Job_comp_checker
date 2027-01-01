@@ -17,6 +17,8 @@ class LeverIngestor(AtsIngestor):
             sections = [strip_html(job.get("descriptionPlain") or job.get("description"))]
             for section in job.get("lists") or []:
                 sections.append(f"{section.get('text', '')}\n{strip_html(section.get('content'))}")
+            # The closing section, where many companies put visa and clearance rules.
+            sections.append(strip_html(job.get("additionalPlain") or job.get("additional")))
             postings.append(
                 RawPosting(
                     external_id=str(job["id"]),

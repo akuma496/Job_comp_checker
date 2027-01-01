@@ -1,7 +1,7 @@
 import requests
 
 from db.connection import get_conn
-from ingestion import discovery, pipeline
+from ingestion import discovery, lever, pipeline
 from ingestion.base import AtsIngestor, RawPosting, strip_html
 from ingestion.discovery import SearchResult, SearchSpec, build_query, extract_tokens
 from ingestion.manual import ingest_manual_posting
@@ -197,3 +197,23 @@ def test_clean_stored_html_keeps_requirements_and_matches_next_ingest(db):
     # The next ingestion strips the same HTML the same way, so the posting won't look changed.
     assert row["raw_text_hash"] == text_hash(strip_html(html_text))
     assert reqs == 1
+
+
+def test_lever_keeps_the_closing_section(monkeypatch):
+    """Companies often put "we can't sponsor visas" after the requirement lists."""
+    job = {
+        "id": "1", "text": "AI Engineer", "descriptionPlain": "Build agents.",
+        "lists": [{"text": "You have", "content": "<li>Python</li>"}],
+        "additionalPlain": "Sponsorship will not be provided for this role.",
+    }
+
+    class Response:
+        status_code = 200
+
+        def json(self):
+            return [job, {"id": "2", "text": "Designer", "additional": "<p>Apply &amp; say hi</p>"}]
+
+    monkeypatch.setattr(lever, "polite_get", lambda url: Response())
+    first, second = lever.LeverIngestor().fetch_postings("acme")
+    assert first.raw_text == "Build agents.\n\nYou have\nPython\n\nSponsorship will not be provided for this role."
+    assert second.raw_text == "Apply & say hi"
