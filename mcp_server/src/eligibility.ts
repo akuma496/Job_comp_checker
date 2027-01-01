@@ -82,7 +82,7 @@ function decodeEntities(text: string): string {
 }
 
 /** strip_html() in ingestion/base.py. The bank is already plain text; this only matters for a stray "<". */
-function stripHtml(text: string): string {
+export function stripHtml(text: string): string {
   for (let i = 0; i < 3; i++) text = decodeEntities(text);
   text = text.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1\s*>/gi, " ");
   text = text.replace(/<\s*(br|\/p|\/div|\/li|\/h[1-6]|\/tr|\/ul|\/ol|\/section)\b[^>]*>/gi, "\n");

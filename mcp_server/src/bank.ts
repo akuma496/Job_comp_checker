@@ -85,7 +85,7 @@ export interface SearchOptions {
   limit?: number | undefined;
 }
 
-function matchesLocation(job: Job, wanted: string): boolean {
+export function matchesLocation(job: Job, wanted: string): boolean {
   const key = countryKey(wanted);
   if (key === "remote") return job.remote || /remote/i.test(job.location ?? "");
   const [us, foreign] = jobCountries(job.location);

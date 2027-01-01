@@ -44,7 +44,7 @@ async function assertRefused(base: string, token: string) {
 describe("signed out", () => {
   test("can list every tool and use the public ones", async () => {
     const listed = await rpc(server.base, "tools/list", {});
-    assert.deepEqual(listed.json.result.tools.map((t: any) => t.name).sort(), ["check_eligibility", "get_job", "get_resume", "list_resumes", "search_jobs"]);
+    assert.deepEqual(listed.json.result.tools.map((t: any) => t.name).sort(), ["check_eligibility", "get_job", "get_resume", "list_resumes", "read_company_board", "search_jobs"]);
     assert.ok(listed.json.result.tools.every((t: any) => t.annotations.readOnlyHint === true));
 
     const search = await call(server.base, "search_jobs", { role: "engineer", limit: 1 });
@@ -104,7 +104,7 @@ describe("signed in", () => {
 
 test("without sign-in settings, the resume tools don't exist", async () => {
   const listed = await rpc(publicOnly.base, "tools/list", {});
-  assert.deepEqual(listed.json.result.tools.map((t: any) => t.name).sort(), ["check_eligibility", "get_job", "search_jobs"]);
+  assert.deepEqual(listed.json.result.tools.map((t: any) => t.name).sort(), ["check_eligibility", "get_job", "read_company_board", "search_jobs"]);
   const result = await call(publicOnly.base, "get_resume", { resume_id: "ai" });
   assert.ok(!result.body.includes(CANARY));
 });

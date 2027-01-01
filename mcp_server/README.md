@@ -8,11 +8,16 @@ citizenship, clearance and location rules. The owner can also read their own res
 |---|---|---|
 | `search_jobs` | Anyone | Filter by title words, skills, location, remote, years of experience |
 | `get_job` | Anyone | One posting with its requirements, source link and collected date |
+| `read_company_board` | Anyone | Jobs open right now on a company's Greenhouse, Lever, Ashby, Workable or SmartRecruiters board |
 | `check_eligibility` | Anyone | Rules that could rule someone out, each with a quote from the posting |
 | `list_resumes`, `get_resume` | The owner only | Resume text without phone, email or street address |
 
 There are no write tools, and no application statuses, scores, pasted jobs or saved eligibility facts.
 Anything typed into `check_eligibility` is used for that one answer and not stored by this server.
+
+`get_job` and `check_eligibility` also take a live posting: pass `live: true`, or a job from `read_company_board`.
+Live reads only go to those five job board APIs, never to a link someone pastes. They are cached for 10 minutes and
+capped at 60 requests a minute for the whole server. No AI model or paid search is used.
 
 ## Run it locally
 

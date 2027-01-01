@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "jobs": {
+      "type": "http",
+      "url": "https://wild-forge-m8piv.run.mcp-use.com/mcp"
+    }
+  }
+}
