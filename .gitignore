@@ -2,6 +2,9 @@
 # resumes, backups, tab watcher logs, private notes). The public job descriptions are in
 # job_bank/.
 /data/
+# Market reports and research notes: written for one person, with their visa details.
+/reports/
+/research_notes/
 .env
 .env.*
 !.env.example
