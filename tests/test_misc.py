@@ -1,7 +1,7 @@
 import sqlite3
 
 from config import settings
-from db.connection import MIGRATIONS, init_db
+from db.connection import MIGRATIONS, _m5_merge_companies_differing_by_case, get_conn, get_or_create_company, init_db
 from ingestion.firefox_tabs import _lz4_block_decompress, classify
 from resume.parser import latex_to_text, parsed_resume_from_json, resume_evidence_phrases
 from matching.experience import years_asked
@@ -50,6 +50,37 @@ def test_migrations_upgrade_an_old_database(tmp_path):
     assert conn.execute("SELECT status, note FROM job_status").fetchone() == ("applied", "kept")
     conn.execute("UPDATE job_status SET status = 'archived' WHERE job_id = 1")  # allowed after the rebuild
     assert not conn.execute("PRAGMA foreign_key_check").fetchall()
+
+
+def test_companies_differing_only_by_case_are_merged(db):
+    with get_conn() as conn:
+        conn.execute("DROP INDEX idx_companies_board_nocase")  # as before the migration
+        conn.executescript(
+            """
+            INSERT INTO companies (id, name, ats_type, ats_board_token) VALUES
+                (1, 'Clera', 'ashby', 'Clera'), (2, 'clera', 'ashby', 'clera'),
+                (3, 'acme', 'lever', 'acme'), (4, 'ACME', 'lever', 'ACME'), (5, 'clera', 'greenhouse', 'clera');
+            INSERT INTO jobs (id, company_id, external_id, title, raw_text, source_type) VALUES
+                (10, 1, 'both', 'AI Engineer', 't', 'ats'), (20, 2, 'both', 'AI Engineer', 't', 'ats'),
+                (21, 2, 'only-extra', 'FDE', 't', 'ats'),
+                (11, 1, 'two-statuses', 'FDE', 't', 'ats'), (22, 2, 'two-statuses', 'FDE', 't', 'ats');
+            INSERT INTO requirements (job_id, req_type, category, raw_text) VALUES (20, 'explicit', 'tool', 'Python');
+            INSERT INTO job_status (job_id, status, note, updated_at) VALUES
+                (20, 'applied', 'mine', '2026-01-02'),
+                (11, 'new', 'old', '2026-01-01'), (22, 'applied', 'newer', '2026-01-02');
+            """
+        )
+        _m5_merge_companies_differing_by_case(conn)
+
+        assert [r["id"] for r in conn.execute("SELECT id FROM companies ORDER BY id")] == [1, 3, 4, 5]
+        assert [tuple(r) for r in conn.execute("SELECT id, company_id FROM jobs ORDER BY id")] == [(10, 1), (11, 1), (21, 1)]
+        assert conn.execute("SELECT job_id FROM requirements").fetchone()[0] == 10
+        notes = conn.execute("SELECT job_id, status, note FROM job_status ORDER BY job_id").fetchall()
+        assert [tuple(r) for r in notes] == [(10, "applied", "mine"), (11, "applied", "newer")]
+        assert not conn.execute("PRAGMA foreign_key_check").fetchall()
+
+        assert get_or_create_company(conn, "ashby", "CLERA", {"name": "x"}) == (1, False)
+        assert get_or_create_company(conn, "lever", "Acme", {"name": "x"})[1]  # Lever tokens are case-sensitive
 
 
 def test_lz4_literal_block():

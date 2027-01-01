@@ -6,6 +6,10 @@ from config import settings
 
 SCHEMA_PATH = Path(__file__).resolve().parent / "schema.sql"
 
+# Lever serves /palantir but not /PALANTIR, so its tokens are compared exactly. The
+# others answer to any casing, so "Clera" and "clera" are the same company.
+_CASE_SENSITIVE_ATS = "lever"
+
 _COMPANIES_ATS_TYPES = ("greenhouse", "lever", "ashby", "workable", "smartrecruiters", "manual")
 
 # Databases already brought up to date by init_db() in this process. Streamlit
@@ -19,6 +23,11 @@ def _configure(conn: sqlite3.Connection) -> None:
     # Wait up to 5 s for another process's write lock instead of failing at once.
     conn.execute("PRAGMA busy_timeout = 5000")
     conn.row_factory = sqlite3.Row
+
+
+def board_key(ats_type: str, token: str) -> tuple[str, str]:
+    """Identifies a board: two tokens with the same key are the same company."""
+    return ats_type, token if ats_type == _CASE_SENSITIVE_ATS else token.lower()
 
 
 def _column_exists(conn: sqlite3.Connection, table: str, column: str) -> bool:
@@ -97,7 +106,54 @@ def _m4_job_status_archived(conn: sqlite3.Connection) -> None:
     conn.execute("ALTER TABLE job_status_new RENAME TO job_status")
 
 
-MIGRATIONS = [_m1_companies_ats_check, _m2_jobs_raw_text_hash, _m3_matches_matched_json, _m4_job_status_archived]
+def _merge_job(conn: sqlite3.Connection, keep_id: int, drop_id: int) -> None:
+    """Fold a duplicate posting into the one being kept, without losing the user's status,
+    matches or extracted requirements. Where both have one, the kept job's stays, except
+    that the most recently updated status wins."""
+    if not conn.execute("SELECT 1 FROM requirements WHERE job_id = ?", (keep_id,)).fetchone():
+        conn.execute("UPDATE requirements SET job_id = ? WHERE job_id = ?", (keep_id, drop_id))
+    conn.execute("DELETE FROM requirements WHERE job_id = ?", (drop_id,))
+    conn.execute("UPDATE OR IGNORE matches SET job_id = ? WHERE job_id = ?", (keep_id, drop_id))
+    conn.execute("DELETE FROM matches WHERE job_id = ?", (drop_id,))
+    conn.execute(
+        "DELETE FROM job_status WHERE job_id = ? AND updated_at < (SELECT updated_at FROM job_status WHERE job_id = ?)",
+        (keep_id, drop_id),
+    )
+    conn.execute("UPDATE OR IGNORE job_status SET job_id = ? WHERE job_id = ?", (keep_id, drop_id))
+    conn.execute("DELETE FROM job_status WHERE job_id = ?", (drop_id,))
+    conn.execute("DELETE FROM jobs WHERE id = ?", (drop_id,))
+
+
+def _m5_merge_companies_differing_by_case(conn: sqlite3.Connection) -> None:
+    """Search results spell the same board as "Clera" and "clera". Merge those companies
+    into the oldest one, then let the database refuse new ones."""
+    groups: dict[tuple[str, str], list[int]] = {}
+    for row in conn.execute("SELECT id, ats_type, ats_board_token FROM companies ORDER BY id"):
+        if row["ats_type"] != _CASE_SENSITIVE_ATS:
+            groups.setdefault(board_key(row["ats_type"], row["ats_board_token"]), []).append(row["id"])
+    for keep, *extras in groups.values():
+        for extra in extras:
+            for job in conn.execute("SELECT id, external_id FROM jobs WHERE company_id = ?", (extra,)).fetchall():
+                kept = conn.execute(
+                    "SELECT id FROM jobs WHERE company_id = ? AND external_id = ?", (keep, job["external_id"])
+                ).fetchone()
+                if kept:
+                    _merge_job(conn, kept["id"], job["id"])
+                else:
+                    conn.execute("UPDATE jobs SET company_id = ? WHERE id = ?", (keep, job["id"]))
+            conn.execute("DELETE FROM companies WHERE id = ?", (extra,))
+    conn.execute(
+        f"""
+        CREATE UNIQUE INDEX IF NOT EXISTS idx_companies_board_nocase
+        ON companies (ats_type, ats_board_token COLLATE NOCASE) WHERE ats_type != '{_CASE_SENSITIVE_ATS}'
+        """
+    )
+
+
+MIGRATIONS = [
+    _m1_companies_ats_check, _m2_jobs_raw_text_hash, _m3_matches_matched_json, _m4_job_status_archived,
+    _m5_merge_companies_differing_by_case,
+]
 
 
 def _run_migrations(conn: sqlite3.Connection) -> None:
@@ -178,3 +234,14 @@ def get_or_create(conn: sqlite3.Connection, table: str, lookup: dict, defaults: 
     placeholders = ", ".join("?" * len(all_cols))
     cursor = conn.execute(f"INSERT INTO {table} ({columns}) VALUES ({placeholders})", tuple(all_cols.values()))
     return cursor.lastrowid, True
+
+
+def get_or_create_company(conn: sqlite3.Connection, ats_type: str, token: str, defaults: dict) -> tuple[int, bool]:
+    """get_or_create for a job board, matching the token the way that ATS does."""
+    if ats_type != _CASE_SENSITIVE_ATS:
+        row = conn.execute(
+            "SELECT id FROM companies WHERE ats_type = ? AND ats_board_token = ? COLLATE NOCASE", (ats_type, token)
+        ).fetchone()
+        if row:
+            return row["id"], False
+    return get_or_create(conn, "companies", {"ats_type": ats_type, "ats_board_token": token}, defaults)

@@ -5,7 +5,7 @@ import streamlit as st
 from dashboard.ui import flash, md_escape
 from dashboard.views.keywords import clear_report_cache
 from db.queries import archive_jobs_first_seen_before, count_archivable, unarchive_all
-from ingestion.discovery import MAX_PAGES, SearchSpec, build_query
+from ingestion.discovery import MAX_PAGES, SearchProvider, SearchSpec, TavilySearchProvider, default_provider
 from ingestion.cleanup import clean_stored_html, count_html_postings
 from ingestion.job_bank import count_unloaded, load_bank
 from ingestion.pipeline import run_pipeline
@@ -19,26 +19,26 @@ from requirements_extraction.pipeline import (
 
 
 @st.dialog("Run ingestion?")
-def _confirm_ingestion(spec: SearchSpec, refresh_all: bool) -> None:
-    searches = len(ATS_REGISTRY) * spec.pages
+def _confirm_ingestion(spec: SearchSpec, refresh_all: bool, provider: SearchProvider) -> None:
+    searches = len(ATS_REGISTRY) * provider.searches_per_ats(spec)
     st.write(
-        f'This searches for "{spec.label}" and uses up to **{searches} Serper.dev searches** '
+        f'This searches for "{spec.label}" and uses up to **{searches} {provider.name} searches** '
         "(paid credit). Reading the job boards themselves is free."
     )
-    st.caption(f"Example query: `{build_query(spec, 'ashby')}`")
+    st.caption(f"Example query: `{provider.example_query(spec, 'ashby')}`")
     confirm_col, cancel_col = st.columns(2)
     if cancel_col.button("Cancel", width="stretch"):
         st.rerun()
     if confirm_col.button(f"Run ({searches} searches)", type="primary", width="stretch"):
         with st.spinner(f'Searching and pulling postings for "{spec.label}"...'):
             try:
-                stats = run_pipeline(spec, refresh_all=refresh_all)
+                stats = run_pipeline(spec, refresh_all=refresh_all, provider=provider)
             except Exception as exc:
                 st.error(md_escape(f"Ingestion failed: {exc}"))
                 return
         flash(
             f"New companies: {stats['new_companies']} · Postings seen: {stats['jobs_seen']} · "
-            f"Postings matching: {stats['jobs_matched']} · Serper searches: up to {stats['search_queries']}"
+            f"Postings matching: {stats['jobs_matched']} · {provider.name} searches: up to {stats['search_queries']}"
         )
         for error in stats["errors"]:
             flash(f"Skipped {error}", "warning")
@@ -46,10 +46,17 @@ def _confirm_ingestion(spec: SearchSpec, refresh_all: bool) -> None:
 
 
 def _ingestion_section() -> None:
-    st.subheader("Pull jobs (Serper.dev search + ATS boards)")
+    st.subheader("Pull jobs (web search + ATS boards)")
+    try:
+        provider = default_provider()
+    except RuntimeError as exc:
+        st.warning(md_escape(str(exc)))
+        return
+    uses_tavily = isinstance(provider, TavilySearchProvider)
     st.caption(
-        f"Searches Greenhouse, Lever, Ashby, Workable and SmartRecruiters. Costs one Serper.dev "
-        f"search per ATS per results page ({len(ATS_REGISTRY)} × pages per run), not per job."
+        f"Searches Greenhouse, Lever, Ashby, Workable and SmartRecruiters. Costs one {provider.name} "
+        f"search per ATS per {'role title' if uses_tavily else 'results page'} "
+        f"({len(ATS_REGISTRY)} × {'titles' if uses_tavily else 'pages'} per run), not per job."
     )
     titles_text = st.text_area("Role titles (one per line, any of them can match)", value="AI Engineer", height=90)
     col_kw, col_loc, col_pages = st.columns([3, 2, 1])
@@ -61,7 +68,10 @@ def _ingestion_section() -> None:
         "Location", placeholder="San Francisco",
         help="Added to the search, and postings elsewhere are skipped. Remote postings always pass.",
     )
-    pages = col_pages.number_input("Pages", min_value=1, max_value=MAX_PAGES, value=1, help="Result pages per job board")
+    pages = col_pages.number_input(
+        "Pages", min_value=1, max_value=MAX_PAGES, value=1, disabled=uses_tavily,
+        help="Result pages per job board. Only used with Serper; Tavily returns up to 20 results per title.",
+    )
     refresh_all = st.checkbox(
         "Also re-read every company found by earlier searches",
         help="Slower. Without it, only the companies this search finds are read.",
@@ -72,7 +82,7 @@ def _ingestion_section() -> None:
     if not titles:
         st.caption("Add at least one role title to run ingestion.")
     if st.button("Run ingestion…", disabled=not titles):
-        _confirm_ingestion(SearchSpec(titles=titles, keywords=keywords, location=location, pages=int(pages)), refresh_all)
+        _confirm_ingestion(SearchSpec(titles=titles, keywords=keywords, location=location, pages=int(pages)), refresh_all, provider)
 
 
 @st.dialog("Extract requirements?")

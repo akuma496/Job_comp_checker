@@ -1,7 +1,7 @@
 import requests
 
 from db.connection import get_conn
-from ingestion import pipeline
+from ingestion import discovery, pipeline
 from ingestion.base import AtsIngestor, RawPosting, strip_html
 from ingestion.discovery import SearchResult, SearchSpec, build_query, extract_tokens
 from ingestion.manual import ingest_manual_posting
@@ -74,10 +74,53 @@ class _FakeSearch:
     def __init__(self, links):
         self.links = links
 
-    def search(self, query, page=1):
-        if page > 1 or "lever" not in query:
-            return []
-        return [SearchResult("", link, "") for link in self.links]
+    name = "fake"
+
+    def searches_per_ats(self, spec):
+        return 1
+
+    def find_links(self, spec, ats_type):
+        return self.links if ats_type == "lever" else []
+
+
+def test_tavily_searches_each_title_on_the_ats_hosts(monkeypatch):
+    calls = []
+
+    class Response:
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return {"results": [{"url": "https://jobs.lever.co/acme/1"}]}
+
+    monkeypatch.setattr(discovery.requests, "post", lambda url, **kw: calls.append(kw) or Response())
+    provider = discovery.TavilySearchProvider(api_key="k")
+    spec = SearchSpec(titles=["AI Engineer", "Founding Engineer"], keywords=["LLM"], pages=3)
+
+    assert extract_tokens(provider.find_links(spec, "lever"), "lever") == {"acme"}
+    assert len(calls) == provider.searches_per_ats(spec) == 2
+    assert calls[0]["json"]["query"] == '"AI Engineer" job "LLM"'
+    assert calls[0]["json"]["include_domains"] == ["jobs.lever.co"]
+
+
+def test_default_provider_prefers_tavily_and_falls_back_to_serper(monkeypatch):
+    monkeypatch.setattr(discovery.settings, "tavily_api_key", "")
+    assert discovery.default_provider().name == "Serper.dev"
+    monkeypatch.setattr(discovery.settings, "tavily_api_key", "k")
+    assert discovery.default_provider().name == "Tavily"
+
+
+def test_serper_stops_at_the_first_empty_page(monkeypatch):
+    provider = discovery.SerperSearchProvider(api_key="k")
+    pages = []
+
+    def search(query, page=1):
+        pages.append(page)
+        return [SearchResult("", "https://jobs.lever.co/acme/1", "")] if page == 1 else []
+
+    monkeypatch.setattr(provider, "search", search)
+    assert provider.find_links(SearchSpec(titles=["AI Engineer"], pages=5), "lever") == ["https://jobs.lever.co/acme/1"]
+    assert pages == [1, 2]
 
 
 def _job_status(external_id):

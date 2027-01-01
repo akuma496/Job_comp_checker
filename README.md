@@ -21,7 +21,7 @@ never rewrites your resume or applies for you.
 
 Runs on your own computer (Windows), Python end-to-end, SQLite for storage. Scoring,
 eligibility checks and the Keyword Scanner are fully local. Three things go out: searches
-to Serper.dev, reads of public job boards, and, when you ask for extraction or "Parse
+to Tavily (or Serper.dev), reads of public job boards, and, when you ask for extraction or "Parse
 structure", the posting or resume text to the Anthropic API.
 
 ## Two sets of data
@@ -52,8 +52,8 @@ are applying.
    ```
 2. Copy `.env.example` to `.env` and fill in:
    - `ANTHROPIC_API_KEY` — used for requirement extraction and resume structuring
-   - `SERPER_API_KEY` — used to discover company ATS boards (Greenhouse/Lever/Ashby/Workable/SmartRecruiters)
-   Both keys are optional to start with: scoring the job bank against an uploaded resume
+   - `TAVILY_API_KEY` (or `SERPER_API_KEY`; Tavily is used when both are set) — used to discover company ATS boards (Greenhouse/Lever/Ashby/Workable/SmartRecruiters)
+   The keys are optional to start with: scoring the job bank against an uploaded resume
    is free and local.
 3. One-time: load the job bank, seed the skills taxonomy (from `reference/skills_seed.csv`)
    and download the O*NET reference data:
@@ -100,7 +100,7 @@ Everything is idempotent and safe to re-run.
 ### CLI equivalents
 
 ```powershell
-python scripts/run_ingestion.py --role "AI Engineer"      # pull jobs (costs Serper queries)
+python scripts/run_ingestion.py --role "AI Engineer"      # pull jobs (costs search credits)
 python scripts/run_extraction.py --all                    # extract requirements (costs Anthropic credit)
 python scripts/paste_job.py --company "Acme" --title "AI Engineer" --file posting.txt
 python scripts/list_jobs.py
@@ -124,7 +124,7 @@ your profile instead. Jobs with no extracted requirements get no score.
 ## Project structure
 
 ```
-ingestion/               ATS scrapers (Greenhouse/Lever/Ashby/Workable/SmartRecruiters), board discovery via Serper.dev, manual paste
+ingestion/               ATS scrapers (Greenhouse/Lever/Ashby/Workable/SmartRecruiters), board discovery via Tavily or Serper.dev, manual paste
 requirements_extraction/ Claude-based requirement extraction (explicit + context-inferred in one call), co-occurrence matrix
 resume/                  Resume parsing (Claude), skills taxonomy/normalization, credibility scoring
 matching/                Local embedding model + hybrid keyword/embedding matching engine

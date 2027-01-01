@@ -22,7 +22,7 @@ import requests
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from config import BASE_DIR  # noqa: E402
-from db.connection import get_conn, get_or_create, init_db  # noqa: E402
+from db.connection import get_conn, get_or_create_company, init_db  # noqa: E402
 from db.queries import load_profile  # noqa: E402
 from ingestion.firefox_tabs import JobTab, classify, find_session_file, read_open_tabs  # noqa: E402
 from ingestion.job_bank import WATCHER_ROLE_QUERY  # noqa: E402
@@ -144,9 +144,8 @@ def fetch_posting(tab: JobTab):
 def save_job(tab: JobTab, posting) -> int:
     """Put a fitting posting in the database so it appears on the dashboard."""
     with get_conn() as conn:
-        company_id, _ = get_or_create(
-            conn, "companies",
-            {"ats_type": tab.ats_type, "ats_board_token": tab.board_token},
+        company_id, _ = get_or_create_company(
+            conn, tab.ats_type, tab.board_token,
             {"name": tab.board_token, "discovered_via": "tab watcher"},
         )
         return upsert_job(conn, company_id, posting, WATCHER_ROLE_QUERY)

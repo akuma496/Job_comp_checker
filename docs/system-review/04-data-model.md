@@ -134,7 +134,7 @@ target. Nothing reads it.
 | `ats_board_token` | Board slug from the search result URL. For manual companies: `manual-<sha256(name)[:12]>`. |
 | `name` | The token for discovered companies (no friendly name), or the name the user typed for manual ones |
 | `discovered_via` | `search:<full query>` or `manual_paste` |
-| Unique | `(ats_type, ats_board_token)`, case-sensitive |
+| Unique | `(ats_type, ats_board_token)`, ignoring case except for Lever, whose board names are case-sensitive |
 
 ### `jobs`
 | Column | Notes |

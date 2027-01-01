@@ -9,6 +9,7 @@
 | Setting | Env var | Default | Used by |
 |---|---|---|---|
 | `anthropic_api_key` | `ANTHROPIC_API_KEY` | `""` | `claude_client.py` |
+| `tavily_api_key` | `TAVILY_API_KEY` | `""` (falls back to Serper) | `discovery.py` |
 | `serper_api_key` | `SERPER_API_KEY` | `""` (raises when discovery runs) | `discovery.py` |
 | `db_path` | `DB_PATH` | `data/job_comp_checker.db` (relative paths resolve against the repo root) | `db/connection.py` |
 | `user_email` | `USER_EMAIL` | **the owner's real email address, hard-coded** | `users` row 1 |
@@ -28,12 +29,14 @@ Files: `.env` (ignored, holds keys), `.env.example` (tracked, empty keys),
   `claude_client` logs only token counts.
 - **Git:** `.env` is ignored and verified **not tracked** (2026-12-11). Both tracked
   example files have empty key values.
+- **Tavily:** the key is sent as a Bearer token over HTTPS.
 - **Serper:** the key is sent as the `X-API-KEY` header over HTTPS.
 
 ## 11.3 Every outbound network call
 
 | Destination | When | Data sent | Code |
 |---|---|---|---|
+| `api.tavily.com/search` | Discovery, when the Tavily key is set | Role title, keywords, location and API key | `discovery.py` |
 | `google.serper.dev/search` | Discovery | Search query (role titles, keywords, location) and API key | `discovery.py` |
 | Greenhouse / Lever / Ashby / Workable / SmartRecruiters public APIs | Ingestion, tab watcher | Board token, posting ID. **User-Agent contains the owner's email** (except in the tab watcher, which overrides it). | `http.py`, adapters |
 | `api.anthropic.com` | Extraction, resume structuring | **Full job posting text and full resume text** (personal data) | `claude_client.py` |

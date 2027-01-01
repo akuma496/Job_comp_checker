@@ -8,7 +8,7 @@ import pytest
 
 from db.connection import get_conn
 from ingestion.base import strip_html
-from ingestion.discovery import SearchResult, extract_tokens
+from ingestion.discovery import ATS_SITES, extract_tokens
 from ingestion.firefox_tabs import JobTab, classify
 from matching.degrees import degree_satisfied, parse_degree_requirement, resume_education
 from matching.eligibility import assess_job
@@ -162,8 +162,13 @@ class _Response:
 
 def _provider(*links):
     class Provider:
-        def search(self, query, page=1):
-            return [SearchResult("t", link, "") for link in links if link.split("/")[2] in query]
+        name = "fake"
+
+        def searches_per_ats(self, spec):
+            return 1
+
+        def find_links(self, spec, ats_type):
+            return [link for link in links if link.split("/")[2] in ATS_SITES[ats_type].search_hosts]
 
     return Provider()
 

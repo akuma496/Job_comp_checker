@@ -5,7 +5,7 @@ import requests
 
 from db.connection import get_conn, init_db
 from db.queries import clear_job_analysis, text_hash
-from ingestion.discovery import SearchProvider, SearchSpec, discover_boards
+from ingestion.discovery import SearchProvider, SearchSpec, default_provider, discover_boards
 from ingestion.registry import ATS_REGISTRY
 
 logger = logging.getLogger(__name__)
@@ -109,13 +109,14 @@ def run_pipeline(
     stats["errors"] and skipped; the run carries on. A plain string spec is treated as a single role title."""
     if isinstance(spec, str):
         spec = SearchSpec(titles=[spec])
+    provider = provider or default_provider()
     init_db()
 
     stats = {"new_companies": 0, "jobs_seen": 0, "jobs_matched": 0, "search_queries": 0, "errors": []}
     found_company_ids: set[int] = set()
 
     for ats_type in ATS_REGISTRY:
-        stats["search_queries"] += spec.pages
+        stats["search_queries"] += provider.searches_per_ats(spec)
         try:
             result = discover_boards(spec, ats_type, provider=provider)
         except (requests.RequestException, ValueError) as exc:

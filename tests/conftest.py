@@ -7,6 +7,7 @@ from pathlib import Path
 _TMP = Path(tempfile.mkdtemp(prefix="jcc-tests-"))
 os.environ["DB_PATH"] = str(_TMP / "bootstrap.db")
 os.environ["ANTHROPIC_API_KEY"] = ""
+os.environ["TAVILY_API_KEY"] = ""
 os.environ["SERPER_API_KEY"] = "test-key"
 
 import pytest  # noqa: E402

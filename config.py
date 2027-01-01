@@ -11,6 +11,8 @@ class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_file=BASE_DIR / ".env", env_file_encoding="utf-8", extra="ignore")
 
     anthropic_api_key: str = ""
+    # Board discovery uses Tavily when its key is set, otherwise Serper.
+    tavily_api_key: str = ""
     serper_api_key: str = ""
     db_path: str = "data/job_comp_checker.db"
     # Only stored in the local users table. Never sent anywhere.

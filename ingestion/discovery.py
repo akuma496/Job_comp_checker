@@ -6,7 +6,7 @@ from urllib.parse import unquote
 import requests
 
 from config import settings
-from db.connection import get_conn, get_or_create
+from db.connection import get_conn, get_or_create_company
 
 
 @dataclass(frozen=True)
@@ -95,20 +95,92 @@ class SearchResult:
 
 
 class SearchProvider(Protocol):
-    def search(self, query: str, page: int = 1) -> list[SearchResult]:
+    name: str
+
+    def searches_per_ats(self, spec: SearchSpec) -> int:
+        """Most search credits one ATS can cost for this spec."""
         ...
+
+    def example_query(self, spec: SearchSpec, ats_type: str) -> str:
+        ...
+
+    def find_links(self, spec: SearchSpec, ats_type: str) -> list[str]:
+        """URLs of postings on one ATS that match the spec."""
+        ...
+
+
+class TavilySearchProvider:
+    """https://tavily.com. A basic search is one credit and returns up to 20 results.
+    Tavily has no OR operator and no result pages, so each title is its own search
+    and spec.pages is ignored."""
+
+    name = "Tavily"
+    ENDPOINT = "https://api.tavily.com/search"
+    MAX_RESULTS = 20
+
+    def __init__(self, api_key: str | None = None):
+        self.api_key = api_key or settings.tavily_api_key
+        if not self.api_key:
+            raise RuntimeError("TAVILY_API_KEY is not set (see .env.example)")
+
+    def searches_per_ats(self, spec: SearchSpec) -> int:
+        return len(spec.titles)
+
+    @staticmethod
+    def _query(spec: SearchSpec, title: str) -> str:
+        parts = [_quote(title), "job", *(_quote(k) for k in spec.keywords)]
+        if spec.location:
+            parts.append(_quote(spec.location))
+        return " ".join(parts)
+
+    def example_query(self, spec: SearchSpec, ats_type: str) -> str:
+        return f"{self._query(spec, spec.titles[0])} on {', '.join(ATS_SITES[ats_type].search_hosts)}"
+
+    def find_links(self, spec: SearchSpec, ats_type: str) -> list[str]:
+        links: list[str] = []
+        for title in spec.titles:
+            response = requests.post(
+                self.ENDPOINT,
+                headers={"Authorization": f"Bearer {self.api_key}"},
+                json={
+                    "query": self._query(spec, title),
+                    "include_domains": list(ATS_SITES[ats_type].search_hosts),
+                    "search_depth": "basic",
+                    "max_results": self.MAX_RESULTS,
+                },
+                timeout=30,
+            )
+            response.raise_for_status()
+            links.extend(r.get("url", "") for r in response.json().get("results", []))
+        return links
 
 
 class SerperSearchProvider:
     """https://serper.dev — free tier, simple API-key auth, JSON in/out.
     Every page requested is one search credit."""
 
+    name = "Serper.dev"
     ENDPOINT = "https://google.serper.dev/search"
 
     def __init__(self, api_key: str | None = None):
         self.api_key = api_key or settings.serper_api_key
         if not self.api_key:
             raise RuntimeError("SERPER_API_KEY is not set (see .env.example)")
+
+    def searches_per_ats(self, spec: SearchSpec) -> int:
+        return spec.pages
+
+    def example_query(self, spec: SearchSpec, ats_type: str) -> str:
+        return build_query(spec, ats_type)
+
+    def find_links(self, spec: SearchSpec, ats_type: str) -> list[str]:
+        links: list[str] = []
+        for page in range(1, spec.pages + 1):
+            results = self.search(build_query(spec, ats_type), page=page)
+            if not results:
+                break
+            links.extend(r.link for r in results)
+        return links
 
     def search(self, query: str, page: int = 1) -> list[SearchResult]:
         response = requests.post(
@@ -123,6 +195,15 @@ class SerperSearchProvider:
             SearchResult(title=r.get("title", ""), link=r.get("link", ""), snippet=r.get("snippet", ""))
             for r in results
         ]
+
+
+def default_provider() -> SearchProvider:
+    """Tavily when its key is set, otherwise Serper."""
+    if settings.tavily_api_key:
+        return TavilySearchProvider()
+    if settings.serper_api_key:
+        return SerperSearchProvider()
+    raise RuntimeError("Set TAVILY_API_KEY or SERPER_API_KEY in .env (see .env.example)")
 
 
 def extract_tokens(links: list[str], ats_type: str) -> set[str]:
@@ -150,27 +231,18 @@ def discover_boards(spec: SearchSpec, ats_type: str, provider: SearchProvider | 
     if ats_type not in ATS_SITES:
         raise ValueError(f"Unknown ats_type: {ats_type}")
 
-    provider = provider or SerperSearchProvider()
-    query = build_query(spec, ats_type)
-
-    links: list[str] = []
-    for page in range(1, spec.pages + 1):
-        results = provider.search(query, page=page)
-        if not results:
-            break
-        links.extend(r.link for r in results)
-    tokens = extract_tokens(links, ats_type)
+    provider = provider or default_provider()
+    tokens = extract_tokens(provider.find_links(spec, ats_type), ats_type)
+    discovered_via = f"search:{provider.name}:{build_query(spec, ats_type)}"
 
     company_ids, new_tokens = [], []
     with get_conn() as conn:
         for token in sorted(tokens):
-            company_id, created = get_or_create(
-                conn,
-                "companies",
-                {"ats_type": ats_type, "ats_board_token": token},
-                {"name": unquote(token), "discovered_via": f"search:{query}"},
+            company_id, created = get_or_create_company(
+                conn, ats_type, token, {"name": unquote(token), "discovered_via": discovered_via}
             )
-            company_ids.append(company_id)
+            if company_id not in company_ids:
+                company_ids.append(company_id)
             if created:
                 new_tokens.append(token)
 

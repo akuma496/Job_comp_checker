@@ -39,7 +39,7 @@ longer hold.
 | Decision | Reason given | Still holds? |
 |---|---|---|
 | ATS public JSON APIs, not scraping LinkedIn or Indeed | Structured data, no anti-bot fight, legally cleaner | Yes |
-| Serper.dev for discovery | 2,500 free queries, simplest signup | Yes. Each run now costs 5 × pages. |
+| Serper.dev for discovery | 2,500 free queries, simplest signup | Now the fallback. Tavily is used when its key is set (2026-12-25): one search per title per ATS, and it found more boards in a side-by-side test. |
 | Three separate requirement types with separate weights | Explicit vs inferred is the product's core idea. It shapes the schema and the visuals. | Yes. Co-occurring quality is weak (K-04). |
 | Claude (Sonnet) with forced tool use | Quality matters more than cost at low volume; reliable JSON | Yes |
 | One combined extraction call instead of two | Cost. Accepted risk: categories blending, guarded by the prompt. | Should be checked with an eval (K-11) |

@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import unquote
 
 from config import BASE_DIR
-from db.connection import get_conn, get_or_create, init_db
+from db.connection import board_key, get_conn, get_or_create_company, init_db
 from db.queries import text_hash
 from ingestion.base import strip_html
 from ingestion.registry import ATS_REGISTRY
@@ -108,11 +108,11 @@ def _read_bank(bank_dir: Path) -> list[dict]:
     return companies
 
 
-def _known_jobs(conn) -> set[tuple[str, str, str]]:
+def _known_jobs(conn) -> set[tuple[tuple[str, str], str]]:
     rows = conn.execute(
         "SELECT ats_type, ats_board_token, external_id FROM jobs JOIN companies ON companies.id = jobs.company_id"
     )
-    return {tuple(row) for row in rows}
+    return {(board_key(r["ats_type"], r["ats_board_token"]), r["external_id"]) for r in rows}
 
 
 def count_unloaded(bank_dir: Path = BANK_DIR) -> int:
@@ -120,7 +120,8 @@ def count_unloaded(bank_dir: Path = BANK_DIR) -> int:
     with get_conn() as conn:
         known = _known_jobs(conn)
     return sum(
-        (c["ats_type"], c["board_token"], j["external_id"]) not in known for c in _read_bank(bank_dir) for j in c["jobs"]
+        (board_key(c["ats_type"], c["board_token"]), j["external_id"]) not in known
+        for c in _read_bank(bank_dir) for j in c["jobs"]
     )
 
 
@@ -140,10 +141,10 @@ def load_bank(bank_dir: Path = BANK_DIR) -> dict:
         for company in _read_bank(bank_dir):
             ats_type, token = company["ats_type"], company["board_token"]
             for job in company["jobs"]:
-                if (ats_type, token, job["external_id"]) in known:
+                if (board_key(ats_type, token), job["external_id"]) in known:
                     continue
-                company_id, _ = get_or_create(
-                    conn, "companies", {"ats_type": ats_type, "ats_board_token": token},
+                company_id, _ = get_or_create_company(
+                    conn, ats_type, token,
                     {"name": company["company"], "discovered_via": "job bank"},
                 )
                 job_id = conn.execute(

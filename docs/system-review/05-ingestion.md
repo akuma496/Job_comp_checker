@@ -64,8 +64,12 @@ Example:
 
 ### Paging and cost
 
-`discover_boards` asks for pages `1..spec.pages` and stops early when a page returns
-no results. Each page is one Serper credit. `stats["search_queries"]` counts
+Discovery uses Tavily when `TAVILY_API_KEY` is set: one search per title per ATS, up to
+20 results each, and `spec.pages` is ignored. Otherwise it uses Serper, as described next.
+`stats["search_queries"]` comes from the provider's `searches_per_ats`.
+
+With Serper, `find_links` asks for pages `1..spec.pages` and stops early when a page returns
+no results. Each page is one Serper credit. The count is
 `spec.pages` per ATS, so it is an upper bound.
 
 ### Persisting companies
