@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { BoardError, Boards, parseBoard } from "../src/boards.ts";
 import { JOBS } from "../src/bank.ts";
+import { assessJob } from "../src/eligibility.ts";
 
 const json = (data: unknown, status = 200) => new Response(JSON.stringify(data), { status });
 
@@ -85,4 +86,12 @@ test("a job listed once per location is one job", async () => {
   });
   const { jobs } = await boards.search(parseBoard("workable/acme"));
   assert.deepEqual(jobs.map((j) => j.location), ["Austin, United States; Boston, United States"]);
+});
+
+test("a visa rule written with HTML symbols is still found", async () => {
+  const content = "&lt;p&gt;Pay: $1 &amp;mdash; $2&lt;/p&gt;&lt;p&gt;We can&amp;rsquo;t sponsor visas for this role.&lt;/p&gt;";
+  const { boards } = fake({ "https://boards-api.greenhouse.io/v1/boards/acme/jobs/7": () => json({ id: 7, title: "Engineer", content }) });
+  const job = (await boards.posting(parseBoard("greenhouse/acme/7")))!;
+  assert.equal(job.description, "Pay: $1 — $2\nWe can’t sponsor visas for this role.");
+  assert.equal(assessJob(job, { needs_sponsorship: true }).overall, "blocker");
 });

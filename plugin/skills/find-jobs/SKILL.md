@@ -28,7 +28,7 @@ something, carry on and say what you assumed.
 
 Repeat until you have enough good matches or reach a limit:
 
-1. **Saved jobs first.** `search_jobs` with the role. If little comes back, use fewer title words or a
+1. **Saved jobs first.** `search_jobs` with the role and where they can work. If little comes back, use fewer title words or a
    neighbouring title, such as "Forward Deployed Engineer" for "AI Engineer".
 2. **Then the web.** Search results are often out of date, so treat them as leads, not as open jobs.
    Search for companies hiring for the role, and for their job board links. Adding a host

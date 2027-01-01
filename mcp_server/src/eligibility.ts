@@ -72,7 +72,10 @@ export interface Gate {
 
 const squash = (text: string) => text.split(/\s+/).filter(Boolean).join(" ");
 
-const ENTITIES: Record<string, string> = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: "\u00a0" };
+const ENTITIES: Record<string, string> = {
+  amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: "\u00a0", lsquo: "‘", rsquo: "’", ldquo: "“", rdquo: "”",
+  ndash: "–", mdash: "—", hellip: "…", bull: "•", middot: "·", eacute: "é", pound: "£", euro: "€", reg: "®", trade: "™",
+};
 function decodeEntities(text: string): string {
   return text.replace(/&(?:#(\d{1,7})|#x([\da-f]{1,6})|(\w+));/gi, (all, dec, hex, name) => {
     if (name) return ENTITIES[name.toLowerCase()] ?? all;
